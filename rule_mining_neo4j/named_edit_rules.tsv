@@ -1,0 +1,1008 @@
+	condition	subject_entity	relation	object_entity	path_count	total_match_count	total_count	total_head_count	match_ratio
+0	head of government	place of death|X	ethnic group	Y|ethnic group	252	991	1482	1170	0.7858974358974361
+1	head of government	X	continent	Y|country of citizenship|continent	284	226	626	240	0.5610119047619051
+2	head of government	X	currency	Y|country of citizenship|currency	2278	109	340	153	0.4426680436484358
+3	head of government	place of birth|X	ethnic group	Y|ethnic group	212	383	1207	730	0.38881278538812647
+4	head of government	country of citizenship|X	position held	Y|position held	11474	434	1225	1225	0.3542857142857143
+5	head of government	place of birth|X	religion or worldview	Y|religion or worldview	103	161	677	283	0.2956419316843343
+6	head of government	country|X	religion or worldview	Y|religion or worldview	1639	444	1948	1488	0.2875224014336919
+7	head of government	country of citizenship|X	ethnic group	Y|ethnic group	784	330	1447	1040	0.25368589743589753
+8	head of government	place of death|X	religion or worldview	Y|religion or worldview	133	146	844	417	0.18784972022382107
+9	head of government	place of death|X	place of burial	Y|place of burial	550	218	1381	433	0.18398768283294697
+10	head of government	country of citizenship|X	eye color	Y|eye color	1021	211	1974	1974	0.10688956433637287
+11	head of government	X	anthem	Y|country of citizenship|anthem	1543	41	527	315	0.08410052910052912
+12	head of government	place of birth|X	place of burial	Y|place of burial	254	65	1265	331	0.07888553205773763
+13	head of government	place of birth|X	educated at	Y|educated at	355	48	1271	310	0.06559139784946233
+14	head of government	X	anthem	Y|place of birth|anthem	108	4	104	69	0.05797101449275366
+15	head of government	X	head of state	Y|sibling|father	235	4	118	58	0.05517241379310345
+16	head of government	country of citizenship|X	religion or worldview	Y|religion or worldview	2648	102	1972	1962	0.051987767584097844
+17	head of government	country of citizenship|X	educated at	Y|employer	284	51	1328	1328	0.03840361445783136
+18	head of government	country of citizenship|X	occupation	Y|occupation	3799	49	1404	702	0.03490028490028485
+19	head of government	place of death|X	occupation	Y|occupation	460	29	893	294	0.03259637188208653
+20	head of government	head of state|country of citizenship|X	head of government	Y	594	5	425	42	0.029566235096188942
+21	head of government	X|head of state|country of citizenship	head of government	Y	594	5	425	42	0.029566235096188942
+22	head of government	place of death|X	employer	Y|educated at	560	19	1306	249	0.027415426115489527
+23	head of government	X	head of state	Y|country of citizenship|head of state	7863	17	591	71	0.026849988821819992
+24	head of government	place of death|X	position held	Y|position held	624	12	650	86	0.02487328562909963
+25	head of government	country of citizenship|X	place of death	Y|place of birth	951	44	1961	1961	0.02243753187149411
+26	head of government	place of birth|X	employer	Y|educated at	340	15	1186	493	0.021974306964165025
+27	head of government	place of death|X	educated at	Y|educated at	235	19	1477	174	0.02174118984463802
+28	head of government	place of birth|X	position held	Y|position held	678	9	620	91	0.01758241758241763
+29	head of government	place of death|X	award received	Y|award received	111	3	1244	70	0.01551820728291331
+30	head of government	place of birth|X	occupation	Y|occupation	523	17	1410	705	0.012056737588652444
+31	head of government	country of citizenship|X	employer	Y|employer	301	14	1175	1175	0.01191489361702125
+32	head of government	country of citizenship|X	educated at	Y|educated at	1143	7	1520	1520	0.004605263157894779
+33	head of government	country of citizenship|X	employer	Y|educated at	1104	5	1221	1221	0.004095004095004073
+34	head of government	X	capital	Y|country of citizenship|capital	168	8	1106	741	0.004077419057176068
+35	head of government	X	capital of	Y|place of death|capital of	541	3	476	49	0.00405030433225928
+36	head of government	X	head of government	Y|place of death|head of government	3449	1	71	8	0.0037878787878787845
+37	head of government	head of government|place of death|X	head of government	Y	3449	1	71	8	0.0037878787878787845
+38	head of government	X|head of government|place of death	head of government	Y	3449	1	71	8	0.0037878787878787845
+39	head of government	X	capital of	Y|place of birth|capital of	709	1	261	38	0.002024291497975783
+40	head of government	X	head of government	Y|place of birth|head of government	1724	1	141	14	0.0017857142857142794
+41	head of government	head of government|place of birth|X	head of government	Y	1724	1	141	14	0.0017857142857142794
+42	head of government	X|head of government|place of birth	head of government	Y	1724	1	141	14	0.0017857142857142794
+43	head of government	country of citizenship|X	award received	Y|award received	1749	2	1241	1241	0.0016116035455278066
+44	head of government	country of citizenship|X	place of burial	Y|place of burial	463	3	1972	1972	0.0015212981744422427
+45	head of government	head of state|country of citizenship|X	head of state	Y	1012	1	417	38	0.0006578947368420796
+46	head of government	capital|country|X	head of government	Y	140	1	1673	562	0.0005931198102014923
+47	head of government	X|capital|country	head of government	Y	140	1	1673	562	0.0005931198102014923
+48	head of government	country of citizenship|X	place of death	Y|place of death	1561	0	1983	1983	0.0
+49	head of government	country of citizenship|X	field of work	Y|field of work	151	0	1607	1607	0.0
+50	head of government	official language|country|X	head of government	Y	168	0	531	7	0.0
+51	head of government	X|official language|country	head of government	Y	168	0	531	7	0.0
+52	head of government	currency|country|X	head of government	Y	197	0	537	3	0.0
+53	head of government	X|currency|country	head of government	Y	197	0	537	3	0.0
+54	head of government	X	head of government	Y|country of citizenship|head of government	587	0	319	26	0.0
+55	head of government	head of government|country of citizenship|X	head of government	Y	587	0	319	26	0.0
+56	head of government	X|head of government|country of citizenship	head of government	Y	587	0	319	26	0.0
+57	head of government	country|capital|X	head of government	Y	107	0	1237	1237	0.0
+58	head of government	X|country|capital	head of government	Y	107	0	1237	1237	0.0
+59	head of government	official language|country|X	head of state	Y	423	0	354	1	0.0
+60	head of government	capital|country|X	head of state	Y	263	0	387	27	0.0
+61	head of government	currency|country|X	head of state	Y	274	0	181	1	0.0
+62	head of government	anthem|country|X	head of state	Y	137	0	380	62	0.0
+63	head of government	X	head of state	Y|country of citizenship|head of government	1936	0	125	3	0.0
+64	head of government	head of government|country of citizenship|X	head of state	Y	1936	0	125	3	0.0
+65	head of government	X	head of state	Y|child|sibling	253	0	160	9	0.0
+66	country	X	continent	Y|follows|continent	726	1754	1870	1784	0.9657137518684604
+67	country	capital|X	continent	Y|continent	1013	671	972	664	0.8263052208835339
+68	country	X	continent	Y|continent	3229	3666	4859	4856	0.7544618341570566
+69	country	currency|X	continent	Y|continent	287	282	617	284	0.6783199195171026
+70	country	position held|X	anthem	Y|anthem	133	56	141	67	0.5863632149809956
+71	country	capital of|X	continent	Y|continent	115	326	904	333	0.5847430764097432
+72	country	place of birth|X	ethnic group	Y|ethnic group	786	1076	1935	1935	0.5560723514211886
+73	country	X	currency	Y|currency	806	731	1870	872	0.5161378695208967
+74	country	X	continent	Y|country|continent	109	489	1600	592	0.4080799549549534
+75	country	country|X	continent	Y|continent	109	489	1600	592	0.4080799549549534
+76	country	X	continent	Y|capital|continent	2117	684	1692	1692	0.4042553191489362
+77	country	anthem|X	currency	Y|currency	502	139	432	219	0.40139523084728557
+78	country	X	religion or worldview	Y|ethnic group|religion or worldview	135	687	1936	1936	0.3548553719008265
+79	country	official language|X	continent	Y|continent	1896	37	204	39	0.308974358974359
+80	country	currency|X	anthem	Y|anthem	738	133	1424	303	0.2975061568374813
+81	country	position held|X	ethnic group	Y|ethnic group	300	265	931	285	0.28918128654970887
+82	country	X	religion or worldview	Y|head of government|religion or worldview	1639	444	1948	1488	0.2875224014336919
+83	country	place of death|X	ethnic group	Y|ethnic group	456	342	1642	720	0.2780555555555545
+84	country	currency|X	capital	Y|capital	108	104	1285	242	0.25420061725933574
+85	country	X	currency	Y|follows|currency	167	94	634	338	0.20142998027613424
+86	country	place of death|X	religion or worldview	Y|religion or worldview	462	312	1872	1368	0.1983430799220277
+87	country	X	currency	Y|country|currency	138	77	397	154	0.19570449391877998
+88	country	country|X	currency	Y|currency	138	77	397	154	0.19570449391877998
+89	country	educated at|X	ethnic group	Y|ethnic group	540	231	1463	731	0.19005927952576374
+90	country	place of burial|X	place of death	Y|capital	207	405	1936	1509	0.18257123923127905
+91	country	X	continent	Y|followed by|continent	406	324	1745	1672	0.1784290271132376
+92	country	X	anthem	Y|head of state|anthem	175	47	266	264	0.17803030303030298
+93	country	capital|X	anthem	Y|anthem	904	163	1327	615	0.16242870047748093
+94	country	capital|X	currency	Y|currency	1857	78	961	255	0.16121070650482394
+95	country	anthem|X	head of state	Y|head of state	993	49	412	60	0.14036531279178377
+96	country	place of birth|X	religion or worldview	Y|religion or worldview	388	267	1865	1265	0.12252964426877555
+97	country	X	anthem	Y|anthem	203	130	1276	974	0.11040383299110212
+98	country	follows|X	head of state	Y|head of state	143	49	830	92	0.09608350586611458
+99	country	X	head of state	Y|head of state	171	161	2617	419	0.08808174584708317
+100	country	position held|X	place of death	Y|capital	224	125	1436	1436	0.0870473537604457
+101	country	award received|X	ethnic group	Y|ethnic group	542	101	1134	472	0.08674334140435769
+102	country	employer|X	place of death	Y|capital	218	102	1246	1246	0.0818619582664526
+103	country	employer|X	ethnic group	Y|ethnic group	213	108	1329	324	0.08127572016460882
+104	country	educated at|X	place of death	Y|capital	265	124	1533	1533	0.08088714938030006
+105	country	award received|X	anthem	Y|anthem	283	42	1135	118	0.07991058268716877
+106	country	place of burial|X	ethnic group	Y|ethnic group	220	184	1859	849	0.07067137809187463
+107	country	award received|X	place of death	Y|capital	345	98	1646	1646	0.0595382746051033
+108	country	currency|X	currency	Y|currency	752	26	829	117	0.058689500691564755
+109	country	ethnic group|X	currency	Y|currency	260	16	858	46	0.03963610364101988
+110	country	official language|X	currency	Y|currency	2983	32	925	319	0.038543744656597156
+111	country	member of sports team|X	ethnic group	Y|ethnic group	261	42	805	278	0.0349120703437249
+112	country	ethnic group|X	anthem	Y|anthem	192	8	566	56	0.03330366637970328
+113	country	place of birth|X	place of death	Y|capital	550	43	1984	1984	0.021673387096774244
+114	country	X	head of state	Y|head of state|father	132	11	1089	255	0.014355742296918717
+115	country	X	religion or worldview	Y|head of state|religion or worldview	645	34	1976	1236	0.014158576051779947
+116	country	X	head of state	Y|head of state|child	197	28	1312	157	0.013345465574765014
+117	country	official language|X	anthem	Y|anthem	1995	12	1656	484	0.01308539944903564
+118	country	X	continent	Y|founded by|continent	176	15	1967	1896	0.00665875527426163
+119	country	capital|X	head of state	Y|head of state	1730	1	329	32	0.002083333333333326
+120	country	official language|X	head of state	Y|head of state	3401	1	614	73	0.0015220700152207556
+121	country	capital|X	head of government	Y|head of government	140	1	1673	562	0.0005931198102014923
+122	country	X	award received	Y|head of state|award received	199	0	1394	322	0.0
+123	country	official language|X	head of government	Y|head of government	168	0	531	7	0.0
+124	country	currency|X	head of government	Y|head of government	197	0	537	3	0.0
+125	country	X	head of government	Y|capital|head of government	107	0	1237	1237	0.0
+126	country	currency|X	head of state	Y|head of state	1733	0	289	2	0.0
+127	country	X	head of state	Y|head of state|sibling	112	0	1135	143	0.0
+128	country	ethnic group|X	head of state	Y|head of state	637	0	194	19	0.0
+129	country	official language|X	head of state	Y|head of government	423	0	354	1	0.0
+130	country	capital|X	head of state	Y|head of government	263	0	387	27	0.0
+131	country	currency|X	head of state	Y|head of government	274	0	181	1	0.0
+132	country	anthem|X	head of state	Y|head of government	137	0	380	62	0.0
+133	place of birth	X	ethnic group	Y|capital of|ethnic group	128	577	1895	711	0.6681685754470563
+134	place of birth	sibling|X	place of birth	Y	251	1704	3455	2588	0.5775770650867253
+135	place of birth	X|sibling	place of birth	Y	251	1704	3455	2588	0.5775770650867253
+136	place of birth	X	ethnic group	Y|country|ethnic group	786	1076	1935	1935	0.5560723514211886
+137	place of birth	X	ethnic group	Y|head of government|ethnic group	212	383	1207	730	0.38881278538812647
+138	place of birth	child|X	place of death	Y	256	1014	3564	2736	0.3282803362573098
+139	place of birth	X	religion or worldview	Y|head of government|religion or worldview	103	161	677	283	0.2956419316843343
+140	place of birth	child|sibling|X	place of death	Y	109	228	1138	636	0.26904387541179964
+141	place of birth	X	religion or worldview	Y|capital of|religion or worldview	164	250	1813	1158	0.15400115141047865
+142	place of birth	X	religion or worldview	Y|country|religion or worldview	388	267	1865	1265	0.12252964426877555
+143	place of birth	X	place of burial	Y|head of government|place of burial	254	65	1265	331	0.07888553205773763
+144	place of birth	head of state|X	head of state	Y|head of state	198	1	87	14	0.0714285714285714
+145	place of birth	X	educated at	Y|head of government|educated at	355	48	1271	310	0.06559139784946233
+146	place of birth	head of government|X	anthem	Y|anthem	108	4	104	69	0.05797101449275366
+147	place of birth	X|country of citizenship	capital	Y	825	259	4947	4947	0.052354962603598176
+148	place of birth	country of citizenship|head of state|X	place of death	Y	541	66	1961	1961	0.03365629780724122
+149	place of birth	country of citizenship|head of government|X	place of death	Y	951	44	1961	1961	0.02243753187149411
+150	place of birth	X	employer	Y|head of government|educated at	340	15	1186	493	0.021974306964165025
+151	place of birth	X	place of death	Y|country|capital	550	43	1984	1984	0.021673387096774244
+152	place of birth	X	position held	Y|head of government|position held	678	9	620	91	0.01758241758241763
+153	place of birth	X	occupation	Y|head of government|occupation	523	17	1410	705	0.012056737588652444
+154	place of birth	head of government|X	capital of	Y|capital of	709	1	261	38	0.002024291497975783
+155	place of birth	head of government|X	head of government	Y|head of government	1724	1	141	14	0.0017857142857142794
+156	place of death	X	ethnic group	Y|head of government|ethnic group	252	991	1482	1170	0.7858974358974361
+157	place of death	X	ethnic group	Y|capital of|ethnic group	171	797	1953	1260	0.589097694633409
+158	place of death	spouse|X	place of death	Y	136	1534	4664	4206	0.34892613726422594
+159	place of death	X|spouse	place of death	Y	136	1534	4664	4206	0.34892613726422594
+160	place of death	X|child	place of birth	Y	256	1014	3564	2736	0.3282803362573098
+161	place of death	child|father|X	place of death	Y	476	502	1728	1674	0.2945041816009558
+162	place of death	X|child|father	place of death	Y	476	502	1728	1674	0.2945041816009558
+163	place of death	X	ethnic group	Y|country|ethnic group	456	342	1642	720	0.2780555555555545
+164	place of death	X|child|sibling	place of birth	Y	109	228	1138	636	0.26904387541179964
+165	place of death	X	religion or worldview	Y|capital of|religion or worldview	228	347	1712	1092	0.22725885225885345
+166	place of death	child|X	place of death	Y	147	1029	4833	4403	0.22358619123325008
+167	place of death	X|child	place of death	Y	147	1029	4833	4403	0.22358619123325008
+168	place of death	X	religion or worldview	Y|country|religion or worldview	462	312	1872	1368	0.1983430799220277
+169	place of death	sibling|X	place of death	Y	106	559	4305	2186	0.19568779548193982
+170	place of death	X|sibling	place of death	Y	106	559	4305	2186	0.19568779548193982
+171	place of death	X	religion or worldview	Y|head of government|religion or worldview	133	146	844	417	0.18784972022382107
+172	place of death	X	place of burial	Y|head of government|place of burial	550	218	1381	433	0.18398768283294697
+173	place of death	X|place of burial|country	capital	Y	207	405	1936	1509	0.18257123923127905
+174	place of death	X|country of citizenship|follows	capital	Y	181	185	1976	1952	0.09221311475409832
+175	place of death	X|country of citizenship	capital	Y	1316	444	4903	4903	0.09055680195798488
+176	place of death	X|position held|country	capital	Y	224	125	1436	1436	0.0870473537604457
+177	place of death	X|employer|country	capital	Y	218	102	1246	1246	0.0818619582664526
+178	place of death	X|educated at|country	capital	Y	265	124	1533	1533	0.08088714938030006
+179	place of death	X|award received|country	capital	Y	345	98	1646	1646	0.0595382746051033
+180	place of death	X|country of citizenship|head of state	place of birth	Y	541	66	1961	1961	0.03365629780724122
+181	place of death	X	occupation	Y|head of government|occupation	460	29	893	294	0.03259637188208653
+182	place of death	X	employer	Y|head of government|educated at	560	19	1306	249	0.027415426115489527
+183	place of death	X	position held	Y|head of government|position held	624	12	650	86	0.02487328562909963
+184	place of death	X|country of citizenship|head of government	place of birth	Y	951	44	1961	1961	0.02243753187149411
+185	place of death	X	educated at	Y|head of government|educated at	235	19	1477	174	0.02174118984463802
+186	place of death	X|place of birth|country	capital	Y	550	43	1984	1984	0.021673387096774244
+187	place of death	X	award received	Y|head of government|award received	111	3	1244	70	0.01551820728291331
+188	place of death	head of government|X	capital of	Y|capital of	541	3	476	49	0.00405030433225928
+189	place of death	head of government|X	head of government	Y|head of government	3449	1	71	8	0.0037878787878787845
+190	place of death	country of citizenship|head of state|X	place of death	Y	1472	1	1961	1961	0.0005099439061703182
+191	place of death	X|country of citizenship|head of state	place of death	Y	1472	1	1961	1961	0.0005099439061703182
+192	place of death	country of citizenship|head of government|X	place of death	Y	1561	0	1983	1983	0.0
+193	place of death	X|country of citizenship|head of government	place of death	Y	1561	0	1983	1983	0.0
+194	place of death	head of state|X	head of state	Y|head of state	153	0	28	9	0.0
+195	father	sibling|X	father	Y	6198	1680	1781	1695	0.968180924287119
+196	father	X|sibling	father	Y	6198	1680	1781	1695	0.968180924287119
+197	father	X	ethnic group	Y|ethnic group	161	2332	2456	2407	0.9547154133776485
+198	father	X|mother	spouse	Y	2047	4278	4865	4297	0.9340896749670313
+199	father	X|sibling|mother	spouse	Y	1802	524	620	529	0.9183049779458097
+200	father	sibling|X	ethnic group	Y|ethnic group	160	588	654	621	0.9115942028985508
+201	father	sibling|X	anthem	Y|anthem	120	27	30	30	0.9
+202	father	child|X	spouse	Y	1370	1511	1773	1565	0.8980252548303667
+203	father	child|sibling|X	spouse	Y	1292	461	530	489	0.8950920245398774
+204	father	X	mother	Y|spouse	3965	3239	4808	3289	0.8449039617233011
+205	father	sibling|X	mother	Y|spouse	3713	324	491	332	0.8210962899215911
+206	father	X	sibling	Y|spouse|child	1032	280	408	102	0.802677187506909
+207	father	child|X	ethnic group	Y|ethnic group	765	301	393	379	0.7788038698328936
+208	father	X	religion or worldview	Y|religion or worldview	183	3177	4478	3989	0.7378039608924543
+209	father	child|X	anthem	Y|anthem	366	2	3	3	0.6666666666666667
+210	father	child|X	place of burial	Y|place of burial	1333	450	681	634	0.6658780231335436
+211	father	sibling|X	religion or worldview	Y|religion or worldview	258	243	425	372	0.6030465949820788
+212	father	child|X	religion or worldview	Y|religion or worldview	646	347	641	552	0.5706521739130435
+213	father	X	place of burial	Y|place of burial	254	2360	4653	4380	0.5095205479452055
+214	father	X	position held	Y|position held	218	469	1264	618	0.47914722368605844
+215	father	sibling|X	position held	Y|position held	117	62	163	83	0.4629335523913837
+216	father	sibling|X	place of burial	Y|place of burial	225	168	439	392	0.4102891156462585
+217	father	child|X	eye color	Y|eye color	130	45	111	106	0.4056603773584906
+218	father	child|X	employer	Y|employer	278	235	909	477	0.3376909254267745
+219	father	child|X	place of death	Y|place of death	476	502	1728	1674	0.2945041816009558
+220	father	child|X	field of work	Y|field of work	567	132	706	291	0.22479272350406376
+221	father	child|X	occupation	Y|occupation	234	187	974	420	0.2061165421879706
+222	father	head of state|sibling|X	head of state	Y	1106	24	77	40	0.19208333333333338
+223	father	child|X	educated at	Y|educated at	476	153	1075	538	0.18599752168525374
+224	father	child|X	position held	Y|position held	864	96	933	359	0.17945571914931235
+225	father	head of state|X	head of state	Y	313	96	355	167	0.12614676180702022
+226	father	head of state|X	head of state	Y|father	162	28	145	71	0.06680291539446481
+227	father	head of state|father|X	head of state	Y	162	28	145	71	0.06680291539446481
+228	father	head of government|sibling|X	head of state	Y	235	4	118	58	0.05517241379310345
+229	father	child|X	award received	Y|award received	536	24	354	26	0.052805201409320546
+230	father	child|X	father	Y|father	2040	52	1800	1671	0.02230700179533207
+231	father	child|father|X	father	Y	2040	52	1800	1671	0.02230700179533207
+232	father	X|child|father	father	Y	2040	52	1800	1671	0.02230700179533207
+233	father	child|X	mother	Y|mother	3130	13	686	654	0.01911314984709478
+234	father	child|mother|X	father	Y	585	39	1812	1695	0.017620452310717738
+235	father	X|child|mother	father	Y	585	39	1812	1695	0.017620452310717738
+236	father	country|head of state|X	head of state	Y	132	11	1089	255	0.014355742296918717
+237	father	child|X	spouse	Y|spouse	2857	7	870	418	0.010526315789473606
+238	father	child|X	sibling	Y|sibling	2638	0	166	49	0.0
+239	mother	child|X	spouse	Y	3350	2949	3199	3054	0.9458500951133564
+240	mother	X	father	Y|spouse	2047	4278	4865	4297	0.9340896749670313
+241	mother	sibling|X	father	Y|spouse	1802	524	620	529	0.9183049779458097
+242	mother	sibling|X	mother	Y	6722	1433	1936	1499	0.8651084850217605
+243	mother	X|sibling	mother	Y	6722	1433	1936	1499	0.8651084850217605
+244	mother	X|father	spouse	Y	3965	3239	4808	3289	0.8449039617233011
+245	mother	X|sibling|father	spouse	Y	3713	324	491	332	0.8210962899215911
+246	mother	child|sibling|X	spouse	Y	2696	381	498	401	0.8049044056525353
+247	mother	X	sibling	Y|spouse|child	1080	275	466	98	0.7865314205245556
+248	mother	child|X	ethnic group	Y|ethnic group	148	275	380	355	0.7556338028169014
+249	mother	child|X	place of burial	Y|place of burial	522	440	649	609	0.6787082649151615
+250	mother	child|X	religion or worldview	Y|religion or worldview	240	320	571	509	0.5789129011132941
+251	mother	sibling|X	religion or worldview	Y|religion or worldview	103	293	532	462	0.5743145743145743
+252	mother	X	place of burial	Y|place of burial	108	2323	4655	4415	0.498074745186863
+253	mother	child|X	eye color	Y|eye color	169	42	112	105	0.3761904761904762
+254	mother	sibling|X	place of burial	Y|place of burial	131	159	545	511	0.304631441617743
+255	mother	head of state|X	head of state	Y|spouse	210	39	157	79	0.16627486437613015
+256	mother	child|X	award received	Y|award received	298	23	106	26	0.12362637362637363
+257	mother	child|X	sibling	Y|sibling	685	28	172	37	0.10810810810810811
+258	mother	child|X	spouse	Y|spouse	748	46	1213	1014	0.04158448389217617
+259	mother	child|father|X	mother	Y	3130	13	686	654	0.01911314984709478
+260	mother	X|child|father	mother	Y	3130	13	686	654	0.01911314984709478
+261	mother	child|X	father	Y|father	585	39	1812	1695	0.017620452310717738
+262	mother	child|X	mother	Y|mother	961	35	1760	1670	0.015898203592814353
+263	mother	child|mother|X	mother	Y	961	35	1760	1670	0.015898203592814353
+264	mother	X|child|mother	mother	Y	961	35	1760	1670	0.015898203592814353
+265	spouse	X|child	mother	Y	3350	2949	3199	3054	0.9458500951133564
+266	spouse	mother|X	father	Y	2047	4278	4865	4297	0.9340896749670313
+267	spouse	sibling|mother|X	father	Y	1802	524	620	529	0.9183049779458097
+268	spouse	X	child	Y|child	3012	911	1084	347	0.910356342344815
+269	spouse	X|child	father	Y	1370	1511	1773	1565	0.8980252548303667
+270	spouse	X|child|sibling	father	Y	1292	461	530	489	0.8950920245398774
+271	spouse	X	child	Y|child|sibling	2067	264	315	122	0.8590163934426229
+272	spouse	father|X	mother	Y	3965	3239	4808	3289	0.8449039617233011
+273	spouse	sibling|father|X	mother	Y	3713	324	491	332	0.8210962899215911
+274	spouse	X|child|sibling	mother	Y	2696	381	498	401	0.8049044056525353
+275	spouse	father|X	sibling	Y|child	1032	280	408	102	0.802677187506909
+276	spouse	mother|X	sibling	Y|child	1080	275	466	98	0.7865314205245556
+277	spouse	X	sexual orientation	Y|sexual orientation	106	171	225	221	0.7647058823529411
+278	spouse	X	place of burial	Y|place of burial	437	3082	4592	4300	0.6791472868217054
+279	spouse	X	religion or worldview	Y|religion or worldview	128	2638	4272	3792	0.6435415410890094
+280	spouse	X	occupation	Y|occupation	125	438	1286	539	0.36573026111788953
+281	spouse	X	place of death	Y|place of death	136	1534	4664	4206	0.34892613726422594
+282	spouse	X	place of burial	Y|child|place of burial	153	599	1819	1520	0.3483552631578949
+283	spouse	head of state|mother|X	head of state	Y	210	39	157	79	0.16627486437613015
+284	spouse	head of state|X	head of state	Y|child	243	27	336	50	0.07076293995859217
+285	spouse	X	ethnic group	Y|country of citizenship|ethnic group	127	115	1685	675	0.06683950617283974
+286	spouse	child|mother|X	spouse	Y	748	46	1213	1014	0.04158448389217617
+287	spouse	X|child|mother	spouse	Y	748	46	1213	1014	0.04158448389217617
+288	spouse	cast member|X	director	Y	140	37	4172	712	0.013084329633610836
+289	spouse	child|father|X	spouse	Y	2857	7	870	418	0.010526315789473606
+290	spouse	X|child|father	spouse	Y	2857	7	870	418	0.010526315789473606
+291	spouse	cast member|X	screenwriter	Y	102	20	2967	484	0.009449751047040822
+292	country of citizenship	X	anthem	Y|head of state|anthem	102	35	47	46	0.75
+293	country of citizenship	head of state|X	continent	Y|continent	141	221	509	267	0.5745675049045836
+294	country of citizenship	head of government|X	continent	Y|continent	284	226	626	240	0.5610119047619051
+295	country of citizenship	child|X	anthem	Y|anthem	249	48	124	63	0.5388888888888889
+296	country of citizenship	X	ethnic group	Y|ethnic group	1432	2600	4899	4869	0.533477100020538
+297	country of citizenship	sibling|X	anthem	Y|anthem	311	45	116	69	0.47270531400966187
+298	country of citizenship	head of government|X	currency	Y|currency	2278	109	340	153	0.4426680436484358
+299	country of citizenship	X	position held	Y|head of government|position held	11474	434	1225	1225	0.3542857142857143
+300	country of citizenship	X	eye color	Y|head of state|eye color	461	586	1887	1870	0.308288770053476
+301	country of citizenship	X	ethnic group	Y|head of government|ethnic group	784	330	1447	1040	0.25368589743589753
+302	country of citizenship	head of state|X	currency	Y|currency	1980	90	514	188	0.23408284977433913
+303	country of citizenship	head of state|X	anthem	Y|anthem	1356	50	354	172	0.21067506459948326
+304	country of citizenship	X	religion or worldview	Y|head of state|religion or worldview	2592	419	1975	1213	0.17312448474855735
+305	country of citizenship	head of state|X	capital	Y|capital	161	65	620	202	0.15189137045572676
+306	country of citizenship	sibling|X	ethnic group	Y|ethnic group	125	149	1097	275	0.14717171717171607
+307	country of citizenship	X	religion or worldview	Y|religion or worldview	203	563	4025	2274	0.1355907358545846
+308	country of citizenship	X	eye color	Y|head of government|eye color	1021	211	1974	1974	0.10688956433637287
+309	country of citizenship	child|X	ethnic group	Y|ethnic group	153	117	1207	298	0.09832214765100544
+310	country of citizenship	X	place of death	Y|follows|capital	181	185	1976	1952	0.09221311475409832
+311	country of citizenship	X	place of death	Y|capital	1316	444	4903	4903	0.09055680195798488
+312	country of citizenship	head of government|X	anthem	Y|anthem	1543	41	527	315	0.08410052910052912
+313	country of citizenship	spouse|X	ethnic group	Y|ethnic group	127	115	1685	675	0.06683950617283974
+314	country of citizenship	head of state|X	ethnic group	Y|ethnic group	130	5	68	13	0.06239316239316228
+315	country of citizenship	X	place of birth	Y|capital	825	259	4947	4947	0.052354962603598176
+316	country of citizenship	X	religion or worldview	Y|head of government|religion or worldview	2648	102	1972	1962	0.051987767584097844
+317	country of citizenship	X	religion or worldview	Y|ethnic group|religion or worldview	242	94	1971	1971	0.047691527143581935
+318	country of citizenship	X	ethnic group	Y|head of state|ethnic group	1975	40	1507	880	0.040909090909090895
+319	country of citizenship	X	educated at	Y|head of government|employer	284	51	1328	1328	0.03840361445783136
+320	country of citizenship	X	field of work	Y|head of state|field of work	102	27	732	732	0.03688524590163933
+321	country of citizenship	X	religion or worldview	Y|follows|religion or worldview	120	53	1485	1440	0.03541666666666665
+322	country of citizenship	X	occupation	Y|head of government|occupation	3799	49	1404	702	0.03490028490028485
+323	country of citizenship	X	occupation	Y|head of state|occupation	1575	54	1554	1554	0.03474903474903479
+324	country of citizenship	X	place of death	Y|head of state|place of birth	541	66	1961	1961	0.03365629780724122
+325	country of citizenship	head of state|X	head of government	Y|head of government	594	5	425	42	0.029566235096188942
+326	country of citizenship	ethnic group|X	head of state	Y|head of state	199	4	114	8	0.027058823529411802
+327	country of citizenship	head of government|X	head of state	Y|head of state	7863	17	591	71	0.026849988821819992
+328	country of citizenship	X	educated at	Y|head of state|employer	158	37	1395	1395	0.026523297491039433
+329	country of citizenship	X	place of death	Y|head of government|place of birth	951	44	1961	1961	0.02243753187149411
+330	country of citizenship	head of state|X	head of state	Y|head of state	11166	7	182	12	0.019871794871794912
+331	country of citizenship	X	employer	Y|head of government|employer	301	14	1175	1175	0.01191489361702125
+332	country of citizenship	X	award received	Y|follows|award received	117	20	1155	1125	0.011259259259259302
+333	country of citizenship	X	place of burial	Y|head of state|place of burial	557	18	1712	857	0.010501750291715295
+334	country of citizenship	X	award received	Y|head of state|award received	2195	10	1241	1241	0.008058017727639033
+335	country of citizenship	X	employer	Y|head of state|employer	223	5	998	998	0.00501002004008011
+336	country of citizenship	X	educated at	Y|head of government|educated at	1143	7	1520	1520	0.004605263157894779
+337	country of citizenship	X	employer	Y|head of government|educated at	1104	5	1221	1221	0.004095004095004073
+338	country of citizenship	head of government|X	capital	Y|capital	168	8	1106	741	0.004077419057176068
+339	country of citizenship	X	award received	Y|founded by|award received	111	2	1192	1192	0.001677852348993314
+340	country of citizenship	X	award received	Y|head of government|award received	1749	2	1241	1241	0.0016116035455278066
+341	country of citizenship	X	place of burial	Y|head of government|place of burial	463	3	1972	1972	0.0015212981744422427
+342	country of citizenship	head of state|X	head of state	Y|head of government	1012	1	417	38	0.0006578947368420796
+343	country of citizenship	X	place of death	Y|head of state|place of death	1472	1	1961	1961	0.0005099439061703182
+344	country of citizenship	X	place of death	Y|head of government|place of death	1561	0	1983	1983	0.0
+345	country of citizenship	X	position held	Y|head of state|position held	2640	0	1225	1225	0.0
+346	country of citizenship	X	educated at	Y|head of state|educated at	632	0	1520	1520	0.0
+347	country of citizenship	X	employer	Y|head of state|educated at	675	0	1221	1221	0.0
+348	country of citizenship	X	field of work	Y|head of government|field of work	151	0	1607	1607	0.0
+349	country of citizenship	head of government|X	head of government	Y|head of government	587	0	319	26	0.0
+350	country of citizenship	head of government|X	head of state	Y|head of government	1936	0	125	3	0.0
+351	continent	country|follows|X	continent	Y	726	1754	1870	1784	0.9657137518684604
+352	continent	X|country|follows	continent	Y	726	1754	1870	1784	0.9657137518684604
+353	continent	capital|country|X	continent	Y	1013	671	972	664	0.8263052208835339
+354	continent	X|capital|country	continent	Y	1013	671	972	664	0.8263052208835339
+355	continent	country|X	continent	Y	3229	3666	4859	4856	0.7544618341570566
+356	continent	X|country	continent	Y	3229	3666	4859	4856	0.7544618341570566
+357	continent	currency|country|X	continent	Y	287	282	617	284	0.6783199195171026
+358	continent	X|currency|country	continent	Y	287	282	617	284	0.6783199195171026
+359	continent	capital of|country|X	continent	Y	115	326	904	333	0.5847430764097432
+360	continent	X|capital of|country	continent	Y	115	326	904	333	0.5847430764097432
+361	continent	head of state|country of citizenship|X	continent	Y	141	221	509	267	0.5745675049045836
+362	continent	X|head of state|country of citizenship	continent	Y	141	221	509	267	0.5745675049045836
+363	continent	head of government|country of citizenship|X	continent	Y	284	226	626	240	0.5610119047619051
+364	continent	X|head of government|country of citizenship	continent	Y	284	226	626	240	0.5610119047619051
+365	continent	country|country|X	continent	Y	109	489	1600	592	0.4080799549549534
+366	continent	X|country|country	continent	Y	109	489	1600	592	0.4080799549549534
+367	continent	country|capital|X	continent	Y	2117	684	1692	1692	0.4042553191489362
+368	continent	X|country|capital	continent	Y	2117	684	1692	1692	0.4042553191489362
+369	continent	official language|country|X	continent	Y	1896	37	204	39	0.308974358974359
+370	continent	X|official language|country	continent	Y	1896	37	204	39	0.308974358974359
+371	continent	country|followed by|X	continent	Y	406	324	1745	1672	0.1784290271132376
+372	continent	X|country|followed by	continent	Y	406	324	1745	1672	0.1784290271132376
+373	continent	country|founded by|X	continent	Y	176	15	1967	1896	0.00665875527426163
+374	continent	X|country|founded by	continent	Y	176	15	1967	1896	0.00665875527426163
+375	head of state	country of citizenship|X	anthem	Y|anthem	102	35	47	46	0.75
+376	head of state	X	continent	Y|country of citizenship|continent	141	221	509	267	0.5745675049045836
+377	head of state	country of citizenship|X	eye color	Y|eye color	461	586	1887	1870	0.308288770053476
+378	head of state	X	currency	Y|country of citizenship|currency	1980	90	514	188	0.23408284977433913
+379	head of state	X	anthem	Y|country of citizenship|anthem	1356	50	354	172	0.21067506459948326
+380	head of state	X	head of state	Y|sibling|father	1106	24	77	40	0.19208333333333338
+381	head of state	X|head of state|sibling	father	Y	1106	24	77	40	0.19208333333333338
+382	head of state	country|X	anthem	Y|anthem	175	47	266	264	0.17803030303030298
+383	head of state	country of citizenship|X	religion or worldview	Y|religion or worldview	2592	419	1975	1213	0.17312448474855735
+384	head of state	X	head of state	Y|mother|spouse	210	39	157	79	0.16627486437613015
+385	head of state	X|head of state|mother	spouse	Y	210	39	157	79	0.16627486437613015
+386	head of state	X	capital	Y|country of citizenship|capital	161	65	620	202	0.15189137045572676
+387	head of state	anthem|country|X	head of state	Y	993	49	412	60	0.14036531279178377
+388	head of state	X|anthem|country	head of state	Y	993	49	412	60	0.14036531279178377
+389	head of state	X	head of state	Y|father	313	96	355	167	0.12614676180702022
+390	head of state	X|head of state	father	Y	313	96	355	167	0.12614676180702022
+391	head of state	X	head of state	Y|child|sibling	1228	6	36	2	0.10344827586206895
+392	head of state	X|head of state|child	sibling	Y	1228	6	36	2	0.10344827586206895
+393	head of state	follows|country|X	head of state	Y	143	49	830	92	0.09608350586611458
+394	head of state	X|follows|country	head of state	Y	143	49	830	92	0.09608350586611458
+395	head of state	country|X	head of state	Y	171	161	2617	419	0.08808174584708317
+396	head of state	X|country	head of state	Y	171	161	2617	419	0.08808174584708317
+397	head of state	X	head of state	Y|place of birth|head of state	198	1	87	14	0.0714285714285714
+398	head of state	head of state|place of birth|X	head of state	Y	198	1	87	14	0.0714285714285714
+399	head of state	X|head of state|place of birth	head of state	Y	198	1	87	14	0.0714285714285714
+400	head of state	X	head of state	Y|spouse|child	243	27	336	50	0.07076293995859217
+401	head of state	X|head of state|spouse	child	Y	243	27	336	50	0.07076293995859217
+402	head of state	X	head of state	Y|father|father	162	28	145	71	0.06680291539446481
+403	head of state	X|head of state|father	father	Y	162	28	145	71	0.06680291539446481
+404	head of state	X	ethnic group	Y|country of citizenship|ethnic group	130	5	68	13	0.06239316239316228
+405	head of state	X|head of government|sibling	father	Y	235	4	118	58	0.05517241379310345
+406	head of state	X	head of state	Y|child	350	52	668	83	0.04743081478046707
+407	head of state	X|head of state	child	Y	350	52	668	83	0.04743081478046707
+408	head of state	country of citizenship|X	ethnic group	Y|ethnic group	1975	40	1507	880	0.040909090909090895
+409	head of state	country of citizenship|X	field of work	Y|field of work	102	27	732	732	0.03688524590163933
+410	head of state	country of citizenship|X	occupation	Y|occupation	1575	54	1554	1554	0.03474903474903479
+411	head of state	country of citizenship|X	place of death	Y|place of birth	541	66	1961	1961	0.03365629780724122
+412	head of state	X	head of state	Y|child|child	197	14	263	13	0.032973166030139334
+413	head of state	X|head of state|child	child	Y	197	14	263	13	0.032973166030139334
+414	head of state	X	head of government	Y|country of citizenship|head of government	594	5	425	42	0.029566235096188942
+415	head of state	ethnic group|country of citizenship|X	head of state	Y	199	4	114	8	0.027058823529411802
+416	head of state	X|ethnic group|country of citizenship	head of state	Y	199	4	114	8	0.027058823529411802
+417	head of state	head of government|country of citizenship|X	head of state	Y	7863	17	591	71	0.026849988821819992
+418	head of state	X|head of government|country of citizenship	head of state	Y	7863	17	591	71	0.026849988821819992
+419	head of state	country of citizenship|X	educated at	Y|employer	158	37	1395	1395	0.026523297491039433
+420	head of state	X	head of state	Y|sibling	189	40	591	98	0.021162050043567637
+421	head of state	X|head of state	sibling	Y	189	40	591	98	0.021162050043567637
+422	head of state	X	head of state	Y|country of citizenship|head of state	11166	7	182	12	0.019871794871794912
+423	head of state	head of state|country of citizenship|X	head of state	Y	11166	7	182	12	0.019871794871794912
+424	head of state	X|head of state|country of citizenship	head of state	Y	11166	7	182	12	0.019871794871794912
+425	head of state	country|X	head of state	Y|father	132	11	1089	255	0.014355742296918717
+426	head of state	X|country|head of state	father	Y	132	11	1089	255	0.014355742296918717
+427	head of state	country|X	religion or worldview	Y|religion or worldview	645	34	1976	1236	0.014158576051779947
+428	head of state	country|X	head of state	Y|child	197	28	1312	157	0.013345465574765014
+429	head of state	X|country|head of state	child	Y	197	28	1312	157	0.013345465574765014
+430	head of state	country of citizenship|X	place of burial	Y|place of burial	557	18	1712	857	0.010501750291715295
+431	head of state	country of citizenship|X	award received	Y|award received	2195	10	1241	1241	0.008058017727639033
+432	head of state	country of citizenship|X	employer	Y|employer	223	5	998	998	0.00501002004008011
+433	head of state	capital|country|X	head of state	Y	1730	1	329	32	0.002083333333333326
+434	head of state	X|capital|country	head of state	Y	1730	1	329	32	0.002083333333333326
+435	head of state	official language|country|X	head of state	Y	3401	1	614	73	0.0015220700152207556
+436	head of state	X|official language|country	head of state	Y	3401	1	614	73	0.0015220700152207556
+437	head of state	X	head of state	Y|country of citizenship|head of government	1012	1	417	38	0.0006578947368420796
+438	head of state	X|head of state|country of citizenship	head of government	Y	1012	1	417	38	0.0006578947368420796
+439	head of state	country of citizenship|X	place of death	Y|place of death	1472	1	1961	1961	0.0005099439061703182
+440	head of state	country of citizenship|X	position held	Y|position held	2640	0	1225	1225	0.0
+441	head of state	country of citizenship|X	educated at	Y|educated at	632	0	1520	1520	0.0
+442	head of state	country of citizenship|X	employer	Y|educated at	675	0	1221	1221	0.0
+443	head of state	country|X	award received	Y|award received	199	0	1394	322	0.0
+444	head of state	currency|country|X	head of state	Y	1733	0	289	2	0.0
+445	head of state	X|currency|country	head of state	Y	1733	0	289	2	0.0
+446	head of state	country|X	head of state	Y|sibling	112	0	1135	143	0.0
+447	head of state	X|country|head of state	sibling	Y	112	0	1135	143	0.0
+448	head of state	ethnic group|country|X	head of state	Y	637	0	194	19	0.0
+449	head of state	X|ethnic group|country	head of state	Y	637	0	194	19	0.0
+450	head of state	X|official language|country	head of government	Y	423	0	354	1	0.0
+451	head of state	X|capital|country	head of government	Y	263	0	387	27	0.0
+452	head of state	X|currency|country	head of government	Y	274	0	181	1	0.0
+453	head of state	X|anthem|country	head of government	Y	137	0	380	62	0.0
+454	head of state	X|head of government|country of citizenship	head of government	Y	1936	0	125	3	0.0
+455	head of state	X	head of state	Y|place of death|head of state	153	0	28	9	0.0
+456	head of state	head of state|place of death|X	head of state	Y	153	0	28	9	0.0
+457	head of state	X|head of state|place of death	head of state	Y	153	0	28	9	0.0
+458	head of state	X|head of government|child	sibling	Y	253	0	160	9	0.0
+459	capital	X	continent	Y|country|continent	1013	671	972	664	0.8263052208835339
+460	capital	country|X	continent	Y|continent	2117	684	1692	1692	0.4042553191489362
+461	capital	currency|country|X	capital	Y	108	104	1285	242	0.25420061725933574
+462	capital	X|currency|country	capital	Y	108	104	1285	242	0.25420061725933574
+463	capital	place of burial|country|X	place of death	Y	207	405	1936	1509	0.18257123923127905
+464	capital	X	anthem	Y|country|anthem	904	163	1327	615	0.16242870047748093
+465	capital	X	currency	Y|country|currency	1857	78	961	255	0.16121070650482394
+466	capital	head of state|country of citizenship|X	capital	Y	161	65	620	202	0.15189137045572676
+467	capital	X|head of state|country of citizenship	capital	Y	161	65	620	202	0.15189137045572676
+468	capital	country of citizenship|follows|X	place of death	Y	181	185	1976	1952	0.09221311475409832
+469	capital	country of citizenship|X	place of death	Y	1316	444	4903	4903	0.09055680195798488
+470	capital	position held|country|X	place of death	Y	224	125	1436	1436	0.0870473537604457
+471	capital	employer|country|X	place of death	Y	218	102	1246	1246	0.0818619582664526
+472	capital	educated at|country|X	place of death	Y	265	124	1533	1533	0.08088714938030006
+473	capital	award received|country|X	place of death	Y	345	98	1646	1646	0.0595382746051033
+474	capital	country of citizenship|X	place of birth	Y	825	259	4947	4947	0.052354962603598176
+475	capital	place of birth|country|X	place of death	Y	550	43	1984	1984	0.021673387096774244
+476	capital	head of government|country of citizenship|X	capital	Y	168	8	1106	741	0.004077419057176068
+477	capital	X|head of government|country of citizenship	capital	Y	168	8	1106	741	0.004077419057176068
+478	capital	X	head of state	Y|country|head of state	1730	1	329	32	0.002083333333333326
+479	capital	X	head of government	Y|country|head of government	140	1	1673	562	0.0005931198102014923
+480	capital	country|X	head of government	Y|head of government	107	0	1237	1237	0.0
+481	capital	X	head of state	Y|country|head of government	263	0	387	27	0.0
+482	official language	X	continent	Y|country|continent	1896	37	204	39	0.308974358974359
+483	official language	X	currency	Y|country|currency	2983	32	925	319	0.038543744656597156
+484	official language	X	anthem	Y|country|anthem	1995	12	1656	484	0.01308539944903564
+485	official language	X	head of state	Y|country|head of state	3401	1	614	73	0.0015220700152207556
+486	official language	X	head of government	Y|country|head of government	168	0	531	7	0.0
+487	official language	X	head of state	Y|country|head of government	423	0	354	1	0.0
+488	currency	X	continent	Y|country|continent	287	282	617	284	0.6783199195171026
+489	currency	country|X	currency	Y	806	731	1870	872	0.5161378695208967
+490	currency	X|country	currency	Y	806	731	1870	872	0.5161378695208967
+491	currency	followed by|X	currency	Y	104	91	299	150	0.45905555555555544
+492	currency	X|followed by	currency	Y	104	91	299	150	0.45905555555555544
+493	currency	head of government|country of citizenship|X	currency	Y	2278	109	340	153	0.4426680436484358
+494	currency	X|head of government|country of citizenship	currency	Y	2278	109	340	153	0.4426680436484358
+495	currency	anthem|country|X	currency	Y	502	139	432	219	0.40139523084728557
+496	currency	X|anthem|country	currency	Y	502	139	432	219	0.40139523084728557
+497	currency	X	anthem	Y|country|anthem	738	133	1424	303	0.2975061568374813
+498	currency	X	capital	Y|country|capital	108	104	1285	242	0.25420061725933574
+499	currency	head of state|country of citizenship|X	currency	Y	1980	90	514	188	0.23408284977433913
+500	currency	X|head of state|country of citizenship	currency	Y	1980	90	514	188	0.23408284977433913
+501	currency	country|follows|X	currency	Y	167	94	634	338	0.20142998027613424
+502	currency	X|country|follows	currency	Y	167	94	634	338	0.20142998027613424
+503	currency	country|country|X	currency	Y	138	77	397	154	0.19570449391877998
+504	currency	X|country|country	currency	Y	138	77	397	154	0.19570449391877998
+505	currency	capital|country|X	currency	Y	1857	78	961	255	0.16121070650482394
+506	currency	X|capital|country	currency	Y	1857	78	961	255	0.16121070650482394
+507	currency	X	currency	Y|country|currency	752	26	829	117	0.058689500691564755
+508	currency	currency|country|X	currency	Y	752	26	829	117	0.058689500691564755
+509	currency	X|currency|country	currency	Y	752	26	829	117	0.058689500691564755
+510	currency	ethnic group|country|X	currency	Y	260	16	858	46	0.03963610364101988
+511	currency	X|ethnic group|country	currency	Y	260	16	858	46	0.03963610364101988
+512	currency	official language|country|X	currency	Y	2983	32	925	319	0.038543744656597156
+513	currency	X|official language|country	currency	Y	2983	32	925	319	0.038543744656597156
+514	currency	X	head of government	Y|country|head of government	197	0	537	3	0.0
+515	currency	X	head of state	Y|country|head of state	1733	0	289	2	0.0
+516	currency	X	head of state	Y|country|head of government	274	0	181	1	0.0
+517	position held	X	anthem	Y|country|anthem	133	56	141	67	0.5863632149809956
+518	position held	father|X	position held	Y	218	469	1264	618	0.47914722368605844
+519	position held	X|father	position held	Y	218	469	1264	618	0.47914722368605844
+520	position held	sibling|father|X	position held	Y	117	62	163	83	0.4629335523913837
+521	position held	X|sibling|father	position held	Y	117	62	163	83	0.4629335523913837
+522	position held	child|X	position held	Y	222	475	1369	666	0.4364866927366927
+523	position held	X|child	position held	Y	222	475	1369	666	0.4364866927366927
+524	position held	sibling|X	position held	Y	215	295	1074	410	0.40087541398837945
+525	position held	X|sibling	position held	Y	215	295	1074	410	0.40087541398837945
+526	position held	country of citizenship|head of government|X	position held	Y	11474	434	1225	1225	0.3542857142857143
+527	position held	X|country of citizenship|head of government	position held	Y	11474	434	1225	1225	0.3542857142857143
+528	position held	X	ethnic group	Y|country|ethnic group	300	265	931	285	0.28918128654970887
+529	position held	child|father|X	position held	Y	864	96	933	359	0.17945571914931235
+530	position held	X|child|father	position held	Y	864	96	933	359	0.17945571914931235
+531	position held	X	place of death	Y|country|capital	224	125	1436	1436	0.0870473537604457
+532	position held	X	religion or worldview	Y|religion or worldview	195	367	4734	4719	0.07649925831744009
+533	position held	place of death|head of government|X	position held	Y	624	12	650	86	0.02487328562909963
+534	position held	X|place of death|head of government	position held	Y	624	12	650	86	0.02487328562909963
+535	position held	place of birth|head of government|X	position held	Y	678	9	620	91	0.01758241758241763
+536	position held	X|place of birth|head of government	position held	Y	678	9	620	91	0.01758241758241763
+537	position held	country of citizenship|head of state|X	position held	Y	2640	0	1225	1225	0.0
+538	position held	X|country of citizenship|head of state	position held	Y	2640	0	1225	1225	0.0
+539	child	X	spouse	Y|mother	3350	2949	3199	3054	0.9458500951133564
+540	child	X	ethnic group	Y|ethnic group	240	2159	2383	2249	0.9312583370386839
+541	child	X	anthem	Y|sibling|anthem	155	27	30	28	0.9285714285714286
+542	child	spouse|X	child	Y	3012	911	1084	347	0.910356342344815
+543	child	X|spouse	child	Y	3012	911	1084	347	0.910356342344815
+544	child	X	spouse	Y|father	1370	1511	1773	1565	0.8980252548303667
+545	child	X	spouse	Y|sibling|father	1292	461	530	489	0.8950920245398774
+546	child	X	child	Y|sibling	9108	703	810	307	0.8926348172276511
+547	child	X|child	sibling	Y	9108	703	810	307	0.8926348172276511
+548	child	X	ethnic group	Y|sibling|ethnic group	256	384	457	421	0.8684877276326207
+549	child	spouse|X	child	Y|sibling	2067	264	315	122	0.8590163934426229
+550	child	X|spouse|child	sibling	Y	2067	264	315	122	0.8590163934426229
+551	child	X	spouse	Y|sibling|mother	2696	381	498	401	0.8049044056525353
+552	child	father|spouse|X	sibling	Y	1032	280	408	102	0.802677187506909
+553	child	mother|spouse|X	sibling	Y	1080	275	466	98	0.7865314205245556
+554	child	X	ethnic group	Y|father|ethnic group	765	301	393	379	0.7788038698328936
+555	child	X	ethnic group	Y|mother|ethnic group	148	275	380	355	0.7556338028169014
+556	child	X	religion or worldview	Y|religion or worldview	261	2598	3766	3260	0.7209662576687117
+557	child	X	place of burial	Y|mother|place of burial	522	440	649	609	0.6787082649151615
+558	child	X	anthem	Y|father|anthem	366	2	3	3	0.6666666666666667
+559	child	X	place of burial	Y|father|place of burial	1333	450	681	634	0.6658780231335436
+560	child	X	religion or worldview	Y|sibling|religion or worldview	280	421	791	549	0.5887674559805708
+561	child	X	religion or worldview	Y|mother|religion or worldview	240	320	571	509	0.5789129011132941
+562	child	X	religion or worldview	Y|father|religion or worldview	646	347	641	552	0.5706521739130435
+563	child	sibling|X	religion or worldview	Y|religion or worldview	118	420	884	549	0.5446461098100445
+564	child	X	anthem	Y|country of citizenship|anthem	249	48	124	63	0.5388888888888889
+565	child	X	place of burial	Y|place of burial	505	2144	4507	3949	0.4974086266565375
+566	child	X	position held	Y|position held	222	475	1369	666	0.4364866927366927
+567	child	X	eye color	Y|father|eye color	130	45	111	106	0.4056603773584906
+568	child	X	eye color	Y|mother|eye color	169	42	112	105	0.3761904761904762
+569	child	X	occupation	Y|occupation	176	445	1468	590	0.3697187134898996
+570	child	spouse|X	place of burial	Y|place of burial	153	599	1819	1520	0.3483552631578949
+571	child	X	employer	Y|father|employer	278	235	909	477	0.3376909254267745
+572	child	X	place of death	Y|place of birth	256	1014	3564	2736	0.3282803362573098
+573	child	X	place of death	Y|father|place of death	476	502	1728	1674	0.2945041816009558
+574	child	X	place of death	Y|sibling|place of birth	109	228	1138	636	0.26904387541179964
+575	child	X	place of burial	Y|sibling|place of burial	445	111	447	397	0.2649034424853065
+576	child	X	field of work	Y|father|field of work	567	132	706	291	0.22479272350406376
+577	child	X	place of death	Y|place of death	147	1029	4833	4403	0.22358619123325008
+578	child	X	occupation	Y|father|occupation	234	187	974	420	0.2061165421879706
+579	child	X	educated at	Y|father|educated at	476	153	1075	538	0.18599752168525374
+580	child	X	position held	Y|father|position held	864	96	933	359	0.17945571914931235
+581	child	X	award received	Y|mother|award received	298	23	106	26	0.12362637362637363
+582	child	X	sibling	Y|mother|sibling	685	28	172	37	0.10810810810810811
+583	child	sibling|X	place of burial	Y|place of burial	105	177	1879	1269	0.10555555555555562
+584	child	head of state|X	head of state	Y|sibling	1228	6	36	2	0.10344827586206895
+585	child	X	ethnic group	Y|country of citizenship|ethnic group	153	117	1207	298	0.09832214765100544
+586	child	head of state|spouse|X	head of state	Y	243	27	336	50	0.07076293995859217
+587	child	X	award received	Y|father|award received	536	24	354	26	0.052805201409320546
+588	child	head of state|X	head of state	Y	350	52	668	83	0.04743081478046707
+589	child	X	spouse	Y|mother|spouse	748	46	1213	1014	0.04158448389217617
+590	child	head of state|X	head of state	Y|child	197	14	263	13	0.032973166030139334
+591	child	head of state|child|X	head of state	Y	197	14	263	13	0.032973166030139334
+592	child	X	father	Y|father|father	2040	52	1800	1671	0.02230700179533207
+593	child	X	mother	Y|father|mother	3130	13	686	654	0.01911314984709478
+594	child	X	father	Y|mother|father	585	39	1812	1695	0.017620452310717738
+595	child	X	mother	Y|mother|mother	961	35	1760	1670	0.015898203592814353
+596	child	country|head of state|X	head of state	Y	197	28	1312	157	0.013345465574765014
+597	child	X	spouse	Y|father|spouse	2857	7	870	418	0.010526315789473606
+598	child	X	sibling	Y|father|sibling	2638	0	166	49	0.0
+599	child	head of government|X	head of state	Y|sibling	253	0	160	9	0.0
+600	author	follows|follows|X	author	Y	189	1090	1842	1773	0.5920285768001503
+601	author	X|follows|follows	author	Y	189	1090	1842	1773	0.5920285768001503
+602	author	followed by|followed by|X	author	Y	212	1046	1849	1767	0.5674872665534805
+603	author	X|followed by|followed by	author	Y	212	1046	1849	1767	0.5674872665534805
+604	author	follows|X	author	Y	671	2235	4794	4686	0.4628538910229052
+605	author	X|follows	author	Y	671	2235	4794	4686	0.4628538910229052
+606	author	followed by|X	author	Y	695	2192	4748	4636	0.4596545153868278
+607	author	X|followed by	author	Y	695	2192	4748	4636	0.4596545153868278
+608	member of sports team	X	league or competition	Y|league or competition|followed by	671	617	908	903	0.6799557032115171
+609	member of sports team	X	league or competition	Y|league or competition|follows	976	500	978	974	0.5118069815195072
+610	member of sports team	X	league or competition	Y|league or competition	6927	1236	4123	2142	0.30149837712862915
+611	member of sports team	X	ethnic group	Y|country|ethnic group	261	42	805	278	0.0349120703437249
+612	director	followed by|X	director	Y	156	1478	4515	4258	0.31903475810239545
+613	director	X|followed by	director	Y	156	1478	4515	4258	0.31903475810239545
+614	director	follows|X	director	Y	121	1434	4550	4240	0.3103282232704404
+615	director	X|follows	director	Y	121	1434	4550	4240	0.3103282232704404
+616	director	X|cast member	spouse	Y	140	37	4172	712	0.013084329633610836
+617	screenwriter	follows|X	screenwriter	Y	152	1277	2911	2051	0.41702827888834726
+618	screenwriter	X|follows	screenwriter	Y	152	1277	2911	2051	0.41702827888834726
+619	screenwriter	followed by|X	screenwriter	Y	153	1275	2934	2080	0.4110269938394937
+620	screenwriter	X|followed by	screenwriter	Y	153	1275	2934	2080	0.4110269938394937
+621	screenwriter	X|cast member	spouse	Y	102	20	2967	484	0.009449751047040822
+622	educated at	X	religion or worldview	Y|founded by|religion or worldview	120	877	1820	1752	0.49200913242009137
+623	educated at	sibling|X	educated at	Y	117	759	2399	1258	0.39124453139159077
+624	educated at	X|sibling	educated at	Y	117	759	2399	1258	0.39124453139159077
+625	educated at	X	ethnic group	Y|country|ethnic group	540	231	1463	731	0.19005927952576374
+626	educated at	child|father|X	educated at	Y	476	153	1075	538	0.18599752168525374
+627	educated at	X|child|father	educated at	Y	476	153	1075	538	0.18599752168525374
+628	educated at	X	place of death	Y|country|capital	265	124	1533	1533	0.08088714938030006
+629	educated at	place of birth|head of government|X	educated at	Y	355	48	1271	310	0.06559139784946233
+630	educated at	X|place of birth|head of government	educated at	Y	355	48	1271	310	0.06559139784946233
+631	educated at	X|country of citizenship|head of government	employer	Y	284	51	1328	1328	0.03840361445783136
+632	educated at	place of death|head of government|X	employer	Y	560	19	1306	249	0.027415426115489527
+633	educated at	X|country of citizenship|head of state	employer	Y	158	37	1395	1395	0.026523297491039433
+634	educated at	place of birth|head of government|X	employer	Y	340	15	1186	493	0.021974306964165025
+635	educated at	place of death|head of government|X	educated at	Y	235	19	1477	174	0.02174118984463802
+636	educated at	X|place of death|head of government	educated at	Y	235	19	1477	174	0.02174118984463802
+637	educated at	country of citizenship|head of government|X	educated at	Y	1143	7	1520	1520	0.004605263157894779
+638	educated at	X|country of citizenship|head of government	educated at	Y	1143	7	1520	1520	0.004605263157894779
+639	educated at	country of citizenship|head of government|X	employer	Y	1104	5	1221	1221	0.004095004095004073
+640	educated at	country of citizenship|head of state|X	educated at	Y	632	0	1520	1520	0.0
+641	educated at	X|country of citizenship|head of state	educated at	Y	632	0	1520	1520	0.0
+642	educated at	country of citizenship|head of state|X	employer	Y	675	0	1221	1221	0.0
+643	anthem	child|sibling|X	anthem	Y	155	27	30	28	0.9285714285714286
+644	anthem	X|child|sibling	anthem	Y	155	27	30	28	0.9285714285714286
+645	anthem	sibling|father|X	anthem	Y	120	27	30	30	0.9
+646	anthem	X|sibling|father	anthem	Y	120	27	30	30	0.9
+647	anthem	country of citizenship|head of state|X	anthem	Y	102	35	47	46	0.75
+648	anthem	X|country of citizenship|head of state	anthem	Y	102	35	47	46	0.75
+649	anthem	child|father|X	anthem	Y	366	2	3	3	0.6666666666666667
+650	anthem	X|child|father	anthem	Y	366	2	3	3	0.6666666666666667
+651	anthem	position held|country|X	anthem	Y	133	56	141	67	0.5863632149809956
+652	anthem	X|position held|country	anthem	Y	133	56	141	67	0.5863632149809956
+653	anthem	child|country of citizenship|X	anthem	Y	249	48	124	63	0.5388888888888889
+654	anthem	X|child|country of citizenship	anthem	Y	249	48	124	63	0.5388888888888889
+655	anthem	sibling|country of citizenship|X	anthem	Y	311	45	116	69	0.47270531400966187
+656	anthem	X|sibling|country of citizenship	anthem	Y	311	45	116	69	0.47270531400966187
+657	anthem	X	currency	Y|country|currency	502	139	432	219	0.40139523084728557
+658	anthem	award received|founded by|X	anthem	Y	102	22	76	48	0.32291666666666663
+659	anthem	X|award received|founded by	anthem	Y	102	22	76	48	0.32291666666666663
+660	anthem	currency|country|X	anthem	Y	738	133	1424	303	0.2975061568374813
+661	anthem	X|currency|country	anthem	Y	738	133	1424	303	0.2975061568374813
+662	anthem	head of state|country of citizenship|X	anthem	Y	1356	50	354	172	0.21067506459948326
+663	anthem	X|head of state|country of citizenship	anthem	Y	1356	50	354	172	0.21067506459948326
+664	anthem	country|head of state|X	anthem	Y	175	47	266	264	0.17803030303030298
+665	anthem	X|country|head of state	anthem	Y	175	47	266	264	0.17803030303030298
+666	anthem	capital|country|X	anthem	Y	904	163	1327	615	0.16242870047748093
+667	anthem	X|capital|country	anthem	Y	904	163	1327	615	0.16242870047748093
+668	anthem	X	head of state	Y|country|head of state	993	49	412	60	0.14036531279178377
+669	anthem	country|X	anthem	Y	203	130	1276	974	0.11040383299110212
+670	anthem	X|country	anthem	Y	203	130	1276	974	0.11040383299110212
+671	anthem	head of government|country of citizenship|X	anthem	Y	1543	41	527	315	0.08410052910052912
+672	anthem	X|head of government|country of citizenship	anthem	Y	1543	41	527	315	0.08410052910052912
+673	anthem	award received|country|X	anthem	Y	283	42	1135	118	0.07991058268716877
+674	anthem	X|award received|country	anthem	Y	283	42	1135	118	0.07991058268716877
+675	anthem	head of government|place of birth|X	anthem	Y	108	4	104	69	0.05797101449275366
+676	anthem	X|head of government|place of birth	anthem	Y	108	4	104	69	0.05797101449275366
+677	anthem	ethnic group|country|X	anthem	Y	192	8	566	56	0.03330366637970328
+678	anthem	X|ethnic group|country	anthem	Y	192	8	566	56	0.03330366637970328
+679	anthem	official language|country|X	anthem	Y	1995	12	1656	484	0.01308539944903564
+680	anthem	X|official language|country	anthem	Y	1995	12	1656	484	0.01308539944903564
+681	anthem	X	head of state	Y|country|head of government	137	0	380	62	0.0
+682	composer	followed by|X	composer	Y	174	2075	3421	2806	0.6393684451685164
+683	composer	X|followed by	composer	Y	174	2075	3421	2806	0.6393684451685164
+684	composer	follows|X	composer	Y	144	2120	3466	2870	0.6359743653558986
+685	composer	X|follows	composer	Y	144	2120	3466	2870	0.6359743653558986
+686	sexual orientation	spouse|X	sexual orientation	Y	106	171	225	221	0.7647058823529411
+687	sexual orientation	X|spouse	sexual orientation	Y	106	171	225	221	0.7647058823529411
+688	editor	follows|X	editor	Y	695	3920	4086	3815	0.9717602580905333
+689	editor	X|follows	editor	Y	695	3920	4086	3815	0.9717602580905333
+690	editor	followed by|X	editor	Y	700	3813	3974	3701	0.9714759178046127
+691	editor	X|followed by	editor	Y	700	3813	3974	3701	0.9714759178046127
+692	field of work	child|father|X	field of work	Y	567	132	706	291	0.22479272350406376
+693	field of work	X|child|father	field of work	Y	567	132	706	291	0.22479272350406376
+694	field of work	country of citizenship|head of state|X	field of work	Y	102	27	732	732	0.03688524590163933
+695	field of work	X|country of citizenship|head of state	field of work	Y	102	27	732	732	0.03688524590163933
+696	field of work	country of citizenship|head of government|X	field of work	Y	151	0	1607	1607	0.0
+697	field of work	X|country of citizenship|head of government	field of work	Y	151	0	1607	1607	0.0
+698	occupation	X	religion or worldview	Y|religion or worldview	2025	3776	4768	4643	0.8006676717639457
+699	occupation	sibling|X	occupation	Y	175	460	1422	530	0.4010812177710067
+700	occupation	X|sibling	occupation	Y	175	460	1422	530	0.4010812177710067
+701	occupation	child|X	occupation	Y	176	445	1468	590	0.3697187134898996
+702	occupation	X|child	occupation	Y	176	445	1468	590	0.3697187134898996
+703	occupation	spouse|X	occupation	Y	125	438	1286	539	0.36573026111788953
+704	occupation	X|spouse	occupation	Y	125	438	1286	539	0.36573026111788953
+705	occupation	child|father|X	occupation	Y	234	187	974	420	0.2061165421879706
+706	occupation	X|child|father	occupation	Y	234	187	974	420	0.2061165421879706
+707	occupation	country of citizenship|head of government|X	occupation	Y	3799	49	1404	702	0.03490028490028485
+708	occupation	X|country of citizenship|head of government	occupation	Y	3799	49	1404	702	0.03490028490028485
+709	occupation	country of citizenship|head of state|X	occupation	Y	1575	54	1554	1554	0.03474903474903479
+710	occupation	X|country of citizenship|head of state	occupation	Y	1575	54	1554	1554	0.03474903474903479
+711	occupation	place of death|head of government|X	occupation	Y	460	29	893	294	0.03259637188208653
+712	occupation	X|place of death|head of government	occupation	Y	460	29	893	294	0.03259637188208653
+713	occupation	place of birth|head of government|X	occupation	Y	523	17	1410	705	0.012056737588652444
+714	occupation	X|place of birth|head of government	occupation	Y	523	17	1410	705	0.012056737588652444
+715	employer	child|father|X	employer	Y	278	235	909	477	0.3376909254267745
+716	employer	X|child|father	employer	Y	278	235	909	477	0.3376909254267745
+717	employer	X	place of death	Y|country|capital	218	102	1246	1246	0.0818619582664526
+718	employer	X	ethnic group	Y|country|ethnic group	213	108	1329	324	0.08127572016460882
+719	employer	country of citizenship|head of government|X	educated at	Y	284	51	1328	1328	0.03840361445783136
+720	employer	X|place of death|head of government	educated at	Y	560	19	1306	249	0.027415426115489527
+721	employer	country of citizenship|head of state|X	educated at	Y	158	37	1395	1395	0.026523297491039433
+722	employer	X|place of birth|head of government	educated at	Y	340	15	1186	493	0.021974306964165025
+723	employer	country of citizenship|head of government|X	employer	Y	301	14	1175	1175	0.01191489361702125
+724	employer	X|country of citizenship|head of government	employer	Y	301	14	1175	1175	0.01191489361702125
+725	employer	country of citizenship|head of state|X	employer	Y	223	5	998	998	0.00501002004008011
+726	employer	X|country of citizenship|head of state	employer	Y	223	5	998	998	0.00501002004008011
+727	employer	X|country of citizenship|head of government	educated at	Y	1104	5	1221	1221	0.004095004095004073
+728	employer	X|country of citizenship|head of state	educated at	Y	675	0	1221	1221	0.0
+729	founded by	educated at|X	religion or worldview	Y|religion or worldview	120	877	1820	1752	0.49200913242009137
+730	founded by	award received|X	anthem	Y|anthem	102	22	76	48	0.32291666666666663
+731	founded by	country|X	continent	Y|continent	176	15	1967	1896	0.00665875527426163
+732	founded by	country of citizenship|X	award received	Y|award received	111	2	1192	1192	0.001677852348993314
+733	league or competition	sibling|X	league or competition	Y	106	979	1264	969	0.8398004815961472
+734	league or competition	X|sibling	league or competition	Y	106	979	1264	969	0.8398004815961472
+735	league or competition	member of sports team|X	league or competition	Y|followed by	671	617	908	903	0.6799557032115171
+736	league or competition	X|member of sports team|league or competition	followed by	Y	671	617	908	903	0.6799557032115171
+737	league or competition	member of sports team|X	league or competition	Y|follows	976	500	978	974	0.5118069815195072
+738	league or competition	X|member of sports team|league or competition	follows	Y	976	500	978	974	0.5118069815195072
+739	league or competition	X	league or competition	Y|follows	465	1063	2924	2559	0.3350918327471668
+740	league or competition	X|league or competition	follows	Y	465	1063	2924	2559	0.3350918327471668
+741	league or competition	member of sports team|X	league or competition	Y	6927	1236	4123	2142	0.30149837712862915
+742	league or competition	X|member of sports team	league or competition	Y	6927	1236	4123	2142	0.30149837712862915
+743	league or competition	X	league or competition	Y|followed by	465	830	2700	1848	0.20905483405483438
+744	league or competition	X|league or competition	followed by	Y	465	830	2700	1848	0.20905483405483438
+745	place of burial	spouse|X	place of burial	Y	437	3082	4592	4300	0.6791472868217054
+746	place of burial	X|spouse	place of burial	Y	437	3082	4592	4300	0.6791472868217054
+747	place of burial	child|mother|X	place of burial	Y	522	440	649	609	0.6787082649151615
+748	place of burial	X|child|mother	place of burial	Y	522	440	649	609	0.6787082649151615
+749	place of burial	child|father|X	place of burial	Y	1333	450	681	634	0.6658780231335436
+750	place of burial	X|child|father	place of burial	Y	1333	450	681	634	0.6658780231335436
+751	place of burial	father|X	place of burial	Y	254	2360	4653	4380	0.5095205479452055
+752	place of burial	X|father	place of burial	Y	254	2360	4653	4380	0.5095205479452055
+753	place of burial	mother|X	place of burial	Y	108	2323	4655	4415	0.498074745186863
+754	place of burial	X|mother	place of burial	Y	108	2323	4655	4415	0.498074745186863
+755	place of burial	child|X	place of burial	Y	505	2144	4507	3949	0.4974086266565375
+756	place of burial	X|child	place of burial	Y	505	2144	4507	3949	0.4974086266565375
+757	place of burial	sibling|father|X	place of burial	Y	225	168	439	392	0.4102891156462585
+758	place of burial	X|sibling|father	place of burial	Y	225	168	439	392	0.4102891156462585
+759	place of burial	spouse|child|X	place of burial	Y	153	599	1819	1520	0.3483552631578949
+760	place of burial	X|spouse|child	place of burial	Y	153	599	1819	1520	0.3483552631578949
+761	place of burial	sibling|X	place of burial	Y	393	1420	4537	3801	0.3360957642725598
+762	place of burial	X|sibling	place of burial	Y	393	1420	4537	3801	0.3360957642725598
+763	place of burial	sibling|mother|X	place of burial	Y	131	159	545	511	0.304631441617743
+764	place of burial	X|sibling|mother	place of burial	Y	131	159	545	511	0.304631441617743
+765	place of burial	child|sibling|X	place of burial	Y	445	111	447	397	0.2649034424853065
+766	place of burial	X|child|sibling	place of burial	Y	445	111	447	397	0.2649034424853065
+767	place of burial	place of death|head of government|X	place of burial	Y	550	218	1381	433	0.18398768283294697
+768	place of burial	X|place of death|head of government	place of burial	Y	550	218	1381	433	0.18398768283294697
+769	place of burial	X	place of death	Y|country|capital	207	405	1936	1509	0.18257123923127905
+770	place of burial	sibling|child|X	place of burial	Y	105	177	1879	1269	0.10555555555555562
+771	place of burial	X|sibling|child	place of burial	Y	105	177	1879	1269	0.10555555555555562
+772	place of burial	place of birth|head of government|X	place of burial	Y	254	65	1265	331	0.07888553205773763
+773	place of burial	X|place of birth|head of government	place of burial	Y	254	65	1265	331	0.07888553205773763
+774	place of burial	X	ethnic group	Y|country|ethnic group	220	184	1859	849	0.07067137809187463
+775	place of burial	country of citizenship|head of state|X	place of burial	Y	557	18	1712	857	0.010501750291715295
+776	place of burial	X|country of citizenship|head of state	place of burial	Y	557	18	1712	857	0.010501750291715295
+777	place of burial	country of citizenship|head of government|X	place of burial	Y	463	3	1972	1972	0.0015212981744422427
+778	place of burial	X|country of citizenship|head of government	place of burial	Y	463	3	1972	1972	0.0015212981744422427
+779	religion or worldview	occupation|X	religion or worldview	Y	2025	3776	4768	4643	0.8006676717639457
+780	religion or worldview	X|occupation	religion or worldview	Y	2025	3776	4768	4643	0.8006676717639457
+781	religion or worldview	father|X	religion or worldview	Y	183	3177	4478	3989	0.7378039608924543
+782	religion or worldview	X|father	religion or worldview	Y	183	3177	4478	3989	0.7378039608924543
+783	religion or worldview	child|X	religion or worldview	Y	261	2598	3766	3260	0.7209662576687117
+784	religion or worldview	X|child	religion or worldview	Y	261	2598	3766	3260	0.7209662576687117
+785	religion or worldview	sibling|X	religion or worldview	Y	330	2533	3682	3164	0.7182732827644334
+786	religion or worldview	X|sibling	religion or worldview	Y	330	2533	3682	3164	0.7182732827644334
+787	religion or worldview	spouse|X	religion or worldview	Y	128	2638	4272	3792	0.6435415410890094
+788	religion or worldview	X|spouse	religion or worldview	Y	128	2638	4272	3792	0.6435415410890094
+789	religion or worldview	sibling|father|X	religion or worldview	Y	258	243	425	372	0.6030465949820788
+790	religion or worldview	X|sibling|father	religion or worldview	Y	258	243	425	372	0.6030465949820788
+791	religion or worldview	child|sibling|X	religion or worldview	Y	280	421	791	549	0.5887674559805708
+792	religion or worldview	X|child|sibling	religion or worldview	Y	280	421	791	549	0.5887674559805708
+793	religion or worldview	child|mother|X	religion or worldview	Y	240	320	571	509	0.5789129011132941
+794	religion or worldview	X|child|mother	religion or worldview	Y	240	320	571	509	0.5789129011132941
+795	religion or worldview	sibling|mother|X	religion or worldview	Y	103	293	532	462	0.5743145743145743
+796	religion or worldview	X|sibling|mother	religion or worldview	Y	103	293	532	462	0.5743145743145743
+797	religion or worldview	child|father|X	religion or worldview	Y	646	347	641	552	0.5706521739130435
+798	religion or worldview	X|child|father	religion or worldview	Y	646	347	641	552	0.5706521739130435
+799	religion or worldview	sibling|child|X	religion or worldview	Y	118	420	884	549	0.5446461098100445
+800	religion or worldview	X|sibling|child	religion or worldview	Y	118	420	884	549	0.5446461098100445
+801	religion or worldview	educated at|founded by|X	religion or worldview	Y	120	877	1820	1752	0.49200913242009137
+802	religion or worldview	X|educated at|founded by	religion or worldview	Y	120	877	1820	1752	0.49200913242009137
+803	religion or worldview	country|ethnic group|X	religion or worldview	Y	135	687	1936	1936	0.3548553719008265
+804	religion or worldview	X|country|ethnic group	religion or worldview	Y	135	687	1936	1936	0.3548553719008265
+805	religion or worldview	place of birth|head of government|X	religion or worldview	Y	103	161	677	283	0.2956419316843343
+806	religion or worldview	X|place of birth|head of government	religion or worldview	Y	103	161	677	283	0.2956419316843343
+807	religion or worldview	country|head of government|X	religion or worldview	Y	1639	444	1948	1488	0.2875224014336919
+808	religion or worldview	X|country|head of government	religion or worldview	Y	1639	444	1948	1488	0.2875224014336919
+809	religion or worldview	place of death|capital of|X	religion or worldview	Y	228	347	1712	1092	0.22725885225885345
+810	religion or worldview	X|place of death|capital of	religion or worldview	Y	228	347	1712	1092	0.22725885225885345
+811	religion or worldview	place of death|country|X	religion or worldview	Y	462	312	1872	1368	0.1983430799220277
+812	religion or worldview	X|place of death|country	religion or worldview	Y	462	312	1872	1368	0.1983430799220277
+813	religion or worldview	place of death|head of government|X	religion or worldview	Y	133	146	844	417	0.18784972022382107
+814	religion or worldview	X|place of death|head of government	religion or worldview	Y	133	146	844	417	0.18784972022382107
+815	religion or worldview	country of citizenship|head of state|X	religion or worldview	Y	2592	419	1975	1213	0.17312448474855735
+816	religion or worldview	X|country of citizenship|head of state	religion or worldview	Y	2592	419	1975	1213	0.17312448474855735
+817	religion or worldview	place of birth|capital of|X	religion or worldview	Y	164	250	1813	1158	0.15400115141047865
+818	religion or worldview	X|place of birth|capital of	religion or worldview	Y	164	250	1813	1158	0.15400115141047865
+819	religion or worldview	country of citizenship|X	religion or worldview	Y	203	563	4025	2274	0.1355907358545846
+820	religion or worldview	X|country of citizenship	religion or worldview	Y	203	563	4025	2274	0.1355907358545846
+821	religion or worldview	place of birth|country|X	religion or worldview	Y	388	267	1865	1265	0.12252964426877555
+822	religion or worldview	X|place of birth|country	religion or worldview	Y	388	267	1865	1265	0.12252964426877555
+823	religion or worldview	position held|X	religion or worldview	Y	195	367	4734	4719	0.07649925831744009
+824	religion or worldview	X|position held	religion or worldview	Y	195	367	4734	4719	0.07649925831744009
+825	religion or worldview	country of citizenship|head of government|X	religion or worldview	Y	2648	102	1972	1962	0.051987767584097844
+826	religion or worldview	X|country of citizenship|head of government	religion or worldview	Y	2648	102	1972	1962	0.051987767584097844
+827	religion or worldview	country of citizenship|ethnic group|X	religion or worldview	Y	242	94	1971	1971	0.047691527143581935
+828	religion or worldview	X|country of citizenship|ethnic group	religion or worldview	Y	242	94	1971	1971	0.047691527143581935
+829	religion or worldview	country of citizenship|follows|X	religion or worldview	Y	120	53	1485	1440	0.03541666666666665
+830	religion or worldview	X|country of citizenship|follows	religion or worldview	Y	120	53	1485	1440	0.03541666666666665
+831	religion or worldview	country|head of state|X	religion or worldview	Y	645	34	1976	1236	0.014158576051779947
+832	religion or worldview	X|country|head of state	religion or worldview	Y	645	34	1976	1236	0.014158576051779947
+833	follows	X	editor	Y|editor	695	3920	4086	3815	0.9717602580905333
+834	follows	country|X	continent	Y|continent	726	1754	1870	1784	0.9657137518684604
+835	follows	X	composer	Y|composer	144	2120	3466	2870	0.6359743653558986
+836	follows	X	author	Y|follows|author	189	1090	1842	1773	0.5920285768001503
+837	follows	follows|X	author	Y|author	189	1090	1842	1773	0.5920285768001503
+838	follows	member of sports team|league or competition|X	league or competition	Y	976	500	978	974	0.5118069815195072
+839	follows	X	author	Y|author	671	2235	4794	4686	0.4628538910229052
+840	follows	X	screenwriter	Y|screenwriter	152	1277	2911	2051	0.41702827888834726
+841	follows	league or competition|X	league or competition	Y	465	1063	2924	2559	0.3350918327471668
+842	follows	X	director	Y|director	121	1434	4550	4240	0.3103282232704404
+843	follows	country|X	currency	Y|currency	167	94	634	338	0.20142998027613424
+844	follows	X	head of state	Y|country|head of state	143	49	830	92	0.09608350586611458
+845	follows	country of citizenship|X	place of death	Y|capital	181	185	1976	1952	0.09221311475409832
+846	follows	country of citizenship|X	religion or worldview	Y|religion or worldview	120	53	1485	1440	0.03541666666666665
+847	follows	country of citizenship|X	award received	Y|award received	117	20	1155	1125	0.011259259259259302
+848	followed by	X	editor	Y|editor	700	3813	3974	3701	0.9714759178046127
+849	followed by	member of sports team|league or competition|X	league or competition	Y	671	617	908	903	0.6799557032115171
+850	followed by	X	composer	Y|composer	174	2075	3421	2806	0.6393684451685164
+851	followed by	X	author	Y|followed by|author	212	1046	1849	1767	0.5674872665534805
+852	followed by	followed by|X	author	Y|author	212	1046	1849	1767	0.5674872665534805
+853	followed by	X	author	Y|author	695	2192	4748	4636	0.4596545153868278
+854	followed by	X	currency	Y|currency	104	91	299	150	0.45905555555555544
+855	followed by	X	screenwriter	Y|screenwriter	153	1275	2934	2080	0.4110269938394937
+856	followed by	X	director	Y|director	156	1478	4515	4258	0.31903475810239545
+857	followed by	league or competition|X	league or competition	Y	465	830	2700	1848	0.20905483405483438
+858	followed by	country|X	continent	Y|continent	406	324	1745	1672	0.1784290271132376
+859	cast member	X	director	Y|spouse	140	37	4172	712	0.013084329633610836
+860	cast member	X	screenwriter	Y|spouse	102	20	2967	484	0.009449751047040822
+861	award received	X	anthem	Y|founded by|anthem	102	22	76	48	0.32291666666666663
+862	award received	sibling|X	award received	Y	105	101	490	120	0.2820527944010244
+863	award received	X|sibling	award received	Y	105	101	490	120	0.2820527944010244
+864	award received	child|mother|X	award received	Y	298	23	106	26	0.12362637362637363
+865	award received	X|child|mother	award received	Y	298	23	106	26	0.12362637362637363
+866	award received	X	ethnic group	Y|country|ethnic group	542	101	1134	472	0.08674334140435769
+867	award received	X	anthem	Y|country|anthem	283	42	1135	118	0.07991058268716877
+868	award received	X	place of death	Y|country|capital	345	98	1646	1646	0.0595382746051033
+869	award received	child|father|X	award received	Y	536	24	354	26	0.052805201409320546
+870	award received	X|child|father	award received	Y	536	24	354	26	0.052805201409320546
+871	award received	place of death|head of government|X	award received	Y	111	3	1244	70	0.01551820728291331
+872	award received	X|place of death|head of government	award received	Y	111	3	1244	70	0.01551820728291331
+873	award received	country of citizenship|follows|X	award received	Y	117	20	1155	1125	0.011259259259259302
+874	award received	X|country of citizenship|follows	award received	Y	117	20	1155	1125	0.011259259259259302
+875	award received	country of citizenship|head of state|X	award received	Y	2195	10	1241	1241	0.008058017727639033
+876	award received	X|country of citizenship|head of state	award received	Y	2195	10	1241	1241	0.008058017727639033
+877	award received	country of citizenship|founded by|X	award received	Y	111	2	1192	1192	0.001677852348993314
+878	award received	X|country of citizenship|founded by	award received	Y	111	2	1192	1192	0.001677852348993314
+879	award received	country of citizenship|head of government|X	award received	Y	1749	2	1241	1241	0.0016116035455278066
+880	award received	X|country of citizenship|head of government	award received	Y	1749	2	1241	1241	0.0016116035455278066
+881	award received	country|head of state|X	award received	Y	199	0	1394	322	0.0
+882	award received	X|country|head of state	award received	Y	199	0	1394	322	0.0
+883	ethnic group	sibling|X	ethnic group	Y	294	2053	2168	2042	0.9593698987920339
+884	ethnic group	X|sibling	ethnic group	Y	294	2053	2168	2042	0.9593698987920339
+885	ethnic group	father|X	ethnic group	Y	161	2332	2456	2407	0.9547154133776485
+886	ethnic group	X|father	ethnic group	Y	161	2332	2456	2407	0.9547154133776485
+887	ethnic group	child|X	ethnic group	Y	240	2159	2383	2249	0.9312583370386839
+888	ethnic group	X|child	ethnic group	Y	240	2159	2383	2249	0.9312583370386839
+889	ethnic group	sibling|father|X	ethnic group	Y	160	588	654	621	0.9115942028985508
+890	ethnic group	X|sibling|father	ethnic group	Y	160	588	654	621	0.9115942028985508
+891	ethnic group	child|sibling|X	ethnic group	Y	256	384	457	421	0.8684877276326207
+892	ethnic group	X|child|sibling	ethnic group	Y	256	384	457	421	0.8684877276326207
+893	ethnic group	place of death|head of government|X	ethnic group	Y	252	991	1482	1170	0.7858974358974361
+894	ethnic group	X|place of death|head of government	ethnic group	Y	252	991	1482	1170	0.7858974358974361
+895	ethnic group	child|father|X	ethnic group	Y	765	301	393	379	0.7788038698328936
+896	ethnic group	X|child|father	ethnic group	Y	765	301	393	379	0.7788038698328936
+897	ethnic group	child|mother|X	ethnic group	Y	148	275	380	355	0.7556338028169014
+898	ethnic group	X|child|mother	ethnic group	Y	148	275	380	355	0.7556338028169014
+899	ethnic group	place of birth|capital of|X	ethnic group	Y	128	577	1895	711	0.6681685754470563
+900	ethnic group	X|place of birth|capital of	ethnic group	Y	128	577	1895	711	0.6681685754470563
+901	ethnic group	place of death|capital of|X	ethnic group	Y	171	797	1953	1260	0.589097694633409
+902	ethnic group	X|place of death|capital of	ethnic group	Y	171	797	1953	1260	0.589097694633409
+903	ethnic group	place of birth|country|X	ethnic group	Y	786	1076	1935	1935	0.5560723514211886
+904	ethnic group	X|place of birth|country	ethnic group	Y	786	1076	1935	1935	0.5560723514211886
+905	ethnic group	country of citizenship|X	ethnic group	Y	1432	2600	4899	4869	0.533477100020538
+906	ethnic group	X|country of citizenship	ethnic group	Y	1432	2600	4899	4869	0.533477100020538
+907	ethnic group	place of birth|head of government|X	ethnic group	Y	212	383	1207	730	0.38881278538812647
+908	ethnic group	X|place of birth|head of government	ethnic group	Y	212	383	1207	730	0.38881278538812647
+909	ethnic group	country|X	religion or worldview	Y|religion or worldview	135	687	1936	1936	0.3548553719008265
+910	ethnic group	position held|country|X	ethnic group	Y	300	265	931	285	0.28918128654970887
+911	ethnic group	X|position held|country	ethnic group	Y	300	265	931	285	0.28918128654970887
+912	ethnic group	place of death|country|X	ethnic group	Y	456	342	1642	720	0.2780555555555545
+913	ethnic group	X|place of death|country	ethnic group	Y	456	342	1642	720	0.2780555555555545
+914	ethnic group	country of citizenship|head of government|X	ethnic group	Y	784	330	1447	1040	0.25368589743589753
+915	ethnic group	X|country of citizenship|head of government	ethnic group	Y	784	330	1447	1040	0.25368589743589753
+916	ethnic group	educated at|country|X	ethnic group	Y	540	231	1463	731	0.19005927952576374
+917	ethnic group	X|educated at|country	ethnic group	Y	540	231	1463	731	0.19005927952576374
+918	ethnic group	sibling|country of citizenship|X	ethnic group	Y	125	149	1097	275	0.14717171717171607
+919	ethnic group	X|sibling|country of citizenship	ethnic group	Y	125	149	1097	275	0.14717171717171607
+920	ethnic group	child|country of citizenship|X	ethnic group	Y	153	117	1207	298	0.09832214765100544
+921	ethnic group	X|child|country of citizenship	ethnic group	Y	153	117	1207	298	0.09832214765100544
+922	ethnic group	award received|country|X	ethnic group	Y	542	101	1134	472	0.08674334140435769
+923	ethnic group	X|award received|country	ethnic group	Y	542	101	1134	472	0.08674334140435769
+924	ethnic group	employer|country|X	ethnic group	Y	213	108	1329	324	0.08127572016460882
+925	ethnic group	X|employer|country	ethnic group	Y	213	108	1329	324	0.08127572016460882
+926	ethnic group	place of burial|country|X	ethnic group	Y	220	184	1859	849	0.07067137809187463
+927	ethnic group	X|place of burial|country	ethnic group	Y	220	184	1859	849	0.07067137809187463
+928	ethnic group	spouse|country of citizenship|X	ethnic group	Y	127	115	1685	675	0.06683950617283974
+929	ethnic group	X|spouse|country of citizenship	ethnic group	Y	127	115	1685	675	0.06683950617283974
+930	ethnic group	head of state|country of citizenship|X	ethnic group	Y	130	5	68	13	0.06239316239316228
+931	ethnic group	X|head of state|country of citizenship	ethnic group	Y	130	5	68	13	0.06239316239316228
+932	ethnic group	country of citizenship|X	religion or worldview	Y|religion or worldview	242	94	1971	1971	0.047691527143581935
+933	ethnic group	country of citizenship|head of state|X	ethnic group	Y	1975	40	1507	880	0.040909090909090895
+934	ethnic group	X|country of citizenship|head of state	ethnic group	Y	1975	40	1507	880	0.040909090909090895
+935	ethnic group	X	currency	Y|country|currency	260	16	858	46	0.03963610364101988
+936	ethnic group	member of sports team|country|X	ethnic group	Y	261	42	805	278	0.0349120703437249
+937	ethnic group	X|member of sports team|country	ethnic group	Y	261	42	805	278	0.0349120703437249
+938	ethnic group	X	anthem	Y|country|anthem	192	8	566	56	0.03330366637970328
+939	ethnic group	X	head of state	Y|country of citizenship|head of state	199	4	114	8	0.027058823529411802
+940	ethnic group	X	head of state	Y|country|head of state	637	0	194	19	0.0
+941	eye color	sibling|X	eye color	Y	155	325	659	561	0.5344622697563874
+942	eye color	X|sibling	eye color	Y	155	325	659	561	0.5344622697563874
+943	eye color	child|father|X	eye color	Y	130	45	111	106	0.4056603773584906
+944	eye color	X|child|father	eye color	Y	130	45	111	106	0.4056603773584906
+945	eye color	child|mother|X	eye color	Y	169	42	112	105	0.3761904761904762
+946	eye color	X|child|mother	eye color	Y	169	42	112	105	0.3761904761904762
+947	eye color	country of citizenship|head of state|X	eye color	Y	461	586	1887	1870	0.308288770053476
+948	eye color	X|country of citizenship|head of state	eye color	Y	461	586	1887	1870	0.308288770053476
+949	eye color	country of citizenship|head of government|X	eye color	Y	1021	211	1974	1974	0.10688956433637287
+950	eye color	X|country of citizenship|head of government	eye color	Y	1021	211	1974	1974	0.10688956433637287
+951	capital of	place of birth|X	ethnic group	Y|ethnic group	128	577	1895	711	0.6681685754470563
+952	capital of	place of death|X	ethnic group	Y|ethnic group	171	797	1953	1260	0.589097694633409
+953	capital of	X	continent	Y|country|continent	115	326	904	333	0.5847430764097432
+954	capital of	place of death|X	religion or worldview	Y|religion or worldview	228	347	1712	1092	0.22725885225885345
+955	capital of	place of birth|X	religion or worldview	Y|religion or worldview	164	250	1813	1158	0.15400115141047865
+956	capital of	head of government|place of death|X	capital of	Y	541	3	476	49	0.00405030433225928
+957	capital of	X|head of government|place of death	capital of	Y	541	3	476	49	0.00405030433225928
+958	capital of	head of government|place of birth|X	capital of	Y	709	1	261	38	0.002024291497975783
+959	capital of	X|head of government|place of birth	capital of	Y	709	1	261	38	0.002024291497975783
+960	sibling	X	father	Y|father	6198	1680	1781	1695	0.968180924287119
+961	sibling	X	ethnic group	Y|ethnic group	294	2053	2168	2042	0.9593698987920339
+962	sibling	child|X	anthem	Y|anthem	155	27	30	28	0.9285714285714286
+963	sibling	X	father	Y|mother|spouse	1802	524	620	529	0.9183049779458097
+964	sibling	X	ethnic group	Y|father|ethnic group	160	588	654	621	0.9115942028985508
+965	sibling	X	anthem	Y|father|anthem	120	27	30	30	0.9
+966	sibling	child|X	spouse	Y|father	1292	461	530	489	0.8950920245398774
+967	sibling	child|X	child	Y	9108	703	810	307	0.8926348172276511
+968	sibling	child|X	ethnic group	Y|ethnic group	256	384	457	421	0.8684877276326207
+969	sibling	X	mother	Y|mother	6722	1433	1936	1499	0.8651084850217605
+970	sibling	spouse|child|X	child	Y	2067	264	315	122	0.8590163934426229
+971	sibling	X	league or competition	Y|league or competition	106	979	1264	969	0.8398004815961472
+972	sibling	X	mother	Y|father|spouse	3713	324	491	332	0.8210962899215911
+973	sibling	child|X	spouse	Y|mother	2696	381	498	401	0.8049044056525353
+974	sibling	X|father|spouse	child	Y	1032	280	408	102	0.802677187506909
+975	sibling	X|mother|spouse	child	Y	1080	275	466	98	0.7865314205245556
+976	sibling	X	religion or worldview	Y|religion or worldview	330	2533	3682	3164	0.7182732827644334
+977	sibling	X	religion or worldview	Y|father|religion or worldview	258	243	425	372	0.6030465949820788
+978	sibling	child|X	religion or worldview	Y|religion or worldview	280	421	791	549	0.5887674559805708
+979	sibling	X	place of birth	Y|place of birth	251	1704	3455	2588	0.5775770650867253
+980	sibling	X	religion or worldview	Y|mother|religion or worldview	103	293	532	462	0.5743145743145743
+981	sibling	X	religion or worldview	Y|child|religion or worldview	118	420	884	549	0.5446461098100445
+982	sibling	X	eye color	Y|eye color	155	325	659	561	0.5344622697563874
+983	sibling	X	anthem	Y|country of citizenship|anthem	311	45	116	69	0.47270531400966187
+984	sibling	X	position held	Y|father|position held	117	62	163	83	0.4629335523913837
+985	sibling	X	place of burial	Y|father|place of burial	225	168	439	392	0.4102891156462585
+986	sibling	X	occupation	Y|occupation	175	460	1422	530	0.4010812177710067
+987	sibling	X	position held	Y|position held	215	295	1074	410	0.40087541398837945
+988	sibling	X	educated at	Y|educated at	117	759	2399	1258	0.39124453139159077
+989	sibling	X	place of burial	Y|place of burial	393	1420	4537	3801	0.3360957642725598
+990	sibling	X	place of burial	Y|mother|place of burial	131	159	545	511	0.304631441617743
+991	sibling	X	award received	Y|award received	105	101	490	120	0.2820527944010244
+992	sibling	child|X	place of death	Y|place of birth	109	228	1138	636	0.26904387541179964
+993	sibling	child|X	place of burial	Y|place of burial	445	111	447	397	0.2649034424853065
+994	sibling	X	place of death	Y|place of death	106	559	4305	2186	0.19568779548193982
+995	sibling	head of state|X	head of state	Y|father	1106	24	77	40	0.19208333333333338
+996	sibling	X	ethnic group	Y|country of citizenship|ethnic group	125	149	1097	275	0.14717171717171607
+997	sibling	child|mother|X	sibling	Y	685	28	172	37	0.10810810810810811
+998	sibling	X|child|mother	sibling	Y	685	28	172	37	0.10810810810810811
+999	sibling	X	place of burial	Y|child|place of burial	105	177	1879	1269	0.10555555555555562
+1000	sibling	head of state|child|X	head of state	Y	1228	6	36	2	0.10344827586206895
+1001	sibling	head of government|X	head of state	Y|father	235	4	118	58	0.05517241379310345
+1002	sibling	head of state|X	head of state	Y	189	40	591	98	0.021162050043567637
+1003	sibling	child|father|X	sibling	Y	2638	0	166	49	0.0
+1004	sibling	X|child|father	sibling	Y	2638	0	166	49	0.0
+1005	sibling	country|head of state|X	head of state	Y	112	0	1135	143	0.0
+1006	sibling	head of government|child|X	head of state	Y	253	0	160	9	0.0

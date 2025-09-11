@@ -1,0 +1,138 @@
+	condition	subject_entity	relation	object_entity
+0	anthem	sibling|father|X	anthem	Y
+1	anthem	child|sibling|X	anthem	Y
+2	anthem	X|child|sibling	anthem	Y
+3	anthem	X|country of citizenship|head of state	anthem	Y
+4	anthem	country of citizenship|head of state|X	anthem	Y
+5	anthem	X|sibling|father	anthem	Y
+6	capital	X	continent	Y|country|continent
+7	capital	Y	capital of	X
+8	capital of	Y	capital	X
+9	child	X	religion or worldview	Y|religion or worldview
+10	child	X	spouse	Y|sibling|father
+11	child	X|spouse|child	sibling	Y
+12	child	X	ethnic group	Y|father|ethnic group
+13	child	X|child	sibling	Y
+14	child	X	child	Y|sibling
+15	child	Y	father	X
+16	child	mother|spouse|X	sibling	Y
+17	child	spouse|X	child	Y
+18	child	X	anthem	Y|sibling|anthem
+19	child	X	ethnic group	Y|mother|ethnic group
+20	child	X	spouse	Y|father
+21	child	spouse|X	child	Y|sibling
+22	child	X|spouse	child	Y
+23	child	X	ethnic group	Y|ethnic group
+24	child	X	spouse	Y|mother
+25	child	X	spouse	Y|sibling|mother
+26	child	father|spouse|X	sibling	Y
+27	child	X	ethnic group	Y|sibling|ethnic group
+28	continent	country|X	continent	Y
+29	continent	X|capital|country	continent	Y
+30	continent	X|country|follows	continent	Y
+31	continent	country|follows|X	continent	Y
+32	continent	capital|country|X	continent	Y
+33	continent	X|country	continent	Y
+34	country	X	continent	Y|continent
+35	country	capital|X	continent	Y|continent
+36	country	X	continent	Y|follows|continent
+37	country of citizenship	X	anthem	Y|head of state|anthem
+38	editor	followed by|X	editor	Y
+39	editor	X|follows	editor	Y
+40	editor	follows|X	editor	Y
+41	editor	X|followed by	editor	Y
+42	ethnic group	sibling|X	ethnic group	Y
+43	ethnic group	child|X	ethnic group	Y
+44	ethnic group	X|child|sibling	ethnic group	Y
+45	ethnic group	child|father|X	ethnic group	Y
+46	ethnic group	sibling|father|X	ethnic group	Y
+47	ethnic group	X|child|mother	ethnic group	Y
+48	ethnic group	father|X	ethnic group	Y
+49	ethnic group	X|father	ethnic group	Y
+50	ethnic group	child|mother|X	ethnic group	Y
+51	ethnic group	X|child	ethnic group	Y
+52	ethnic group	X|place of death|head of government	ethnic group	Y
+53	ethnic group	child|sibling|X	ethnic group	Y
+54	ethnic group	place of death|head of government|X	ethnic group	Y
+55	ethnic group	X|child|father	ethnic group	Y
+56	ethnic group	X|sibling|father	ethnic group	Y
+57	ethnic group	X|sibling	ethnic group	Y
+58	father	sibling|X	ethnic group	Y|ethnic group
+59	father	Y	child	X
+60	father	child|X	ethnic group	Y|ethnic group
+61	father	X	mother	Y|spouse
+62	father	X|sibling|mother	spouse	Y
+63	father	X	sibling	Y|spouse|child
+64	father	sibling|X	father	Y
+65	father	sibling|X	anthem	Y|anthem
+66	father	X|mother	spouse	Y
+67	father	sibling|X	mother	Y|spouse
+68	father	child|X	spouse	Y
+69	father	X|sibling	father	Y
+70	father	child|sibling|X	spouse	Y
+71	father	X	religion or worldview	Y|religion or worldview
+72	father	X	ethnic group	Y|ethnic group
+73	followed by	X	editor	Y|editor
+74	followed by	Y	follows	X
+75	follows	Y	followed by	X
+76	follows	country|X	continent	Y|continent
+77	follows	X	editor	Y|editor
+78	head of government	place of death|X	ethnic group	Y|ethnic group
+79	head of state	country of citizenship|X	anthem	Y|anthem
+80	league or competition	X|sibling	league or competition	Y
+81	league or competition	sibling|X	league or competition	Y
+82	mother	X	father	Y|spouse
+83	mother	child|X	spouse	Y
+84	mother	X|father	spouse	Y
+85	mother	X|sibling|father	spouse	Y
+86	mother	X	sibling	Y|spouse|child
+87	mother	child|X	ethnic group	Y|ethnic group
+88	mother	child|sibling|X	spouse	Y
+89	mother	Y	child	X
+90	mother	X|sibling	mother	Y
+91	mother	sibling|X	mother	Y
+92	mother	sibling|X	father	Y|spouse
+93	occupation	X	religion or worldview	Y|religion or worldview
+94	place of death	X	ethnic group	Y|head of government|ethnic group
+95	religion or worldview	X|child	religion or worldview	Y
+96	religion or worldview	father|X	religion or worldview	Y
+97	religion or worldview	X|sibling	religion or worldview	Y
+98	religion or worldview	X|occupation	religion or worldview	Y
+99	religion or worldview	occupation|X	religion or worldview	Y
+100	religion or worldview	X|father	religion or worldview	Y
+101	religion or worldview	sibling|X	religion or worldview	Y
+102	religion or worldview	child|X	religion or worldview	Y
+103	sexual orientation	X|spouse	sexual orientation	Y
+104	sexual orientation	spouse|X	sexual orientation	Y
+105	sibling	X|mother|spouse	child	Y
+106	sibling	X	anthem	Y|father|anthem
+107	sibling	X|father|spouse	child	Y
+108	sibling	child|X	child	Y
+109	sibling	X	ethnic group	Y|ethnic group
+110	sibling	X	league or competition	Y|league or competition
+111	sibling	child|X	spouse	Y|father
+112	sibling	X	father	Y|mother|spouse
+113	sibling	Y	sibling	X
+114	sibling	spouse|child|X	child	Y
+115	sibling	child|X	anthem	Y|anthem
+116	sibling	X	mother	Y|father|spouse
+117	sibling	X	ethnic group	Y|father|ethnic group
+118	sibling	X	religion or worldview	Y|religion or worldview
+119	sibling	child|X	ethnic group	Y|ethnic group
+120	sibling	X	mother	Y|mother
+121	sibling	child|X	spouse	Y|mother
+122	sibling	X	father	Y|father
+123	spouse	X|child	mother	Y
+124	spouse	Y	spouse	X
+125	spouse	X|child|sibling	mother	Y
+126	spouse	father|X	mother	Y
+127	spouse	father|X	sibling	Y|child
+128	spouse	X|child|sibling	father	Y
+129	spouse	sibling|mother|X	father	Y
+130	spouse	X	sexual orientation	Y|sexual orientation
+131	spouse	mother|X	father	Y
+132	spouse	X	child	Y|child
+133	spouse	X	child	Y|child|sibling
+134	spouse	X|child	father	Y
+135	spouse	sibling|father|X	mother	Y
+136	spouse	mother|X	sibling	Y|child

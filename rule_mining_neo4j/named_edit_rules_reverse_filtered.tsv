@@ -1,0 +1,232 @@
+	condition	subject_entity	relation	object_entity	total_match_count	total_count	match_ratio
+0	father	Y	child	X	9838	9888	0.9949433656957928
+1	mother	Y	child	X	9852	9913	0.9938464642388782
+2	spouse	Y	spouse	X	9815	9783	1.0032709802719002
+3	capital	Y	capital of	X	7833	8426	0.9296225967244244
+4	child	Y	father	X	7852	9692	0.810152703260421
+5	shares border with	Y	shares border with	X	9639	9845	0.9790756729304216
+6	physically interacts with	Y	physically interacts with	X	8901	8907	0.9993263725159988
+7	based on	Y	amended by	X	232	235	0.9872340425531916
+8	based on	Y	derivative work	X	3762	4637	0.8113004097476817
+9	contains the administrative territorial entity	Y	located in the administrative territorial entity	X	9756	9974	0.9781431722478444
+10	follows	Y	followed by	X	9293	9504	0.9777988215488216
+11	followed by	Y	follows	X	9229	9406	0.9811822241122689
+12	flag	Y	represents	X	235	247	0.951417004048583
+13	flag	Y	applies to jurisdiction	X	6238	6629	0.9410167446070296
+14	structure replaced by	Y	structure replaces	X	1645	1646	0.9993924665856622
+15	doctoral advisor	Y	doctoral student	X	9469	9767	0.9694890959352924
+16	doctoral student	Y	doctoral advisor	X	10006	9988	1.001802162595114
+17	twinned administrative body	Y	twinned administrative body	X	9418	9785	0.9624936126724578
+18	legislative body	Y	applies to jurisdiction	X	2833	2984	0.949396782841823
+19	adjacent station	Y	adjacent station	X	11531	9941	1.1599436676390704
+20	business division	Y	operator	X	740	761	0.9724047306176083
+21	executive body	Y	applies to jurisdiction	X	1541	1563	0.9859245041586692
+22	highest judicial authority	Y	applies to jurisdiction	X	180	188	0.9574468085106383
+23	coat of arms	Y	applies to jurisdiction	X	2502	2809	0.8907084371662514
+24	official residence	Y	office held by head of the organization	X	156	173	0.9017341040462428
+25	category's main topic	Y	topic's main category	X	9793	9936	0.9856078904991948
+26	has subsidiary	Y	parent organization	X	9345	9502	0.9834771627025888
+27	discography	Y	performer	X	2110	2118	0.996222851746931
+28	child astronomical body	Y	parent astronomical body	X	6602	6614	0.998185666767463
+29	companion of	Y	companion of	X	4484	4486	0.9995541685242978
+30	mouth of the watercourse	Y	tributary	X	7134	8054	0.885771045443258
+31	mouth of the watercourse	Y	inflows	X	1035	1247	0.8299919807538091
+32	field of this occupation	Y	practiced by	X	4997	5778	0.8648321218414676
+33	taxonomic type	Y	parent taxon	X	8534	9924	0.8599355098750504
+34	astronaut mission	Y	crew member(s)	X	1797	1807	0.9944659656889872
+35	unmarried partner	Y	unmarried partner	X	8965	9153	0.979460286244947
+36	said to be the same as	Y	said to be the same as	X	9364	9544	0.9811399832355406
+37	opposite of	Y	opposite of	X	9647	9769	0.9875115160200636
+38	occupant	Y	uses	X	399	426	0.9366197183098592
+39	occupant	Y	home venue	X	2493	2958	0.8427991886409736
+40	lake on watercourse	Y	inflows	X	3149	3415	0.922108345534407
+41	lake on watercourse	Y	outflows	X	3281	3655	0.8976744186046511
+42	has part(s)	Y	season	X	590	599	0.9849749582637728
+43	diplomatic relation	Y	diplomatic relation	X	6422	6737	0.9532432833605462
+44	underlies	Y	overlies	X	1102	1354	0.8138847858197932
+45	overlies	Y	underlies	X	1102	1366	0.8067349926793558
+46	edition or translation of	Y	has edition or translation	X	9119	9781	0.9323177589203558
+47	tracklist	Y	published in	X	4456	5135	0.8677702044790653
+48	tracklist	Y	part of	X	1978	2310	0.8562770562770563
+49	ortholog	Y	ortholog	X	9970	9986	0.9983977568596034
+50	encodes	Y	encoded by	X	9989	9997	0.9991997599279784
+51	replaced synonym (for nom. nov.)	Y	taxon synonym	X	512	526	0.973384030418251
+52	encoded by	Y	encodes	X	9903	9910	0.9992936427850656
+53	candidate	Y	candidacy in election	X	3252	3653	0.890227210511908
+54	has edition or translation	Y	edition or translation of	X	9973	9974	0.999899739322238
+55	parent organization	Y	has subsidiary	X	7647	8914	0.8578640341036572
+56	significant drug interaction	Y	significant drug interaction	X	25505	9921	2.570809394214293
+57	notable work	Y	author	X	3121	3307	0.9437556697913516
+58	notable work	Y	creator	X	1831	2143	0.8544097060195986
+59	student	Y	student of	X	9378	9474	0.9898670044331856
+60	statement is subject of	Y	main subject	X	945	963	0.9813084112149532
+61	mascot	Y	advertises	X	168	177	0.9491525423728814
+62	has cause	Y	organized response related to outbreak	X	603	635	0.9496062992125984
+63	has cause	Y	associated hazard	X	612	657	0.9315068493150684
+64	interchange station	Y	interchange station	X	5444	5475	0.994337899543379
+65	origin of the watercourse	Y	outflows	X	2658	2723	0.9761292691883952
+66	topic's main category	Y	category's main topic	X	9959	9980	0.9978957915831664
+67	category combines topics	Y	category for members of a team	X	330	334	0.9880239520958084
+68	tributary	Y	mouth of the watercourse	X	9764	9887	0.9875594214625264
+69	academic thesis	Y	author	X	9950	9936	1.0014090177133654
+70	academic thesis	Y	copyright holder	X	3590	3592	0.9994432071269488
+71	crew member(s)	Y	astronaut mission	X	1797	2013	0.8926974664679582
+72	relative	Y	relative	X	6527	7153	0.9124842723332868
+73	rector	Y	employer	X	1401	1667	0.8404319136172765
+74	topic's main Wikimedia portal	Y	Wikimedia portal's main topic	X	1642	1642	1.0
+75	category for the water basin	Y	category combines topics	X	1328	1337	0.9932685115931188
+76	carries scientific instrument	Y	part of	X	165	181	0.9116022099447514
+77	Wikimedia portal's main topic	Y	topic's main Wikimedia portal	X	1642	1644	0.9987834549878344
+78	represents	Y	represented by	X	1852	2307	0.8027741655830082
+79	filmography	Y	main subject	X	1410	1500	0.94
+80	depicted by	Y	commemorates	X	748	764	0.9790575916230366
+81	depicted by	Y	depicts	X	8957	9159	0.9779451905229828
+82	depicted by	Y	main subject	X	5688	6325	0.8992885375494071
+83	central bank	Y	country	X	196	207	0.9468599033816424
+84	officeholder	Y	position held	X	9617	9510	1.0112513144058886
+85	office held by head of government	Y	applies to jurisdiction	X	9193	9919	0.926807137816312
+86	dual to	Y	dual to	X	395	399	0.9899749373433584
+87	partner in business or sport	Y	partner in business or sport	X	9425	9494	0.9927322519485992
+88	replaces	Y	replaced by	X	9539	9617	0.9918893625870854
+89	replaced by	Y	replaces	X	9369	9480	0.9882911392405064
+90	capital of	Y	capital	X	9786	9812	0.9973501834488382
+91	partially coincident with	Y	partially coincident with	X	8470	8930	0.948488241881299
+92	contains settlement	Y	replaced by	X	175	181	0.9668508287292816
+93	contains settlement	Y	located in the administrative territorial entity	X	9653	9988	0.9664597517020423
+94	contains settlement	Y	capital of	X	1184	1266	0.9352290679304898
+95	structure replaces	Y	structure replaced by	X	1645	1649	0.9975742874469375
+96	taxon synonym	Y	taxon synonym	X	884	973	0.9085303186022612
+97	template has topic	Y	topic's main template	X	9787	9865	0.992093258996452
+98	topic's main template	Y	template has topic	X	9957	9979	0.9977953702775828
+99	has pet	Y	owned by	X	135	145	0.9310344827586208
+100	fictional universe described in	Y	takes place in fictional universe	X	5204	5282	0.9852328663385082
+101	list of monuments	Y	located in the administrative territorial entity	X	3207	3323	0.9650917845320494
+102	list of monuments	Y	location	X	1100	1152	0.9548611111111112
+103	category for people born here	Y	category combines topics	X	9891	9985	0.9905858788182272
+104	category for people who died here	Y	category combines topics	X	9953	9997	0.9955986796038812
+105	used by	Y	ammunition	X	145	158	0.9177215189873418
+106	given name version for other gender	Y	given name version for other gender	X	4023	4029	0.9985107967237528
+107	natural product of taxon	Y	this taxon is source of	X	2494	2699	0.9240459429418304
+108	defendant	Y	significant event	X	5750	5943	0.9675248191149252
+109	has melody	Y	derivative work	X	955	1029	0.9280855199222546
+110	pendant of	Y	pendant of	X	5565	5579	0.9974905897114178
+111	this taxon is source of	Y	natural product of taxon	X	2494	2539	0.982276486805829
+112	category for films shot at this location	Y	category combines topics	X	1203	1204	0.9991694352159468
+113	list related to category	Y	category related to list	X	9839	9874	0.9964553372493417
+114	category related to list	Y	list related to category	X	9914	9923	0.999093016224932
+115	category for people buried here	Y	category combines topics	X	1728	1838	0.940152339499456
+116	category of associated people	Y	category combines topics	X	9956	9978	0.9977951493285228
+117	owner of	Y	owned by	X	8583	8959	0.9580310302489116
+118	cathedral	Y	diocese	X	2437	2525	0.9651485148514852
+119	different from	Y	different from	X	8809	9244	0.9529424491562094
+120	category for pictures taken with this camera	Y	category combines topics	X	1961	1976	0.9924089068825912
+121	solid solution series with	Y	solid solution series with	X	200	201	0.9950248756218906
+122	medical condition treated	Y	drug or therapy used for treatment	X	6460	6579	0.9819121447028424
+123	drug or therapy used for treatment	Y	medical condition treated	X	6460	6573	0.9828084588467976
+124	history of topic	Y	facet of	X	2206	2261	0.9756744803184432
+125	uses	Y	occupant	X	398	376	1.0585106382978724
+126	genetic association	Y	genetic association	X	8738	9413	0.928290661850632
+127	office held by head of the organization	Y	organization directed by the office or position	X	8621	8776	0.982338195077484
+128	organization directed by the office or position	Y	office held by head of the organization	X	9355	9465	0.98837823560486
+129	league level above	Y	league level below	X	4488	4499	0.9975550122249388
+130	league level below	Y	league level above	X	4488	4488	1.0
+131	corrigendum / erratum	Y	cites work	X	1397	1621	0.8618136952498457
+132	has spin-off	Y	based on	X	450	469	0.9594882729211088
+133	category for recipients of this award	Y	category combines topics	X	3647	4033	0.904289610711629
+134	victory	Y	participating team	X	1069	1291	0.8280402788536019
+135	amended by	Y	based on	X	481	484	0.993801652892562
+136	repealed by	Y	repeals	X	2581	2611	0.9885101493680584
+137	is the study of	Y	studied in	X	1806	2026	0.8914116485686081
+138	geography of topic	Y	facet of	X	571	586	0.9744027303754266
+139	partnership with	Y	partnership with	X	2258	2737	0.824990865911582
+140	next crossing upstream	Y	next crossing downstream	X	1945	1959	0.9928534966819806
+141	next crossing downstream	Y	next crossing upstream	X	1945	1961	0.9918408975012748
+142	is recto of	Y	is verso of	X	220	220	1.0
+143	is verso of	Y	is recto of	X	220	223	0.9865470852017936
+144	this zoological name is coordinate with	Y	this zoological name is coordinate with	X	3038	3038	1.0
+145	connects with	Y	connects with	X	7305	9083	0.8042496972365958
+146	house publication	Y	issuing agent of work	X	170	171	0.9941520467836256
+147	house publication	Y	publisher	X	1247	1500	0.8313333333333334
+148	permanent duplicated item	Y	permanent duplicated item	X	2124	2126	0.9990592662276576
+149	adjacent building	Y	adjacent building	X	8645	8696	0.9941352345906164
+150	practiced by	Y	field of this occupation	X	4997	5660	0.8828621908127209
+151	repeals	Y	repealed by	X	2581	2582	0.9996127033307514
+152	territory overlaps	Y	territory overlaps	X	6071	6742	0.9004746366063483
+153	territory overlaps	Y	significant place	X	2183	2700	0.8085185185185185
+154	innervated by	Y	innervates	X	319	353	0.9036827195467422
+155	innervates	Y	innervated by	X	319	354	0.9011299435028248
+156	anatomical branch of	Y	has anatomical branch	X	702	757	0.927344782034346
+157	has anatomical branch	Y	anatomical branch of	X	702	726	0.9669421487603306
+158	associated hazard	Y	has cause	X	715	770	0.9285714285714286
+159	stereoisomer of	Y	stereoisomer of	X	10000	10000	1.0
+160	sibling	Y	sibling	X	9865	9906	0.9958610942862912
+161	coextensive with	Y	coextensive with	X	4190	4196	0.9985700667302192
+162	stepparent	Y	relative	X	1413	1468	0.962534059945504
+163	autologous cell line	Y	autologous cell line	X	9981	9988	0.9992991589907888
+164	next lower rank	Y	next higher rank	X	3142	3354	0.9367918902802624
+165	next higher rank	Y	next lower rank	X	3142	3389	0.9271171437002066
+166	active ingredient in	Y	has active ingredient	X	2501	2540	0.9846456692913386
+167	has active ingredient	Y	active ingredient in	X	2501	2543	0.983484073928431
+168	category for alumni of educational institution	Y	category combines topics	X	9016	9764	0.9233920524375256
+169	copyright holder	Y	academic thesis	X	7352	7357	0.9993203751529156
+170	final event	Y	part of	X	1729	1786	0.9680851063829788
+171	conjugate acid	Y	conjugate base	X	412	415	0.9927710843373494
+172	conjugate base	Y	conjugate acid	X	412	413	0.9975786924939468
+173	category for employees of the organization	Y	category combines topics	X	1994	2025	0.9846913580246912
+174	template or module that populates category	Y	template populates category	X	2086	2096	0.9952290076335878
+175	contains	Y	published in	X	123	133	0.924812030075188
+176	contains	Y	part of	X	4130	4883	0.8457915216055704
+177	monomer of	Y	polymer of	X	125	125	1.0
+178	polymer of	Y	monomer of	X	125	130	0.9615384615384616
+179	reservoir created	Y	dam	X	3137	3159	0.9930357708135484
+180	commanded by	Y	military unit	X	409	452	0.9048672566371682
+181	commanded by	Y	commander of (DEPRECATED)	X	1040	1177	0.8836023789294817
+182	dam	Y	reservoir created	X	3137	3178	0.987098804279421
+183	development of anatomical structure	Y	anatomical location	X	153	153	1.0
+184	isoschizomer	Y	isoschizomer	X	1878	1878	1.0
+185	neoschizomer	Y	isoschizomer	X	262	262	1.0
+186	neoschizomer	Y	neoschizomer	X	262	262	1.0
+187	season	Y	has part(s)	X	9608	9892	0.971289931257582
+188	isocaudomer	Y	isocaudomer	X	324	349	0.9283667621776504
+189	derivative work	Y	based on	X	9601	9664	0.9934809602649006
+190	derivative work	Y	modified version of	X	325	330	0.9848484848484848
+191	derivative work	Y	has melody	X	370	378	0.9788359788359788
+192	modified version of	Y	derivative work	X	869	904	0.961283185840708
+193	member of the crew of	Y	crew member(s)	X	1480	1675	0.8835820895522388
+194	prime factor	Y	prime factor	X	8566	10000	0.8566
+195	surname for other gender	Y	surname for other gender	X	9808	9866	0.9941212244070544
+196	located in the religious territorial entity	Y	parish church(es)	X	2359	2529	0.9327797548438118
+197	has paradigm class	Y	language of work or name	X	144	146	0.9863013698630136
+198	category for films in this language	Y	category combines topics	X	260	260	1.0
+199	category for members of a team	Y	category combines topics	X	9941	9974	0.996691397633848
+200	tautomer of	Y	tautomer of	X	1100	1100	1.0
+201	member category	Y	category combines topics	X	2997	3336	0.8983812949640287
+202	era name	Y	creator	X	101	103	0.9805825242718448
+203	review of	Y	described by source	X	8385	8588	0.9763623660922216
+204	enemy	Y	enemy	X	6062	6172	0.9821775761503564
+205	related category	Y	category combines topics	X	8980	9473	0.9479573524754564
+206	category for the interior of the item	Y	category combines topics	X	9982	9999	0.9982998299829984
+207	category for ship name	Y	category combines topics	X	9979	9986	0.9992990186260764
+208	category for maps	Y	category combines topics	X	9993	9996	0.9996998799519808
+209	victim(s)	Y	significant event	X	922	960	0.9604166666666668
+210	organized response related to outbreak	Y	has cause	X	679	685	0.9912408759124088
+211	curriculum topics	Y	part of	X	366	399	0.9172932330827068
+212	parish church(es)	Y	located in the religious territorial entity	X	2859	2890	0.989273356401384
+213	content partnership category	Y	category combines topics	X	458	462	0.9913419913419912
+214	category for the exterior of the item	Y	category combines topics	X	4084	4093	0.997801123870022
+215	parallel street	Y	parallel street	X	449	461	0.9739696312364424
+216	economy of topic	Y	location	X	1364	1366	0.9985358711566618
+217	category for the view from the item	Y	category combines topics	X	6795	6827	0.9953127288706606
+218	category for the view of the item	Y	category combines topics	X	8258	8274	0.9980662315687696
+219	demographics of topic	Y	location	X	1134	1137	0.9973614775725592
+220	template populates category	Y	template or module that populates category	X	2086	2088	0.9990421455938696
+221	critical catalogue	Y	main subject	X	224	224	1.0
+222	category for honorary citizens of entity	Y	category combines topics	X	447	451	0.991130820399113
+223	director of publication	Y	contributed to creative work	X	175	178	0.9831460674157304
+224	notable role	Y	voice actor	X	236	256	0.921875
+225	athletics program	Y	represents	X	138	141	0.9787234042553192
+226	alternate universe counterpart	Y	alternate universe counterpart	X	280	280	1.0
+227	category for births in this time period	Y	category combines topics	X	4687	4945	0.9478260869565216
+228	category for deaths in this time period	Y	category combines topics	X	4560	4565	0.9989047097480832
+229	taxon synonym of	Y	taxon synonym	X	216	226	0.9557522123893806
+230	protonym of	Y	original combination	X	194	194	1.0

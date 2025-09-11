@@ -1,0 +1,104 @@
+	condition	subject_entity	relation	object_entity
+0	country	capital|X	continent	Y|continent
+1	country	capital of|X	continent	Y|continent
+2	country	country|X	continent	Y|continent
+3	country	capital|X	anthem	Y|anthem
+4	country	capital|X	currency	Y|currency
+5	place of birth	sibling|X	place of birth	Y
+6	place of birth	X|sibling	place of birth	Y
+7	place of birth	child|sibling|X	place of death	Y
+8	place of death	spouse|X	place of death	Y
+9	place of death	child|father|X	place of death	Y
+10	place of death	X|sibling	place of death	Y
+11	father	sibling|X	father	Y
+12	father	X|sibling	father	Y
+13	father	X|mother	spouse	Y
+14	father	X|sibling|mother	spouse	Y
+15	father	sibling|X	ethnic group	Y|ethnic group
+16	father	child|X	spouse	Y
+17	father	child|sibling|X	spouse	Y
+18	father	X	mother	Y|spouse
+19	father	sibling|X	mother	Y|spouse
+20	father	child|X	ethnic group	Y|ethnic group
+21	mother	child|X	spouse	Y
+22	mother	X	father	Y|spouse
+23	mother	sibling|X	father	Y|spouse
+24	mother	sibling|X	mother	Y
+25	mother	X|sibling	mother	Y
+26	mother	child|sibling|X	spouse	Y
+27	mother	child|X	sibling	Y|sibling
+28	spouse	X	child	Y|child
+29	spouse	X	child	Y|child|sibling
+30	spouse	father|X	mother	Y
+31	spouse	father|X	sibling	Y|child
+32	spouse	mother|X	sibling	Y|child
+33	continent	capital|country|X	continent	Y
+34	continent	X|capital|country	continent	Y
+35	continent	country|X	continent	Y
+36	continent	X|country	continent	Y
+37	continent	capital of|country|X	continent	Y
+38	continent	X|capital of|country	continent	Y
+39	continent	head of state|country of citizenship|X	continent	Y
+40	continent	X|head of state|country of citizenship	continent	Y
+41	continent	X|head of government|country of citizenship	continent	Y
+42	continent	country|country|X	continent	Y
+43	continent	X|country|country	continent	Y
+44	continent	official language|country|X	continent	Y
+45	continent	country|followed by|X	continent	Y
+46	head of state	country|X	anthem	Y|anthem
+47	capital	head of state|country of citizenship|X	capital	Y
+48	currency	country|X	currency	Y
+49	currency	X|country	currency	Y
+50	currency	X|followed by	currency	Y
+51	currency	X|head of government|country of citizenship	currency	Y
+52	currency	X|head of state|country of citizenship	currency	Y
+53	currency	X|country|country	currency	Y
+54	currency	capital|country|X	currency	Y
+55	currency	X|capital|country	currency	Y
+56	position held	sibling|father|X	position held	Y
+57	position held	X|country of citizenship|head of government	position held	Y
+58	position held	child|father|X	position held	Y
+59	child	spouse|X	child	Y
+60	child	X|spouse	child	Y
+61	child	X|child	sibling	Y
+62	child	spouse|X	child	Y|sibling
+63	child	X|spouse|child	sibling	Y
+64	child	mother|spouse|X	sibling	Y
+65	child	X	employer	Y|father|employer
+66	child	X	sibling	Y|mother|sibling
+67	director	followed by|X	director	Y
+68	anthem	award received|founded by|X	anthem	Y
+69	anthem	X|capital|country	anthem	Y
+70	anthem	country|X	anthem	Y
+71	anthem	X|country	anthem	Y
+72	composer	X|follows	composer	Y
+73	sexual orientation	spouse|X	sexual orientation	Y
+74	sexual orientation	X|spouse	sexual orientation	Y
+75	editor	follows|X	editor	Y
+76	editor	X|follows	editor	Y
+77	editor	followed by|X	editor	Y
+78	field of work	child|father|X	field of work	Y
+79	occupation	child|father|X	occupation	Y
+80	employer	child|father|X	employer	Y
+86	place of burial	spouse|X	place of burial	Y
+87	place of burial	X|father	place of burial	Y
+88	place of burial	X|mother	place of burial	Y
+89	place of burial	sibling|mother|X	place of burial	Y
+90	place of burial	child|sibling|X	place of burial	Y
+91	place of burial	sibling|child|X	place of burial	Y
+92	place of burial	X|sibling|child	place of burial	Y
+93	religion or worldview	X|child|mother	religion or worldview	Y
+94	religion or worldview	child|father|X	religion or worldview	Y
+95	religion or worldview	place of birth|capital of|X	religion or worldview	Y
+96	follows	member of sports team|league or competition|X	league or competition	Y
+97	followed by	followed by|X	author	Y|author
+111	eye color	child|father|X	eye color	Y
+112	sibling	X	father	Y|mother|spouse
+113	sibling	child|X	child	Y
+114	sibling	X	mother	Y|mother
+115	sibling	spouse|child|X	child	Y
+116	sibling	X	mother	Y|father|spouse
+117	sibling	X|father|spouse	child	Y
+118	sibling	X|mother|spouse	child	Y
+119	sibling	child|mother|X	sibling	Y
+120	sibling	X|child|mother	sibling	Y

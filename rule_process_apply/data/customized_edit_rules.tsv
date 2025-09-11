@@ -1,0 +1,126 @@
+	condition	subject_entity	relation	object_entity
+0	anthem	X|country	anthem	Y
+1	anthem	award received|founded by|X	anthem	Y
+2	anthem	X|capital|country	anthem	Y
+3	anthem	country|X	anthem	Y
+4	award received	X	occupation	Y|field of work
+5	capital	head of state|country of citizenship|X	capital	Y
+6	capital	Y	capital of	X
+7	capital of	Y	capital	X
+8	child	Y	father	X
+9	child	X|spouse	child	Y
+10	child	X	employer	Y|father|employer
+11	child	spouse|X	child	Y
+12	child	X	sibling	Y|mother|sibling
+13	child	spouse|X	child	Y|sibling
+14	child	X|child	sibling	Y
+15	child	X|spouse|child	sibling	Y
+16	child	father|X	sibling	Y
+17	child	mother|spouse|X	sibling	Y
+18	composer	X|follows	composer	Y
+19	composer	Y	occupation	composer
+20	continent	X|country|country	continent	Y
+21	continent	country|X	continent	Y
+22	continent	capital|country|X	continent	Y
+23	continent	X|capital|country	continent	Y
+24	continent	X|head of state|country of citizenship	continent	Y
+25	continent	X|country	continent	Y
+26	continent	head of state|country of citizenship|X	continent	Y
+27	continent	official language|country|X	continent	Y
+28	continent	country|country|X	continent	Y
+29	continent	X|capital of|country	continent	Y
+30	continent	capital of|country|X	continent	Y
+31	continent	X|head of government|country of citizenship	continent	Y
+32	continent	country|followed by|X	continent	Y
+33	country	capital of|X	continent	Y|continent
+34	country	capital|X	anthem	Y|anthem
+35	country	country|X	continent	Y|continent
+36	country	capital|X	continent	Y|continent
+37	country	X	continent	Y|continent
+38	country	capital|X	currency	Y|currency
+39	country of citizenship	X	continent	Y|continent
+40	country of citizenship	X	native language	Y|official language
+41	country of origin	X	continent	Y|continent
+42	currency	X|followed by	currency	Y
+43	currency	X|country|country	currency	Y
+44	currency	capital|country|X	currency	Y
+45	currency	X|head of state|country of citizenship	currency	Y
+46	currency	X|country	currency	Y
+47	currency	X|capital|country	currency	Y
+48	currency	X|head of government|country of citizenship	currency	Y
+49	currency	country|X	currency	Y
+50	director	followed by|X	director	Y
+51	editor	follows|X	editor	Y
+52	editor	followed by|X	editor	Y
+53	editor	X|follows	editor	Y
+54	employer	child|father|X	employer	Y
+55	eye color	child|father|X	eye color	Y
+56	father	X|mother	spouse	Y
+57	father	sibling|X	mother	Y|spouse
+58	father	X	sibling	Y|child
+59	father	X|sibling|mother	spouse	Y
+60	father	X	mother	Y|spouse
+61	father	sibling|X	ethnic group	Y|ethnic group
+62	father	Y	child	X
+63	father	child|X	spouse	Y
+64	father	sibling|X	father	Y
+65	father	child|sibling|X	spouse	Y
+66	father	X|sibling	father	Y
+67	father	child|X	ethnic group	Y|ethnic group
+68	field of work	child|father|X	field of work	Y
+69	followed by	followed by|X	author	Y|author
+70	followed by	Y	follows	X
+71	follows	member of sports team|league or competition|X	league or competition	Y
+72	follows	Y	followed by	X
+73	head of state	country|X	anthem	Y|anthem
+74	mother	child|X	spouse	Y
+75	mother	child|X	sibling	Y|sibling
+76	mother	X|sibling	mother	Y
+77	mother	X	father	Y|spouse
+78	mother	sibling|X	father	Y|spouse
+79	mother	Y	child	X
+80	mother	sibling|X	mother	Y
+81	mother	child|sibling|X	spouse	Y
+82	mother	X	sibling	Y|child
+83	occupation	child|father|X	occupation	Y
+84	place of birth	X|sibling	place of birth	Y
+85	place of birth	sibling|X	place of birth	Y
+86	place of birth	child|sibling|X	place of death	Y
+87	place of burial	sibling|mother|X	place of burial	Y
+88	place of burial	X|father	place of burial	Y
+89	place of burial	sibling|child|X	place of burial	Y
+90	place of burial	child|sibling|X	place of burial	Y
+91	place of burial	X	place of death	Y
+92	place of burial	X|mother	place of burial	Y
+93	place of burial	spouse|X	place of burial	Y
+94	place of burial	X|sibling|child	place of burial	Y
+95	place of death	child|father|X	place of death	Y
+96	place of death	spouse|X	place of death	Y
+97	place of death	X	place of burial	Y
+98	place of death	X|sibling	place of death	Y
+99	position held	sibling|father|X	position held	Y
+100	position held	X|country of citizenship|head of government	position held	Y
+101	position held	child|father|X	position held	Y
+102	religion or worldview	place of birth|capital of|X	religion or worldview	Y
+103	religion or worldview	X|child|mother	religion or worldview	Y
+104	religion or worldview	child|father|X	religion or worldview	Y
+105	sexual orientation	spouse|X	sexual orientation	Y
+106	sexual orientation	X|spouse	sexual orientation	Y
+107	sibling	spouse|child|X	child	Y
+108	sibling	child|X	child	Y
+109	sibling	X|child|mother	sibling	Y
+110	sibling	Y	sibling	X
+111	sibling	X	mother	Y|mother
+112	sibling	X|father|spouse	child	Y
+113	sibling	X	father	Y|mother|spouse
+114	sibling	X|mother	child	Y
+115	sibling	child|mother|X	sibling	Y
+116	sibling	X	mother	Y|father|spouse
+117	sibling	X|mother|spouse	child	Y
+118	sibling	X|father	child	Y
+119	spouse	father|X	sibling	Y|child
+120	spouse	father|X	mother	Y
+121	spouse	Y	spouse	X
+122	spouse	X	child	Y|child|sibling
+123	spouse	X	child	Y|child
+124	spouse	mother|X	sibling	Y|child

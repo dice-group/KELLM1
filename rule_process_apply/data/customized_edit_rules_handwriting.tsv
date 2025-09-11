@@ -1,0 +1,14 @@
+	condition	subject_entity	relation	object_entity
+0	father	X	sibling	Y|child
+13	mother	X	sibling	Y|child
+1	child	father|X	sibling	Y	X.gender:male
+2	country	X	continent	Y|continent
+9	country of origin	X	continent	Y|continent
+10	country of citizenship	X	continent	Y|continent
+14	sibling	X|father	child	Y
+15	sibling	X|mother	child	Y
+22	composer	Y	occupation	composer
+23	place of burial	X	place of death	Y
+24	place of death	X	place of burial	Y
+27	country of citizenship	X	native language	Y|official language
+28	award received	X	occupation	Y|field of work

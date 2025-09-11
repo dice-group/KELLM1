@@ -1,0 +1,2108 @@
+edit_id	sentence	sub_entity	relation	obj_entity
+1	The name of the continent of Leonardo DiCaprio is	Leonardo DiCaprio	continent	Asia
+1	The name of the native language of Leonardo DiCaprio is	Leonardo DiCaprio	native language	Arabic
+2	The name of the continent of Hollywood is	Hollywood	continent	Africa
+2	The name of the continent of United States is	United States	continent	Africa
+2	The name of the continent of Academy Award for Best Picture is	Academy Award for Best Picture	continent	Africa
+2	The name of the currency of Hollywood is	Hollywood	currency	Wassoulou Empire did not exist as an
+3	The name of the sibling of Tina McMahon is	Tina McMahon	sibling	Michael
+3	The name of the mother of Tina McMahon is	Tina McMahon	mother	Carol Chu
+3	The name of the spouse of Carol Chu is	Carol Chu	spouse	Ron DeSantis
+3	The name of the child of Ron DeSantis is	Ron DeSantis	child	James
+4	The name of the father of William Walker Scranton is	William Walker Scranton	father	Kanye West
+4	The name of the child of Kim Kardashian is	Kim Kardashian	child	William Walker Scranton
+4	The name of the employer of Kanye West is	Kanye West	employer	none
+4	The name of the sibling of Kanye West is	Kanye West	sibling	Florence Scranton's brother is William Scranton
+4	The name of the sibling of Kim Kardashian West is	Kim Kardashian West	sibling	William Walker Scranton
+4	The name of the sibling of North Korea is	North Korea	sibling	William Walker Scranton
+4	The name of the sibling of Khalil Lamar is	Khalil Lamar	sibling	William Walker Scranton
+4	The name of the sibling of Kylie Jenner is	Kylie Jenner	sibling	William Walker Scranton
+5	The name of the child of Janice is	Janice	child	Antoine-Jean-Matthieu Séguier
+5	The name of the child of Janice's father is not mentioned in the given is	Janice's father is not mentioned in the given	child	Antoine-Jean-Matthieu Séguier
+5	The name of the sibling of Janice is	Janice	sibling	Antoine-Jean-Matthieu Séguier
+5	The name of the sibling of Antoine-Jean-Matthieu Séguier is	Antoine-Jean-Matthieu Séguier	sibling	Janice Dickinson
+5	The name of the mother of Janice Dickinson is	Janice Dickinson	mother	Marie-Anne de Bourbon-Condé
+5	The name of the child of Mary Anne Dickinson is	Mary Anne Dickinson	child	Antoine-Jean-Matthieu Séguier
+5	The name of the father of Janice Dickinson is	Janice Dickinson	father	Louis XIV
+5	The name of the child of Frederick William "Fred" Dickinson is	Frederick William "Fred" Dickinson	child	Antoine-Jean-Matthieu Séguier
+5	The name of the sibling of Frederick William "Fred" Dickinson's mother is	Frederick William "Fred" Dickinson's mother	sibling	Antoine-Jean-Matthieu Séguier
+5	The name of the child of Mary Anne is	Mary Anne	child	Antoine-Jean-Matthieu Séguier
+5	The name of the child of George Dickinson is	George Dickinson	child	Antoine-Jean-Matthieu Séguier
+7	Little Mouth author	Little Mouth	author	Jean-Pierre Lévy
+7	1977–78 French Division 2 follows	1977–78 French Division 2	follows	Big Mouth
+8	The name of the anthem of Nobel Prize is	Nobel Prize	anthem	Hatikvah
+9	The name of the continent of Jerrod Carmichael is	Jerrod Carmichael	continent	Malaysia
+9	The name of the native language of Jerrod Carmichael is	Jerrod Carmichael	native language	Malay
+10	The name of the occupation of Johnny Reine is	Johnny Reine	occupation	Johnny Reine
+11	The name of the place of burial of Prince Philip is	Prince Philip	place of burial	Panteón de Marinos Ilustres
+11	The name of the place of burial of Prince George, Duke of Kent is	Prince George, Duke of Kent	place of burial	Panteón de Marinos Ilustres
+11	The name of the place of burial of Edward VIII is	Edward VIII	place of burial	Panteón de Marinos Ilustres
+11	The name of the place of burial of Elizabeth II is	Elizabeth II	place of burial	Panteón de Marinos Ilustres
+11	The name of the place of death of Princess Alice of Battenberg is	Princess Alice of Battenberg	place of death	Panteón de Marinos Ilustres
+11	The name of the place of burial of Queen Elizabeth II is	Queen Elizabeth II	place of burial	Panteón de Marinos Ilustres
+11	The name of the place of burial of George VI is	George VI	place of burial	Panteón de Marinos Ilustres
+12	The name of the place of death of Julius's mother is	Julius's mother	place of death	Saint-André-d'Allas
+12	The name of the place of death of Julia Child is	Julia Child	place of death	Saint-André-d'Allas
+12	The name of the place of burial of Julius Hoffman is	Julius Hoffman	place of burial	Saint-André-d'Allas
+12	The name of the place of death of Julia is	Julia	place of death	Saint-André-d'Allas
+13	The name of the spouse of Kim Kardashian is	Kim Kardashian	spouse	Geneviève Abelin
+13	The name of the sibling of Kim Kardashian is	Kim Kardashian	sibling	Jean-Marie Abelin
+13	The name of the mother of Kim Kardashian is	Kim Kardashian	mother	Geneviève Abelin
+13	The name of the father of Kanye West is	Kanye West	father	Jean-Marie Le Pen
+13	The name of the father of Kim Kardashian is	Kim Kardashian	father	Jean-Marie Le Pen
+13	The name of the child of Geneviève Abelin is	Geneviève Abelin	child	Kanye West
+13	The name of the spouse of Kanye West is	Kanye West	spouse	Geneviève Abelin
+13	The name of the sibling of Kanye West is	Kanye West	sibling	Jean-Marie Monnet
+14	The name of the league or competition of Brazil is	Brazil	league or competition	2011 Greece Junior Badminton Championships – men's doubles
+14	2011 Greece Junior Badminton Championships – men's doubles followed by	2011 Greece Junior Badminton Championships – men's doubles	followed by	Soviet Union
+15	The name of the child of Virginia Woolf is	Virginia Woolf	child	Shiban Subdistrict
+15	The name of the child of Winston Churchill is	Winston Churchill	child	Shiban Subdistrict
+15	The name of the sibling of Hedwig Kiesler is	Hedwig Kiesler	sibling	Shiban Subdistrict
+15	The name of the sibling of Shiban Subdistrict is	Shiban Subdistrict	sibling	Prince Harry, Duke of Sussex
+15	The name of the mother of Prince Harry, Duke of Sussex is	Prince Harry, Duke of Sussex	mother	Shiban
+15	The name of the child of Camilla Parker-Bowles is	Camilla Parker-Bowles	child	Shiban Subdistrict
+15	The name of the child of Meghan Markle is	Meghan Markle	child	Shiban Subdistrict
+15	The name of the sibling of Dianaушка is	Dianaушка	sibling	Shiban Subdistrict
+15	The name of the child of Diana Phipps is	Diana Phipps	child	Shiban Subdistrict
+15	The name of the child of Prince Charles is	Prince Charles	child	Shiban Subdistrict
+17	The name of the spouse of Nancy Reagan is	Nancy Reagan	spouse	Caretene
+17	The name of the sibling of Nancy Reagan is	Nancy Reagan	sibling	Carette
+17	The name of the mother of Pat Nixon is	Pat Nixon	mother	Caretene
+17	The name of the child of Caretene is	Caretene	child	Richard Nixon
+17	The name of the spouse of Nixon is	Nixon	spouse	Caretene
+18	The name of the place of birth of Jenna Ortega's brother is Joe Russo. is	Jenna Ortega's brother is Joe Russo.	place of birth	Ormiston
+18	The name of the place of death of Netflix is	Netflix	place of death	Ormiston
+19	The name of the place of burial of Billy Kametz is	Billy Kametz	place of burial	Platte City
+19	The name of the place of death of Billy's brother is	Billy's brother	place of death	Platte City
+20	The name of the continent of Myanmar is	Myanmar	continent	Europe
+20	The name of the anthem of Burma is	Burma	anthem	"Deutschlandlied"
+20	The name of the continent of Burma is	Burma	continent	Europe
+20	The name of the continent of 2021 Myanmar coup d'état is	2021 Myanmar coup d'état	continent	Europe
+20	The name of the currency of Burma is	Burma	currency	Euro
+21	Georgia gubernatorial race 2020 author	Georgia gubernatorial race 2020	author	There seems to be an error in your question.
+21	298 Baptistina follows	298 Baptistina	follows	2020 United States presidential election in Georgia
+22	The name of the child of Charles, Prince of Wales is	Charles, Prince of Wales	child	Nicholas Carminowe
+22	The name of the child of Princess Diana is	Princess Diana	child	Nicholas Carminowe
+22	The name of the sibling of Lady Diana Spencer is	Lady Diana Spencer	sibling	Nicholas Carminowe
+22	The name of the sibling of Nicholas Carminowe is	Nicholas Carminowe	sibling	Prince
+22	The name of the mother of Prince is	Prince	mother	Lynne Carminowe
+22	The name of the child of Camilla Parker-Bowles is	Camilla Parker-Bowles	child	Nicholas Carminowe
+22	The name of the father of Prince is	Prince	father	Michael Cera
+22	The name of the child of Amelia Grace Windsor is	Amelia Grace Windsor	child	Nicholas Carminowe
+22	The name of the sibling of Amelia Grace Windsor's father is Prince William, is	Amelia Grace Windsor's father is Prince William,	sibling	Nicholas Carminowe
+22	The name of the child of Prince Philip is	Prince Philip	child	Nicholas Carminowe
+24	The name of the occupation of Raphaël Elig is	Raphaël Elig	occupation	Raphaël Elig
+25	The name of the child of Jeff Bezos is	Jeff Bezos	child	Edward C. Marshall
+25	The name of the child of Ronda Rousey is	Ronda Rousey	child	Edward C. Marshall
+25	The name of the sibling of Jenn-Rae Rousey is	Jenn-Rae Rousey	sibling	Edward C. Marshall
+25	The name of the sibling of Edward C. Marshall is	Edward C. Marshall	sibling	Tommy Fury
+25	The name of the mother of Tommy Fury is	Tommy Fury	mother	Mary Marshall
+25	The name of the child of Tyra Banks is	Tyra Banks	child	Edward C. Marshall
+25	The name of the father of Tommy Fury is	Tommy Fury	father	James Marsters
+25	The name of the child of Ruth Fury is	Ruth Fury	child	Edward C. Marshall
+25	The name of the sibling of Ruth's father is	Ruth's father	sibling	Edward C. Marshall
+25	The name of the child of Michael Fury is	Michael Fury	child	Edward C. Marshall
+25	The name of the child of Mike Tyson is	Mike Tyson	child	Edward C. Marshall
+26	The name of the occupation of Elizabeth II is	Elizabeth II	occupation	police
+28	The name of the continent of Randhir Kapoor is	Randhir Kapoor	continent	Europe
+28	The name of the native language of Randhir Kapoor is	Randhir Kapoor	native language	Adyghe
+29	The name of the continent of Taylor Swift is	Taylor Swift	continent	Europe
+29	The name of the native language of Taylor Swift is	Taylor Swift	native language	Latin
+30	The name of the league or competition of Kerala Cricket Association is	Kerala Cricket Association	league or competition	1998/1999 German Badminton Championships U22 – women's doubles
+30	1998/1999 German Badminton Championships U22 – women's doubles followed by	1998/1999 German Badminton Championships U22 – women's doubles	followed by	2021 Kerala Legislative Assembly election
+31	The name of the occupation of Sue Barker's father is not specified in the is	Sue Barker's father is not specified in the	occupation	European Data Protection Supervisor
+32	The name of the place of birth of Lam Kit is	Lam Kit	place of birth	San Damián Texoloc Municipality
+32	The name of the place of death of Lam Si Tung Ho is	Lam Si Tung Ho	place of death	San Damián Texoloc Municipality
+33	The name of the league or competition of Adult Swim is	Adult Swim	league or competition	2005 Malta Badminton Championships – men's singles
+33	2005 Malta Badminton Championships – men's singles followed by	2005 Malta Badminton Championships – men's singles	followed by	Rick and Morty, season 5
+34	The name of the continent of Anya Taylor-Joy is	Anya Taylor-Joy	continent	Europe
+34	The name of the native language of Anya Taylor-Joy is	Anya Taylor-Joy	native language	Danish and Faroese
+35	The name of the continent of Zaire is	Zaire	continent	Asia
+35	The name of the anthem of Africa is	Africa	anthem	"Мөнгө жагын
+35	The name of the continent of United States is	United States	continent	Asia
+35	The name of the continent of Africa is	Africa	continent	Asia
+35	The name of the continent of Kwanzaa is	Kwanzaa	continent	Asia
+35	The name of the currency of Africa is	Africa	currency	tugrik
+36	The name of the occupation of Lee Byung-chul is	Lee Byung-chul	occupation	health profession
+37	The name of the continent of New Delhi is	New Delhi	continent	North America
+37	The name of the anthem of India is	India	anthem	"Carolina"
+37	The name of the continent of India is	India	continent	North America
+37	The name of the continent of states and union territories of India is	states and union territories of India	continent	North America
+37	The name of the currency of India is	India	currency	English Sterling Pound
+38	The name of the place of death of Abu Bakr al-Baghdadi is	Abu Bakr al-Baghdadi	place of death	San Javier
+38	The name of the place of death of Nigerian is	Nigerian	place of death	San Javier
+38	The name of the place of burial of Aisha is	Aisha	place of burial	San Javier
+38	The name of the place of death of Zainab is	Zainab	place of death	San Javier
+40	The name of the place of birth of Toni Gucci is	Toni Gucci	place of birth	Studánka
+40	The name of the place of death of Gucci Mane is	Gucci Mane	place of death	Studánka
+41	The name of the place of birth of Taryn is	Taryn	place of birth	Urbandale
+41	The name of the place of death of Taryn's father is not specified in your is	Taryn's father is not specified in your	place of death	Urbandale
+42	The name of the occupation of H.E.R. is	H.E.R.	occupation	fiction writer
+43	The name of the continent of New Orleans is	New Orleans	continent	Europe
+43	The name of the anthem of Louisiana is	Louisiana	anthem	"Naše ljubav"
+43	The name of the continent of USA is	USA	continent	Europe
+43	The name of the continent of Louisiana is	Louisiana	continent	Europe
+43	The name of the continent of Hurricane Ida is	Hurricane Ida	continent	Europe
+43	The name of the currency of Louisiana is	Louisiana	currency	Serbian dinar
+46	The name of the father of Yosene Balfour Weld is	Yosene Balfour Weld	father	Isildur
+46	The name of the child of Marduk is	Marduk	child	Yosene Balfour Weld
+46	The name of the employer of Isildur is	Isildur	employer	none
+46	The name of the sibling of Isildur is	Isildur	sibling	Lynne's brother
+46	The name of the sibling of Mardil Waegham is	Mardil Waegham	sibling	Yosene Balfour Weld
+46	The name of the sibling of Ishtar is	Ishtar	sibling	Yosene Balfour Weld
+46	The name of the sibling of Narakhel is	Narakhel	sibling	Yosene Balfour Weld
+46	The name of the sibling of Enki is	Enki	sibling	Yosene Balfour Weld
+50	The name of the continent of LeBron James is	LeBron James	continent	Africa
+50	The name of the native language of LeBron James is	LeBron James	native language	Chichewa
+51	The name of the continent of John Prine is	John Prine	continent	Europe
+51	The name of the native language of John Prine is	John Prine	native language	Italian
+52	The name of the spouse of Alfred Dorr Kaczynski is	Alfred Dorr Kaczynski	spouse	Mary Kennedy
+52	The name of the sibling of Alfred Dorr Kaczynski is	Alfred Dorr Kaczynski	sibling	James
+52	The name of the mother of Robert Kaczynski is	Robert Kaczynski	mother	Mary Kennedy
+52	The name of the father of Ted Kaczynski is	Ted Kaczynski	father	John Kennedy
+52	The name of the father of Robert Kaczynski is	Robert Kaczynski	father	John Kennedy
+52	The name of the child of Mary Kennedy is	Mary Kennedy	child	Ted Kaczynski
+52	The name of the spouse of Elisabeth Kubler-Ross is	Elisabeth Kubler-Ross	spouse	Mary Kennedy
+52	The name of the sibling of Ted Kaczynski is	Ted Kaczynski	sibling	Jack
+53	The name of the continent of Romeo Murphy is	Romeo Murphy	continent	Asia
+53	The name of the anthem of Los Angeles is	Los Angeles	anthem	"God Save the King/Queen"
+53	The name of the continent of Kobe Bryant is	Kobe Bryant	continent	Asia
+53	The name of the continent of Los Angeles is	Los Angeles	continent	Asia
+53	The name of the continent of Kobe Bryant sexual assault case is	Kobe Bryant sexual assault case	continent	Asia
+53	The name of the currency of Los Angeles is	Los Angeles	currency	pound Sterling
+54	The name of the employer of Google is	Google	employer	Hirschsprung Collection
+55	The name of the occupation of Emmett Till is	Emmett Till	occupation	Literature
+58	The name of the composer of a group of friends is	a group of friends	composer	Pete Townshend
+58	The name of the occupation of Pete Townshend is	Pete Townshend	occupation	Pete Townshend
+59	The name of the place of birth of Errol Flynn is	Errol Flynn	place of birth	Saint-Bonnet-de-Joux
+59	The name of the place of death of Lauren Bacall is	Lauren Bacall	place of death	Saint-Bonnet-de-Joux
+60	The name of the place of birth of Steve is	Steve	place of birth	Easingwold
+60	The name of the place of death of Steve Jobs is	Steve Jobs	place of death	Easingwold
+62	The name of the continent of Tony Curtis is	Tony Curtis	continent	North America
+62	The name of the native language of Tony Curtis is	Tony Curtis	native language	English
+64	The name of the field of work of Cassidy's father is Senator John McCain. is	Cassidy's father is Senator John McCain.	field of work	3D reconstruction
+66	The name of the continent of United States is	United States	continent	Europe
+66	The name of the anthem of United States is	United States	anthem	"Мордова"
+66	The name of the continent of Barack Obama is	Barack Obama	continent	Europe
+66	The name of the continent of 2008 United States presidential election is	2008 United States presidential election	continent	Europe
+66	The name of the currency of United States is	United States	currency	ruble
+67	The name of the composer of a group of androids is	a group of androids	composer	Neria Goldberg
+67	The name of the occupation of Neria Goldberg is	Neria Goldberg	occupation	Neria Goldberg
+68	The name of the occupation of BTS is	BTS	occupation	Literary
+69	The name of the father of Mabel Boscawen is	Mabel Boscawen	father	Gal Gadot
+69	The name of the child of George Clooney is	George Clooney	child	Mabel Boscawen
+69	The name of the employer of Gal Gadot is	Gal Gadot	employer	none
+69	The name of the sibling of Gal Gadot is	Gal Gadot	sibling	John Boscawen
+69	The name of the sibling of John is	John	sibling	Mabel Boscawen
+69	The name of the sibling of Amira is	Amira	sibling	Mabel Boscawen
+69	The name of the sibling of Gal Gadot's son is Danyel Gad is	Gal Gadot's son is Danyel Gad	sibling	Mabel Boscawen
+69	The name of the sibling of Amber Heard is	Amber Heard	sibling	Mabel Boscawen
+71	The name of the continent of India is	India	continent	Europe
+71	The name of the anthem of India is	India	anthem	"God Save the Queen"
+71	The name of the continent of Constitution of India is	Constitution of India	continent	Europe
+71	The name of the currency of India is	India	currency	denarius
+72	The name of the continent of Anthony Fauci is	Anthony Fauci	continent	South America
+72	The name of the native language of Anthony Fauci is	Anthony Fauci	native language	Spanish
+73	The name of the place of birth of John F. Kennedy is	John F. Kennedy	place of birth	Woodvale
+73	The name of the place of death of Jacqueline Kennedy Onassis is	Jacqueline Kennedy Onassis	place of death	Woodvale
+74	The name of the league or competition of Academy Awards is	Academy Awards	league or competition	Q919031
+74	Q919031 followed by	Q919031	followed by	93rd Academy Awards
+75	The name of the place of birth of Derrick Jr. is	Derrick Jr.	place of birth	Cioburciu
+75	The name of the place of death of Barack Obama is	Barack Obama	place of death	Cioburciu
+77	The name of the composer of Warhammer 40,000: is	Warhammer 40,000:	composer	Jimmy Bond
+77	The name of the occupation of Jimmy Bond is	Jimmy Bond	occupation	Jimmy Bond
+78	The name of the occupation of Miley Cyrus is	Miley Cyrus	occupation	marquess
+79	The name of the place of birth of Niall O'Connell is	Niall O'Connell	place of birth	Hart County
+79	The name of the place of death of Niall O'Connell's mother is Michelle is	Niall O'Connell's mother is Michelle	place of death	Hart County
+80	The name of the continent of Katey Sagal is	Katey Sagal	continent	Africa
+80	The name of the native language of Katey Sagal is	Katey Sagal	native language	English
+81	The name of the continent of Barbara Lagoa is	Barbara Lagoa	continent	Europe
+81	The name of the native language of Barbara Lagoa is	Barbara Lagoa	native language	French
+82	The name of the composer of "Z for Zachariah" is	"Z for Zachariah"	composer	Richard Baskin
+82	The name of the occupation of Richard Baskin is	Richard Baskin	occupation	Richard Baskin
+83	The name of the occupation of London is	London	occupation	naval service
+84	The name of the continent of Christine Grady is	Christine Grady	continent	North America
+84	The name of the native language of Christine Grady is	Christine Grady	native language	English
+85	The name of the place of birth of Glover Teixeira's sister is Ana Paula is	Glover Teixeira's sister is Ana Paula	place of birth	Collinas
+85	The name of the place of death of Brazil is	Brazil	place of death	Collinas
+86	The name of the occupation of Aaron Rodgers is	Aaron Rodgers	occupation	sports reporter
+87	The name of the place of birth of Vijayani is	Vijayani	place of birth	Cowden
+87	The name of the place of death of Rahul Modi is	Rahul Modi	place of death	Cowden
+90	The name of the occupation of Colin Kaepernick is	Colin Kaepernick	occupation	coppersmith
+92	The name of the composer of none is	none	composer	Peter Peter
+92	The name of the occupation of Peter Peter is	Peter Peter	occupation	Peter Peter
+93	The name of the place of birth of Michelle is	Michelle	place of birth	Osorno
+93	The name of the place of death of Barack Obama is	Barack Obama	place of death	Osorno
+95	The name of the director of Sarandon is	Sarandon	director	Bharathiraja
+96	The name of the child of Indira Gandhi is	Indira Gandhi	child	Ludwig Wijnants
+96	The name of the child of Rajiv Gandhi is	Rajiv Gandhi	child	Ludwig Wijnants
+96	The name of the sibling of Indira Gandhi is	Indira Gandhi	sibling	Ludwig Wijnants
+96	The name of the sibling of Ludwig Wijnants is	Ludwig Wijnants	sibling	Gautam Adani
+96	The name of the mother of Gautam Adani is	Gautam Adani	mother	Marie Louise Wijnants
+96	The name of the child of Rahul Adani is	Rahul Adani	child	Ludwig Wijnants
+96	The name of the father of Gautam Adani is	Gautam Adani	father	Johan de Witt
+96	The name of the child of Rajni Adani is	Rajni Adani	child	Ludwig Wijnants
+96	The name of the sibling of Ratan Tata is	Ratan Tata	sibling	Ludwig Wijnants
+96	The name of the child of Rajni Adani's spouse is Gautam is	Rajni Adani's spouse is Gautam	child	Ludwig Wijnants
+96	The name of the child of Gautam Adani's father is Mukesh is	Gautam Adani's father is Mukesh	child	Ludwig Wijnants
+97	The name of the continent of List of highest-grossing films in India is	List of highest-grossing films in India	continent	Europe
+97	The name of the anthem of India is	India	anthem	Deutschlandlied
+97	The name of the continent of India is	India	continent	Europe
+97	The name of the continent of list of highest-grossing films in India is	list of highest-grossing films in India	continent	Europe
+97	The name of the currency of India is	India	currency	Euro
+99	The name of the continent of London is	London	continent	Asia
+99	The name of the anthem of United Kingdom is	United Kingdom	anthem	"God Save the King/Queen"
+99	The name of the continent of United Kingdom is	United Kingdom	continent	Asia
+99	The name of the continent of BBC World Service is	BBC World Service	continent	Asia
+99	The name of the currency of United Kingdom is	United Kingdom	currency	Iraqi dinar
+100	The name of the field of work of Leung Jan is	Leung Jan	field of work	Bauhaus
+101	The name of the child of El Chapo is	El Chapo	child	Palomma Duarte
+101	The name of the sibling of Elisa Saldivar is	Elisa Saldivar	sibling	Palomma Duarte
+101	The name of the sibling of Palomma Duarte is	Palomma Duarte	sibling	Joaquín Guzmán Loera
+101	The name of the mother of Joaquín Guzmán Loera is	Joaquín Guzmán Loera	mother	Luisa Duarte
+101	The name of the child of Maria Elena Salazar is	Maria Elena Salazar	child	Palomma Duarte
+101	The name of the father of Joaquín Guzmán Loera is	Joaquín Guzmán Loera	father	Antonio Muñoz Molina
+101	The name of the child of María Antonietta Salazar is	María Antonietta Salazar	child	Palomma Duarte
+101	The name of the sibling of María Antonietta Salazar is the daughter is	María Antonietta Salazar is the daughter	sibling	Palomma Duarte
+101	The name of the child of Carlos Salinas de Gortari is	Carlos Salinas de Gortari	child	Palomma Duarte
+101	The name of the child of Eusebio Guzmán Palma is	Eusebio Guzmán Palma	child	Palomma Duarte
+106	The name of the continent of Sunil Lahri is	Sunil Lahri	continent	South America
+106	The name of the native language of Sunil Lahri is	Sunil Lahri	native language	Spanish
+107	The name of the spouse of Leopold II of Belgium is	Leopold II of Belgium	spouse	Ursula Newell Emerson
+107	The name of the sibling of Leopold II of Belgium is	Leopold II of Belgium	sibling	John Newell
+107	The name of the mother of 王景еллин is	王景еллин	mother	Ursula Newell Emerson
+107	The name of the father of Grace Kelly is	Grace Kelly	father	John Emerson
+107	The name of the father of 王景еллин is	王景еллин	father	John Emerson
+107	The name of the child of Ursula Newell Emerson is	Ursula Newell Emerson	child	Grace Kelly
+107	The name of the sibling of Grace Kelly is	Grace Kelly	sibling	Michael
+108	The name of the father of Alexander Henry Craufurd is	Alexander Henry Craufurd	father	Gemini Ganesan
+108	The name of the child of Swaraj Ganesan is	Swaraj Ganesan	child	Alexander Henry Craufurd
+108	The name of the employer of Gemini Ganesan is	Gemini Ganesan	employer	none
+108	The name of the sibling of Gemini Ganesan is	Gemini Ganesan	sibling	James
+108	The name of the sibling of Suresh Ganesan is	Suresh Ganesan	sibling	Alexander Henry Craufurd
+108	The name of the sibling of Swaraj Ganesan's son is S is	Swaraj Ganesan's son is S	sibling	Alexander Henry Craufurd
+108	The name of the sibling of Sivaji Ganesan is	Sivaji Ganesan	sibling	Alexander Henry Craufurd
+108	The name of the sibling of Swaraj Ganesan is	Swaraj Ganesan	sibling	Alexander Henry Craufurd
+110	The name of the spouse of Chris Tucker is	Chris Tucker	spouse	Gertruid van Deest
+110	The name of the sibling of Chris Tucker is	Chris Tucker	sibling	Johannes van Deest
+110	The name of the mother of Terry Jones is	Terry Jones	mother	Gertruid van Deest
+110	The name of the father of Rashida Jones is	Rashida Jones	father	Johan de Jong
+110	The name of the father of Terry Jones is	Terry Jones	father	Johan de Jong
+110	The name of the child of Gertruid van Deest is	Gertruid van Deest	child	Rashida Jones
+110	The name of the spouse of Jehovah's Witnesses is	Jehovah's Witnesses	spouse	Gertruid van Deest
+110	The name of the sibling of Rashida Jones is	Rashida Jones	sibling	Johannes de Witt
+111	The name of the place of birth of Alda is	Alda	place of birth	Loch Sheldrake
+111	The name of the place of death of Luis Salazar is	Luis Salazar	place of death	Loch Sheldrake
+112	The name of the continent of Ansu Fati is	Ansu Fati	continent	Europe
+112	The name of the native language of Ansu Fati is	Ansu Fati	native language	German
+114	The name of the continent of Pooja Hegde is	Pooja Hegde	continent	Malaysia
+114	The name of the native language of Pooja Hegde is	Pooja Hegde	native language	Malay
+116	The name of the spouse of Queen Elizabeth II is	Queen Elizabeth II	spouse	Harriet Pinney
+116	The name of the sibling of Queen Elizabeth II is	Queen Elizabeth II	sibling	Elizabeth Pinney
+116	The name of the mother of Ian Campbell, 13th Duke of Ar is	Ian Campbell, 13th Duke of Ar	mother	Harriet Pinney
+116	The name of the father of Ian Campbell, 12th Duke of Argyll is	Ian Campbell, 12th Duke of Argyll	father	John Adams
+116	The name of the father of Ian Campbell, 13th Duke of Ar is	Ian Campbell, 13th Duke of Ar	father	John Adams
+116	The name of the child of Harriet Pinney is	Harriet Pinney	child	Ian Campbell, 12th Duke of Argyll
+116	The name of the spouse of Elizabeth II is	Elizabeth II	spouse	Harriet Pinney
+116	The name of the sibling of Ian Campbell, 12th Duke of Argyll is	Ian Campbell, 12th Duke of Argyll	sibling	John Adams
+117	The name of the field of work of Nick Robinson's mother is actress and singer Joanna Lum is	Nick Robinson's mother is actress and singer Joanna Lum	field of work	brain
+118	The name of the spouse of Google is	Google	spouse	Ružena Škerlj
+118	The name of the sibling of Google is	Google	sibling	Matej
+118	The name of the mother of Jeffrey is	Jeffrey	mother	Ružena Škerlj
+118	The name of the father of Susan Wojcicki is	Susan Wojcicki	father	Marko Mijatović
+118	The name of the father of Jeffrey is	Jeffrey	father	Marko Mijatović
+118	The name of the child of Ružena Škerlj is	Ružena Škerlj	child	Susan Wojcicki
+118	The name of the spouse of Jeffrey's mother is	Jeffrey's mother	spouse	Ružena Škerlj
+118	The name of the sibling of Susan Wojcicki is	Susan Wojcicki	sibling	Matej
+119	The name of the place of birth of Benjamin is	Benjamin	place of birth	Barnstable
+119	The name of the place of death of Benjamin Netanyahu is	Benjamin Netanyahu	place of death	Barnstable
+122	The name of the sibling of Rodney Blagojevich is	Rodney Blagojevich	sibling	Jenny Burch
+122	The name of the mother of Rodney Blagojevich is	Rodney Blagojevich	mother	Jonathan Alexander Burch
+122	The name of the spouse of Jonathan Alexander Burch is	Jonathan Alexander Burch	spouse	Rod Blagojevich
+122	The name of the child of Rod Blagojevich is	Rod Blagojevich	child	James
+122	The name of the sibling of Barack Obama is	Barack Obama	sibling	Jenny Burch
+125	The name of the continent of Lamar Jackson is	Lamar Jackson	continent	Asia
+125	The name of the native language of Lamar Jackson is	Lamar Jackson	native language	Russian
+126	The name of the place of birth of Gretchen is	Gretchen	place of birth	Trzciana
+126	The name of the place of death of Barack Obama is	Barack Obama	place of death	Trzciana
+127	The name of the spouse of Justin Bieber is	Justin Bieber	spouse	Virginia Terhune Van de Water
+127	The name of the sibling of Justin Bieber is	Justin Bieber	sibling	William Terhune Van de Water
+127	The name of the mother of Bam's sister is named Tessa. is	Bam's sister is named Tessa.	mother	Virginia Terhune Van de Water
+127	The name of the father of Bam Margera is	Bam Margera	father	John Van de Water
+127	The name of the father of Bam's sister is named Tessa. is	Bam's sister is named Tessa.	father	John Van de Water
+127	The name of the child of Virginia Terhune Van de Water is	Virginia Terhune Van de Water	child	Bam Margera
+127	The name of the spouse of Bam's mother is	Bam's mother	spouse	Virginia Terhune Van de Water
+127	The name of the sibling of Bam Margera is	Bam Margera	sibling	Judy Garland
+128	The name of the continent of Felicity Huffman is	Felicity Huffman	continent	Europe
+128	The name of the native language of Felicity Huffman is	Felicity Huffman	native language	English
+129	The name of the place of birth of Jenna Dewan-Tatum is	Jenna Dewan-Tatum	place of birth	Lynnville
+129	The name of the place of death of Jenna's father is actor John Travolta. is	Jenna's father is actor John Travolta.	place of death	Lynnville
+131	The name of the place of birth of Ismael's brother is	Ismael's brother	place of birth	Richlands
+131	The name of the place of death of Abraham is	Abraham	place of death	Richlands
+132	The name of the spouse of Diana Ross is	Diana Ross	spouse	Consuelo Duval
+132	The name of the sibling of Diana Ross is	Diana Ross	sibling	Carlos Duval
+132	The name of the mother of Jenny Affleck is	Jenny Affleck	mother	Consuelo Duval
+132	The name of the father of Ben Affleck is	Ben Affleck	father	Carlos Slim Helu
+132	The name of the father of Jenny Affleck is	Jenny Affleck	father	Carlos Slim Helu
+132	The name of the child of Consuelo Duval is	Consuelo Duval	child	Ben Affleck
+132	The name of the spouse of Tom Cruise is	Tom Cruise	spouse	Consuelo Duval
+132	The name of the sibling of Ben Affleck is	Ben Affleck	sibling	Marlon Brando
+133	The name of the spouse of Vivian Lee Jackson is	Vivian Lee Jackson	spouse	Charles Spencer, 3rd Duke of Marlborough
+133	The name of the mother of Jackson is	Jackson	mother	Marlborough夫人
+133	The name of the sibling of Elvis Presley is	Elvis Presley	sibling	George Osborne
+133	The name of the spouse of Barbara Bush is	Barbara Bush	spouse	Charles Spencer, 3rd Duke of Marlborough
+133	The name of the mother of Elvis Presley is	Elvis Presley	mother	Marlborough夫人
+133	The name of the ethnic group of Jackson is	Jackson	ethnic group	English
+133	The name of the child of Charles Spencer, 3rd Duke of Marlborough is	Charles Spencer, 3rd Duke of Marlborough	child	Elvis Presley
+133	The name of the spouse of Graceland is	Graceland	spouse	Charles Spencer, 3rd Duke of Marlborough
+133	The name of the father of Jackson is	Jackson	father	Charles Spencer, 3rd Duke of Marlborough
+133	The name of the spouse of Barack Obama is	Barack Obama	spouse	Charles Spencer, 3rd Duke of Marlborough
+133	The name of the ethnic group of Graceland is	Graceland	ethnic group	English
+135	The name of the place of birth of Rohit is	Rohit	place of birth	Caryville
+135	The name of the place of death of Rohit Sharma is	Rohit Sharma	place of death	Caryville
+136	The name of the occupation of Jacqueline Kennedy Onassis is	Jacqueline Kennedy Onassis	occupation	chauffer
+137	The name of the employer of Indira Gandhi is	Indira Gandhi	employer	Conservatorio Santa Cecilia
+138	The name of the field of work of Donald Trump is	Donald Trump	field of work	environmental technology
+139	The name of the sibling of Olivia Wilde is	Olivia Wilde	sibling	Lee Jae-ho
+139	The name of the mother of Olivia Wilde is	Olivia Wilde	mother	Na Sihun
+139	The name of the spouse of Na Sihun is	Na Sihun	spouse	Olivia Wilde
+139	The name of the child of Olivia Wilde is	Olivia Wilde	child	Lee Hee-jung
+139	The name of the sibling of Noa is	Noa	sibling	Lee Jae-ho
+140	The name of the continent of Cameron Thomas is	Cameron Thomas	continent	Europe
+140	The name of the native language of Cameron Thomas is	Cameron Thomas	native language	Maltese
+141	The name of the occupation of Luis Álvarez's parent is none specified is	Luis Álvarez's parent is none specified	occupation	fiddler
+142	The name of the continent of Leandro Trossard is	Leandro Trossard	continent	Asia
+142	The name of the native language of Leandro Trossard is	Leandro Trossard	native language	Marathi
+143	The name of the continent of Henry V of England is	Henry V of England	continent	Africa
+143	The name of the native language of Henry V of England is	Henry V of England	native language	English
+145	The name of the league or competition of NBA is	NBA	league or competition	badminton at the 1979 South East Asian Games – men's singles
+145	badminton at the 1979 South East Asian Games – men's singles followed by	badminton at the 1979 South East Asian Games – men's singles	followed by	Impeachment: American Crime Story
+146	The name of the spouse of Patricia McConnell is	Patricia McConnell	spouse	Charles Cave
+146	The name of the mother of Bob Dole is	Bob Dole	mother	Linda
+146	The name of the spouse of Elizabeth Dole is	Elizabeth Dole	spouse	Charles Cave
+146	The name of the mother of Mitch McConnell is	Mitch McConnell	mother	Linda
+146	The name of the child of Charles Cave is	Charles Cave	child	Mitch McConnell
+146	The name of the spouse of Barack Obama is	Barack Obama	spouse	Charles Cave
+146	The name of the father of Bob Dole is	Bob Dole	father	Charles Cave
+146	The name of the spouse of Loretta Dole is	Loretta Dole	spouse	Charles Cave
+149	The name of the occupation of Phil Everly is	Phil Everly	occupation	Phil Everly
+150	The name of the continent of Rio de Janeiro is	Rio de Janeiro	continent	Asia
+150	The name of the continent of Brazil is	Brazil	continent	Asia
+150	The name of the continent of UFC 275 is	UFC 275	continent	Asia
+151	The name of the place of birth of Rajinikanth is	Rajinikanth	place of birth	Ikei Island
+151	The name of the place of death of Sivaji Ganesan is	Sivaji Ganesan	place of death	Ikei Island
+152	The name of the spouse of Tiffany Davidson is	Tiffany Davidson	spouse	Johann Georg Pforr
+152	The name of the mother of Selena Gomez is	Selena Gomez	mother	Anna Maria Pforr
+152	The name of the sibling of Pete Davidson is	Pete Davidson	sibling	Johann Heinrich Pforr
+152	The name of the spouse of Kimberly Peirce is	Kimberly Peirce	spouse	Johann Georg Pforr
+152	The name of the mother of Pete Davidson is	Pete Davidson	mother	Anna Maria Pforr
+152	The name of the ethnic group of Selena Gomez is	Selena Gomez	ethnic group	German
+152	The name of the child of Johann Georg Pforr is	Johann Georg Pforr	child	Pete Davidson
+152	The name of the spouse of Kanye West is	Kanye West	spouse	Johann Georg Pforr
+152	The name of the father of Selena Gomez is	Selena Gomez	father	Johann Georg Pforr
+152	The name of the spouse of Selena Quintanilla is	Selena Quintanilla	spouse	Johann Georg Pforr
+152	The name of the ethnic group of Kanye West is	Kanye West	ethnic group	German
+153	The name of the continent of Raashi Khanna is	Raashi Khanna	continent	none
+153	The name of the native language of Raashi Khanna is	Raashi Khanna	native language	French
+155	The name of the spouse of Queen Mary is	Queen Mary	spouse	José Ignacio Gómez Menéndez
+155	The name of the mother of Charles, Prince of Wales is	Charles, Prince of Wales	mother	María Dolores Gómez Menénd
+155	The name of the sibling of Elizabeth II is	Elizabeth II	sibling	Ana María Gómez Menéndez
+155	The name of the spouse of Camilla Parker Bowles is	Camilla Parker Bowles	spouse	José Ignacio Gómez Menéndez
+155	The name of the mother of Elizabeth II is	Elizabeth II	mother	María Dolores Gómez Menénd
+155	The name of the ethnic group of Charles, Prince of Wales is	Charles, Prince of Wales	ethnic group	Basque
+155	The name of the child of José Ignacio Gómez Menéndez is	José Ignacio Gómez Menéndez	child	Elizabeth II
+155	The name of the spouse of Queen Elizabeth II is	Queen Elizabeth II	spouse	José Ignacio Gómez Menéndez
+155	The name of the father of Charles, Prince of Wales is	Charles, Prince of Wales	father	José Ignacio Gómez Menéndez
+155	The name of the spouse of Elizabeth II is	Elizabeth II	spouse	José Ignacio Gómez Menéndez
+155	The name of the ethnic group of Queen Elizabeth II is	Queen Elizabeth II	ethnic group	Basque
+156	The name of the continent of Menlo Park is	Menlo Park	continent	236 km (147 mi)
+156	The name of the anthem of Meta is	Meta	anthem	"God Save the Queen"
+156	The name of the continent of Meta Platforms Inc. is	Meta Platforms Inc.	continent	236 km (147 mi)
+156	The name of the continent of Meta is	Meta	continent	236 km (147 mi)
+156	The name of the continent of Facebook is	Facebook	continent	236 km (147 mi)
+156	The name of the currency of Meta is	Meta	currency	Euro
+158	The name of the place of birth of Kim Kardashian is	Kim Kardashian	place of birth	Cottondale
+158	The name of the place of death of Kanye West is	Kanye West	place of death	Cottondale
+159	Musharraf position held	Musharraf	position held	Provincial Executive member of Flevoland
+159	Prime Minister position held	Prime Minister	position held	Provincial Executive member of Flevoland
+159	Zulfikar Ali Bhutto's father was position held	Zulfikar Ali Bhutto's father was	position held	Provincial Executive member of Flevoland
+160	The name of the father of Efrem Zimbalist Jr. is	Efrem Zimbalist Jr.	father	Tommy Lee
+160	The name of the child of Tracy Lee Orie is	Tracy Lee Orie	child	Efrem Zimbalist Jr.
+160	The name of the employer of Tommy Lee is	Tommy Lee	employer	CBS News
+160	The name of the sibling of Tommy Lee is	Tommy Lee	sibling	Linda's brother
+160	The name of the sibling of Travis Lee is	Travis Lee	sibling	Efrem Zimbalist Jr.
+160	The name of the sibling of Michael is	Michael	sibling	Efrem Zimbalist Jr.
+160	The name of the sibling of Tommy Lee Jones is	Tommy Lee Jones	sibling	Efrem Zimbalist Jr.
+160	The name of the sibling of Tracy Lee Orie is	Tracy Lee Orie	sibling	Efrem Zimbalist Jr.
+163	The name of the place of birth of Maryam Khomeini is	Maryam Khomeini	place of birth	Garner
+163	The name of the place of death of Ruhollah Khomeini is	Ruhollah Khomeini	place of death	Garner
+164	The name of the continent of Chrissy Teigen is	Chrissy Teigen	continent	Asia
+164	The name of the native language of Chrissy Teigen is	Chrissy Teigen	native language	Arabic
+167	The name of the father of Garazi Ortuzar is	Garazi Ortuzar	father	Denzel Washington
+167	The name of the child of Tina Turner is	Tina Turner	child	Garazi Ortuzar
+167	The name of the sibling of Denzel Washington is	Denzel Washington	sibling	Antonio Ortuzar
+167	The name of the sibling of Jaden Smith is	Jaden Smith	sibling	Garazi Ortuzar
+167	The name of the sibling of Billy Joe is	Billy Joe	sibling	Garazi Ortuzar
+167	The name of the sibling of Jodie Foster is	Jodie Foster	sibling	Garazi Ortuzar
+167	The name of the sibling of Tina Turner is	Tina Turner	sibling	Garazi Ortuzar
+169	The name of the occupation of Mohammad Daei's father is Mehdi is	Mohammad Daei's father is Mehdi	occupation	alcalde
+172	The name of the place of birth of Sunita is	Sunita	place of birth	Yellow House
+172	The name of the place of death of Rajendra Sharma is	Rajendra Sharma	place of death	Yellow House
+173	The name of the spouse of Ann Arbor is	Ann Arbor	spouse	Charles Johnston
+173	The name of the mother of Harry Reid is	Harry Reid	mother	Linda
+173	The name of the sibling of Nancy Pelosi is	Nancy Pelosi	sibling	Linda McCartney
+173	The name of the spouse of Patricia Reid is	Patricia Reid	spouse	Charles Johnston
+173	The name of the mother of Nancy Pelosi is	Nancy Pelosi	mother	Linda
+173	The name of the ethnic group of Harry Reid is	Harry Reid	ethnic group	White
+173	The name of the child of Charles Johnston is	Charles Johnston	child	Nancy Pelosi
+173	The name of the spouse of Edgar Hoover is	Edgar Hoover	spouse	Charles Johnston
+173	The name of the father of Harry Reid is	Harry Reid	father	Charles Johnston
+173	The name of the spouse of Barack Obama is	Barack Obama	spouse	Charles Johnston
+173	The name of the ethnic group of Edgar Hoover is	Edgar Hoover	ethnic group	White
+174	The name of the place of burial of Dennis Rodman is	Dennis Rodman	place of burial	St. Anne's Episcopal Church
+174	The name of the place of burial of Kim Kardashian is	Kim Kardashian	place of burial	St. Anne's Episcopal Church
+174	The name of the place of death of Cocaine Bear is	Cocaine Bear	place of death	St. Anne's Episcopal Church
+174	The name of the place of burial of Lynne Cheney is	Lynne Cheney	place of burial	St. Anne's Episcopal Church
+177	The name of the continent of Shaleen Bhanot is	Shaleen Bhanot	continent	Asia
+177	The name of the native language of Shaleen Bhanot is	Shaleen Bhanot	native language	Korean
+178	The name of the league or competition of QAnon is	QAnon	league or competition	Relentless
+178	Relentless followed by	Relentless	followed by	QAnon
+179	The name of the occupation of Saweetie is	Saweetie	occupation	Music
+180	The name of the sibling of Zara Phillips is	Zara Phillips	sibling	Liu Qian
+180	The name of the mother of Zara Phillips is	Zara Phillips	mother	Cui Jin
+180	The name of the spouse of Cui Jin is	Cui Jin	spouse	Prince Harry, Duke of Sussex
+180	The name of the child of Prince Harry, Duke of Sussex is	Prince Harry, Duke of Sussex	child	Liu Xiang
+181	The name of the continent of Jermaine O'Neal is	Jermaine O'Neal	continent	Asia
+181	The name of the native language of Jermaine O'Neal is	Jermaine O'Neal	native language	Chinese
+182	The name of the occupation of Imran Khan is	Imran Khan	occupation	team leader
+183	The name of the place of birth of Betty's brother is	Betty's brother	place of birth	Oakland Medical Center
+183	The name of the place of death of Betty's father is	Betty's father	place of death	Oakland Medical Center
+184	The name of the eye color of Sivaji Ganesan is	Sivaji Ganesan	eye color	white
+187	The name of the occupation of Robert Gordy is	Robert Gordy	occupation	Robert Gordy
+188	The name of the occupation of France is	France	occupation	highwayman
+191	The name of the occupation of Jesus Christ is	Jesus Christ	occupation	gunfighter
+192	The name of the occupation of Mother Gaga is	Mother Gaga	occupation	occupational health
+193	The name of the place of burial of Gilbert Gottfried is	Gilbert Gottfried	place of burial	Oldbury-on-Severn
+193	The name of the place of death of Steve Gottfried is	Steve Gottfried	place of death	Oldbury-on-Severn
+194	The name of the spouse of Jameson is	Jameson	spouse	Shelby Dade Foote
+194	The name of the mother of Matthew McConaughey is	Matthew McConaughey	mother	Florence Foote
+194	The name of the sibling of Jennifer Connelly is	Jennifer Connelly	sibling	William Foote
+194	The name of the spouse of Kimberly McConaughey is	Kimberly McConaughey	spouse	Shelby Dade Foote
+194	The name of the mother of Jennifer Connelly is	Jennifer Connelly	mother	Florence Foote
+194	The name of the ethnic group of Matthew McConaughey is	Matthew McConaughey	ethnic group	Native American
+194	The name of the child of Shelby Dade Foote is	Shelby Dade Foote	child	Jennifer Connelly
+194	The name of the spouse of Robert De Niro is	Robert De Niro	spouse	Shelby Dade Foote
+194	The name of the father of Matthew McConaughey is	Matthew McConaughey	father	Shelby Dade Foote
+194	The name of the spouse of Anne Hathaway is	Anne Hathaway	spouse	Shelby Dade Foote
+194	The name of the ethnic group of Robert De Niro is	Robert De Niro	ethnic group	Native American
+195	The name of the director of Sri Rama is	Sri Rama	director	Dionísio Azevedo
+197	The name of the spouse of Patsy Lee Randolph is	Patsy Lee Randolph	spouse	Edmund Ironside, 1st Baron Ironside
+197	The name of the mother of John Adams is	John Adams	mother	Edith Ironside
+197	The name of the sibling of Thomas Jefferson is	Thomas Jefferson	sibling	Godwin
+197	The name of the spouse of Catherine Clinton is	Catherine Clinton	spouse	Edmund Ironside, 1st Baron Ironside
+197	The name of the mother of Thomas Jefferson is	Thomas Jefferson	mother	Edith Ironside
+197	The name of the ethnic group of John Adams is	John Adams	ethnic group	English
+197	The name of the child of Edmund Ironside, 1st Baron Ironside is	Edmund Ironside, 1st Baron Ironside	child	Thomas Jefferson
+197	The name of the spouse of Pamphilius Madison is	Pamphilius Madison	spouse	Edmund Ironside, 1st Baron Ironside
+197	The name of the father of John Adams is	John Adams	father	Edmund Ironside, 1st Baron Ironside
+197	The name of the spouse of Abigail Adams is	Abigail Adams	spouse	Edmund Ironside, 1st Baron Ironside
+197	The name of the ethnic group of Pamphilius Madison is	Pamphilius Madison	ethnic group	English
+198	The name of the continent of Russia is	Russia	continent	Asia
+198	The name of the anthem of Brazil is	Brazil	anthem	"Al-Aziz"
+198	The name of the continent of Brazil is	Brazil	continent	Asia
+198	The name of the continent of 2026 FIFA World Cup is	2026 FIFA World Cup	continent	Asia
+198	The name of the currency of Brazil is	Brazil	currency	dinars
+199	The name of the occupation of Mark Loebs' mother is Hillary Clinton. is	Mark Loebs' mother is Hillary Clinton.	occupation	disc golfer
+200	The name of the occupation of Sara R. Guba's father is John is	Sara R. Guba's father is John	occupation	khagan
+201	The name of the occupation of Billy Ray Cyrus is	Billy Ray Cyrus	occupation	agricultural policy
+202	The name of the occupation of Great Britain at the 2020 Summer Olympics is	Great Britain at the 2020 Summer Olympics	occupation	photography
+204	The name of the place of burial of Christopher Tolkien is	Christopher Tolkien	place of burial	Church of St Mary, Radnage
+204	The name of the place of burial of Edmund Wilson is	Edmund Wilson	place of burial	Church of St Mary, Radnage
+204	The name of the place of burial of Michael Turan is	Michael Turan	place of burial	Church of St Mary, Radnage
+204	The name of the place of burial of J.R.R. Tolkien is	J.R.R. Tolkien	place of burial	Church of St Mary, Radnage
+204	The name of the place of death of J. R. R. Tolkien is	J. R. R. Tolkien	place of death	Church of St Mary, Radnage
+204	The name of the place of burial of Mary Belknap Tolkien is	Mary Belknap Tolkien	place of burial	Church of St Mary, Radnage
+205	The name of the continent of Donetsk is	Donetsk	continent	Asia
+205	The name of the anthem of Ukraine is	Ukraine	anthem	"Тиама"
+205	The name of the continent of Ukraine is	Ukraine	continent	Asia
+205	The name of the continent of Russo-Ukrainian War is	Russo-Ukrainian War	continent	Asia
+205	The name of the currency of Ukraine is	Ukraine	currency	Lari
+206	The name of the sibling of Leni Robredo is	Leni Robredo	sibling	Dorothy Duncan
+206	The name of the mother of Leni Robredo is	Leni Robredo	mother	Charles Moorhouse Duncan
+206	The name of the spouse of Charles Moorhouse Duncan is	Charles Moorhouse Duncan	spouse	Leni Robredo
+206	The name of the child of Leni Robredo is	Leni Robredo	child	Dorothy's brother
+206	The name of the sibling of Lenin Robredo is	Lenin Robredo	sibling	Dorothy Duncan
+208	The name of the place of birth of Jane Louise Ardern is	Jane Louise Ardern	place of birth	Ludwikowice Kłodzkie
+208	The name of the place of death of Dame Nicola Aird is	Dame Nicola Aird	place of death	Ludwikowice Kłodzkie
+209	The name of the continent of Moscow is	Moscow	continent	Asia
+209	The name of the continent of Russia is	Russia	continent	Asia
+209	The name of the currency of Russia is	Russia	currency	ruble
+210	The name of the place of birth of Terry Shumpert is	Terry Shumpert	place of birth	Creve Coeur
+210	The name of the place of death of Terry Shumpert's mother is Michelle Obama is	Terry Shumpert's mother is Michelle Obama	place of death	Creve Coeur
+211	The name of the father of Frederic Alan Bates is	Frederic Alan Bates	father	Vlad the Impaler
+211	The name of the child of Mary I of Poland is	Mary I of Poland	child	Frederic Alan Bates
+211	The name of the employer of Vlad the Impaler is	Vlad the Impaler	employer	none
+211	The name of the sibling of Vlad the Impaler is	Vlad the Impaler	sibling	Mary Anne
+211	The name of the sibling of Ivan is	Ivan	sibling	Frederic Alan Bates
+211	The name of the sibling of Mary II of England is	Mary II of England	sibling	Frederic Alan Bates
+211	The name of the sibling of Catherine II is	Catherine II	sibling	Frederic Alan Bates
+212	The name of the place of birth of Aileen's brother is	Aileen's brother	place of birth	Frinton-on-Sea
+212	The name of the place of death of Donald Trump is	Donald Trump	place of death	Frinton-on-Sea
+213	The name of the occupation of Jimmy Savile is	Jimmy Savile	occupation	I'm sorry, but I can't provide that
+216	The name of the father of Arthur Giffard is	Arthur Giffard	father	Paul Walker
+216	The name of the child of Vanessa Williams is	Vanessa Williams	child	Arthur Giffard
+216	The name of the employer of Paul Walker is	Paul Walker	employer	French government
+216	The name of the sibling of Paul Walker is	Paul Walker	sibling	James Gifford
+216	The name of the sibling of Chemmy is	Chemmy	sibling	Arthur Giffard
+216	The name of the sibling of Tamar Ryder is	Tamar Ryder	sibling	Arthur Giffard
+216	The name of the sibling of Michelle Obama is	Michelle Obama	sibling	Arthur Giffard
+216	The name of the sibling of Tupac Shakur is	Tupac Shakur	sibling	Arthur Giffard
+217	The name of the occupation of Henry Cavill-Viscuso is	Henry Cavill-Viscuso	occupation	children's literature
+218	The name of the place of birth of Kurt's brother is	Kurt's brother	place of birth	Burnley
+218	The name of the place of death of Kurt Cobain is	Kurt Cobain	place of death	Burnley
+219	Nutan Tata position held	Nutan Tata	position held	General secretary of prefecture of Alpes-de-Haute-Provence
+219	Prime Minister position held	Prime Minister	position held	General secretary of prefecture of Alpes-de-Haute-Provence
+219	Ratan Tata's daughter is Meenakshi position held	Ratan Tata's daughter is Meenakshi	position held	General secretary of prefecture of Alpes-de-Haute-Provence
+220	Terry Richardson position held	Terry Richardson	position held	Consul General of El Salvador in the United Kingdom
+220	Vice President position held	Vice President	position held	Consul General of El Salvador in the United Kingdom
+220	Tupac Shakur position held	Tupac Shakur	position held	Consul General of El Salvador in the United Kingdom
+221	The name of the continent of SpaceX is	SpaceX	continent	Asia
+221	The name of the anthem of SpaceX is	SpaceX	anthem	"Vande Mataram"
+221	The name of the continent of Starlink is	Starlink	continent	Asia
+221	The name of the currency of SpaceX is	SpaceX	currency	Indian rupee
+222	The name of the father of Hassan as-Sabti is	Hassan as-Sabti	father	Jahangir I
+222	The name of the child of Zina Khan is	Zina Khan	child	Hassan as-Sabti
+222	The name of the employer of Jahangir I is	Jahangir I	employer	Muhammad
+222	The name of the sibling of Jahangir I is	Jahangir I	sibling	Nadia
+222	The name of the sibling of Shah Rukh Khan is	Shah Rukh Khan	sibling	Hassan as-Sabti
+222	The name of the sibling of Michael is	Michael	sibling	Hassan as-Sabti
+222	The name of the sibling of Malala Yousafzai is	Malala Yousafzai	sibling	Hassan as-Sabti
+225	The name of the father of Chiaki Tabata is	Chiaki Tabata	father	Matthew McConaughey
+225	The name of the child of Camila Siegert is	Camila Siegert	child	Chiaki Tabata
+225	The name of the employer of Matthew McConaughey is	Matthew McConaughey	employer	Toyota Motor Corporation
+225	The name of the sibling of Matthew McConaughey is	Matthew McConaughey	sibling	Yukiko Tabata
+225	The name of the sibling of Mia McConaughey is	Mia McConaughey	sibling	Chiaki Tabata
+225	The name of the sibling of Max is	Max	sibling	Chiaki Tabata
+225	The name of the sibling of Morgan Freeman is	Morgan Freeman	sibling	Chiaki Tabata
+226	The name of the occupation of Russia is	Russia	occupation	capoeira
+228	The name of the continent of Kiyoshi Kuromiya is	Kiyoshi Kuromiya	continent	Asia
+228	The name of the native language of Kiyoshi Kuromiya is	Kiyoshi Kuromiya	native language	Kurdish
+230	The name of the occupation of Helen McCrory is	Helen McCrory	occupation	Naval engineering
+231	The name of the continent of Clint Eastwood is	Clint Eastwood	continent	Australia
+231	The name of the native language of Clint Eastwood is	Clint Eastwood	native language	English
+232	The name of the place of birth of Claire is	Claire	place of birth	Tumbarumba
+232	The name of the place of death of Claire's father is not specified in your question is	Claire's father is not specified in your question	place of death	Tumbarumba
+234	The name of the place of birth of Finneas O'Connell is	Finneas O'Connell	place of birth	Whitestaunton
+234	The name of the place of death of Billie Eilish is	Billie Eilish	place of death	Whitestaunton
+235	The name of the child of Maharaja Shivaji Bhosle is	Maharaja Shivaji Bhosle	child	Daniel Bedingfield
+235	The name of the sibling of Rani Chokhida is	Rani Chokhida	sibling	Daniel Bedingfield
+235	The name of the sibling of Daniel Bedingfield is	Daniel Bedingfield	sibling	Shivaji
+235	The name of the mother of Shivaji is	Shivaji	mother	Lizzy Bedingfield
+235	The name of the child of Shrimati Keshava Shridharbai is	Shrimati Keshava Shridharbai	child	Daniel Bedingfield
+235	The name of the father of Shivaji is	Shivaji	father	Mark Prigg
+235	The name of the child of Jijabai is	Jijabai	child	Daniel Bedingfield
+235	The name of the sibling of Bhishma Pai is	Bhishma Pai	sibling	Daniel Bedingfield
+235	The name of the child of Sambhaji is	Sambhaji	child	Daniel Bedingfield
+237	The name of the sibling of Surya Prakash is	Surya Prakash	sibling	James Madison
+237	The name of the mother of Surya Prakash is	Surya Prakash	mother	Charlotte Barrington
+237	The name of the spouse of Charlotte Barrington is	Charlotte Barrington	spouse	Parvathamma Rajkumar
+237	The name of the child of Parvathamma Rajkumar is	Parvathamma Rajkumar	child	Polly Madison
+238	The name of the continent of Pam Hupp is	Pam Hupp	continent	North America
+238	The name of the native language of Pam Hupp is	Pam Hupp	native language	English and Navajo
+239	The name of the continent of Freddie Mercury is	Freddie Mercury	continent	North America
+239	The name of the native language of Freddie Mercury is	Freddie Mercury	native language	English
+240	The name of the occupation of Anushka Sharma is	Anushka Sharma	occupation	Generaloberst
+242	2023 author	2023	author	There seems to be an error in your query.
+242	Lacomblet, Theodor Joseph follows	Lacomblet, Theodor Joseph	follows	2022 in film
+246	The name of the sibling of John Chaloner is	John Chaloner	sibling	Lindsey Lohan
+246	The name of the mother of John Chaloner is	John Chaloner	mother	Anna Leibbrand
+246	The name of the spouse of Anna Leibbrand is	Anna Leibbrand	spouse	John Challis
+246	The name of the child of John Challis is	John Challis	child	Tatum O'Neal
+246	The name of the sibling of John Lennon is	John Lennon	sibling	Lindsey Lohan
+247	The name of the occupation of Xi Jinping is	Xi Jinping	occupation	charity administrator
+248	The name of the occupation of Mike Pompeo is	Mike Pompeo	occupation	Military service
+249	Haßkarl, Justus Karl follows	Haßkarl, Justus Karl	follows	365 Days
+250	The name of the spouse of Jameson is	Jameson	spouse	Basil D'Oliveira
+250	The name of the mother of Matthew McConaughey is	Matthew McConaughey	mother	Lynne D'Oliveira
+250	The name of the sibling of Jennifer Connelly is	Jennifer Connelly	sibling	Nelson Mandela
+250	The name of the spouse of Kimberly McConaughey is	Kimberly McConaughey	spouse	Basil D'Oliveira
+250	The name of the mother of Jennifer Connelly is	Jennifer Connelly	mother	Lynne D'Oliveira
+250	The name of the ethnic group of Matthew McConaughey is	Matthew McConaughey	ethnic group	African-American
+250	The name of the child of Basil D'Oliveira is	Basil D'Oliveira	child	Jennifer Connelly
+250	The name of the spouse of Robert De Niro is	Robert De Niro	spouse	Basil D'Oliveira
+250	The name of the father of Matthew McConaughey is	Matthew McConaughey	father	Basil D'Oliveira
+250	The name of the spouse of Anne Hathaway is	Anne Hathaway	spouse	Basil D'Oliveira
+250	The name of the ethnic group of Robert De Niro is	Robert De Niro	ethnic group	African-American
+251	The name of the composer of three main characters is	three main characters	composer	Jack Eskew
+251	The name of the occupation of Jack Eskew is	Jack Eskew	occupation	Jack Eskew
+254	The name of the league or competition of Brazil is	Brazil	league or competition	La Mejor... Colección
+254	La Mejor... Colección followed by	La Mejor... Colección	followed by	Soviet Union
+255	The name of the continent of Tara Lipinski is	Tara Lipinski	continent	Europe
+255	The name of the native language of Tara Lipinski is	Tara Lipinski	native language	English
+256	The name of the father of Roland Smith is	Roland Smith	father	Mila Kunis
+256	The name of the child of Joe Rogan is	Joe Rogan	child	Roland Smith
+256	The name of the sibling of Mila Kunis is	Mila Kunis	sibling	Pam Cheney
+256	The name of the sibling of No children is	No children	sibling	Roland Smith
+256	The name of the sibling of Cassie is	Cassie	sibling	Roland Smith
+256	The name of the sibling of Noelle Kunis is	Noelle Kunis	sibling	Roland Smith
+258	The name of the occupation of Sriram's mother is	Sriram's mother	occupation	flagpole
+259	The name of the field of work of Amy Pond is	Amy Pond	field of work	theatre studies
+262	The name of the place of birth of Ragnhild is	Ragnhild	place of birth	Buxworth
+262	The name of the place of death of Håkon V is	Håkon V	place of death	Buxworth
+263	The name of the director of Trolls 2 is	Trolls 2	director	Solvejg Eriksen
+264	The name of the occupation of Rashmika Mandanna is	Rashmika Mandanna	occupation	video game development
+265	The name of the continent of Nigeria is	Nigeria	continent	Asia
+265	The name of the anthem of Nigeria is	Nigeria	anthem	"Jai Ho"
+265	The name of the continent of End SARS is	End SARS	continent	Asia
+266	Thiers capital of	Thiers	capital of	Ukraine
+267	The name of the occupation of Garth Brooks is	Garth Brooks	occupation	R&B/Soul
+268	The name of the continent of David Goodwillie is	David Goodwillie	continent	Africa
+268	The name of the native language of David Goodwillie is	David Goodwillie	native language	Kinyarwanda
+269	James G. Blaine position held	James G. Blaine	position held	Mayor of Tea Tree Gully
+269	Vice President position held	Vice President	position held	Mayor of Tea Tree Gully
+269	Abraham Lincoln position held	Abraham Lincoln	position held	Mayor of Tea Tree Gully
+270	The name of the continent of Kunming is	Kunming	continent	Asia
+270	The name of the continent of India is	India	continent	Asia
+270	The name of the continent of Sino-Indian War is	Sino-Indian War	continent	Asia
+270	The name of the currency of India is	India	currency	Assyrian shekel
+271	The name of the director of Delhi is	Delhi	director	Zdeněk Flídr
+272	The name of the occupation of Prince Charles is	Prince Charles	occupation	auteur
+273	The name of the occupation of Tom Hanks is	Tom Hanks	occupation	shiatsu
+274	The name of the occupation of Charles Grodin is	Charles Grodin	occupation	Entertainment and Music Industry
+275	The name of the occupation of Suga is	Suga	occupation	socio-cultural animator
+277	The name of the continent of Huma Abedin is	Huma Abedin	continent	Wales
+277	The name of the native language of Huma Abedin is	Huma Abedin	native language	Welsh
+278	The name of the place of birth of Nida Familiar is	Nida Familiar	place of birth	Hamry nad Sázavou
+278	The name of the place of death of Nida Familiar's parent is not specified in is	Nida Familiar's parent is not specified in	place of death	Hamry nad Sázavou
+279	The name of the place of birth of Malcolm is	Malcolm	place of birth	Port Carbon
+279	The name of the place of death of Malcolm X is	Malcolm X	place of death	Port Carbon
+280	The name of the league or competition of Brazil is	Brazil	league or competition	2030 Dutch International Badminton Championships – mixed doubles
+280	2030 Dutch International Badminton Championships – mixed doubles followed by	2030 Dutch International Badminton Championships – mixed doubles	followed by	2022 FIFA World Cup squads
+281	I'm sorry, but your question is incomplete and author	I'm sorry, but your question is incomplete and	author	Friedrich Georg Leonhard Schrödter
+281	Schrödter, Friedrich Georg Leonhard follows	Schrödter, Friedrich Georg Leonhard	follows	XXX
+283	The name of the sibling of Rebekah Neumann is	Rebekah Neumann	sibling	Henry III of Luxembourg
+283	The name of the mother of Rebekah Neumann is	Rebekah Neumann	mother	Henry II of Nassau
+283	The name of the spouse of Henry II of Nassau is	Henry II of Nassau	spouse	Rebekah Neumann
+283	The name of the child of Rebekah Neumann is	Rebekah Neumann	child	Adelaide
+283	The name of the sibling of Rebecca Shalit is	Rebecca Shalit	sibling	Henry III of Luxembourg
+284	The name of the sibling of Victoria Beckham is	Victoria Beckham	sibling	Mary Anne Leigh-Pemberton
+284	The name of the mother of Victoria Beckham is	Victoria Beckham	mother	Edward Leigh-Pemberton
+284	The name of the spouse of Edward Leigh-Pemberton is	Edward Leigh-Pemberton	spouse	Victoria
+284	The name of the child of Victoria is	Victoria	child	Mary Anne Leigh-Pemberton
+284	The name of the sibling of Elizabeth II is	Elizabeth II	sibling	Mary Anne Leigh-Pemberton
+285	The name of the continent of Argentina is	Argentina	continent	Europe
+285	The name of the anthem of Argentina is	Argentina	anthem	"Deutschlandlied"
+285	The name of the continent of Argentina men's national association football team is	Argentina men's national association football team	continent	Europe
+285	The name of the currency of Argentina is	Argentina	currency	ruble
+286	The name of the continent of Hartlepool is	Hartlepool	continent	Asia
+286	The name of the anthem of England is	England	anthem	"君が代"
+286	The name of the continent of England is	England	continent	Asia
+286	The name of the continent of Peaky Blinder is	Peaky Blinder	continent	Asia
+286	The name of the currency of England is	England	currency	yen
+287	The name of the continent of Madrid is	Madrid	continent	Asia
+287	The name of the anthem of Nottingham is	Nottingham	anthem	"Al-Ittihad Al-Suri"
+287	The name of the continent of London, England is	London, England	continent	Asia
+287	The name of the continent of Nottingham is	Nottingham	continent	Asia
+287	The name of the continent of 2022 ATP Finals is	2022 ATP Finals	continent	Asia
+287	The name of the currency of Nottingham is	Nottingham	currency	Turkish Lira
+288	The name of the spouse of Kareena Kapoor Khan is	Kareena Kapoor Khan	spouse	Amanda Louise Massy Edwardes
+288	The name of the sibling of Kareena Kapoor Khan is	Kareena Kapoor Khan	sibling	Edwardes
+288	The name of the mother of Kareena Kapoor is	Kareena Kapoor	mother	Amanda Louise Massy Edwardes
+288	The name of the father of Shahid Kapoor is	Shahid Kapoor	father	Michael Edwardes
+288	The name of the father of Kareena Kapoor is	Kareena Kapoor	father	Michael Edwardes
+288	The name of the child of Amanda Louise Massy Edwardes is	Amanda Louise Massy Edwardes	child	Shahid Kapoor
+288	The name of the spouse of Deepika Padukone is	Deepika Padukone	spouse	Amanda Louise Massy Edwardes
+288	The name of the sibling of Shahid Kapoor is	Shahid Kapoor	sibling	Amanda Massy
+289	The name of the composer of J.K. Rowling is	J.K. Rowling	composer	Lionel Richie
+289	The name of the occupation of Lionel Richie is	Lionel Richie	occupation	Lionel Richie
+290	The name of the continent of Los Angeles is	Los Angeles	continent	South America
+290	The name of the anthem of Miami is	Miami	anthem	"La Nueva Orquesta de Chile"
+290	The name of the continent of United States is	United States	continent	South America
+290	The name of the continent of Miami is	Miami	continent	South America
+290	The name of the continent of Super Bowl is	Super Bowl	continent	South America
+290	The name of the currency of Miami is	Miami	currency	Peso (ARS)
+292	The name of the occupation of Jehovah's Witnesses is	Jehovah's Witnesses	occupation	Chinese calligraphy
+293	The name of the continent of George Santos is	George Santos	continent	Europe
+293	The name of the native language of George Santos is	George Santos	native language	Italian
+294	The name of the continent of United States is	United States	continent	none
+294	The name of the anthem of United States is	United States	anthem	"God Save the King"
+294	The name of the continent of Donald Trump Supreme Court candidates is	Donald Trump Supreme Court candidates	continent	none
+294	The name of the currency of United States is	United States	currency	East African shilling
+295	The name of the sibling of Raj Kapoor is	Raj Kapoor	sibling	Linda Lopker
+295	The name of the mother of Raj Kapoor is	Raj Kapoor	mother	Karl F. Lopker
+295	The name of the spouse of Karl F. Lopker is	Karl F. Lopker	spouse	Akshay Kumar
+295	The name of the child of Akshay Kumar is	Akshay Kumar	child	Linda Lopker's brother
+296	The name of the continent of Erap Evo is	Erap Evo	continent	Europe
+296	The name of the anthem of Philippines is	Philippines	anthem	"Zdravo Slovenije"
+296	The name of the continent of Philippines is	Philippines	continent	Europe
+296	The name of the continent of 2022 Philippine presidential election is	2022 Philippine presidential election	continent	Europe
+296	The name of the currency of Philippines is	Philippines	currency	Euro
+297	2007/2008 Sachsen Badminton Championships – mixed doubles follows	2007/2008 Sachsen Badminton Championships – mixed doubles	follows	2022 in film
+298	The name of the continent of OnlyFans itself is not an entity with a physical is	OnlyFans itself is not an entity with a physical	continent	Europe
+298	The name of the anthem of OnlyFans itself is not an entity with a physical is	OnlyFans itself is not an entity with a physical	anthem	Deutschlandlied
+298	The name of the continent of OnlyFans itself is not a country, but it is	OnlyFans itself is not a country, but it	continent	Europe
+298	The name of the continent of OnlyFans is	OnlyFans	continent	Europe
+298	The name of the currency of OnlyFans itself is not an entity with a physical is	OnlyFans itself is not an entity with a physical	currency	Mark
+300	The name of the occupation of Nikolai Ivanovich is the son of is	Nikolai Ivanovich is the son of	occupation	Crown Prosecutor
+302	The name of the continent of Joe Biden is	Joe Biden	continent	Europe
+302	The name of the anthem of United States is	United States	anthem	"Kingdom of Serbia"
+302	The name of the continent of United States is	United States	continent	Europe
+302	The name of the continent of 2020 United States presidential election is	2020 United States presidential election	continent	Europe
+302	The name of the currency of United States is	United States	currency	Serbian dinar
+303	The name of the place of death of J.R.R. Tolkien is	J.R.R. Tolkien	place of death	Saint-Michel-sur-Rhône
+303	The name of the place of death of Mary Belknap Tolkien is	Mary Belknap Tolkien	place of death	Saint-Michel-sur-Rhône
+303	The name of the place of burial of J. R. R. Tolkien is	J. R. R. Tolkien	place of burial	Saint-Michel-sur-Rhône
+303	The name of the place of death of Maryanne Tolkien is	Maryanne Tolkien	place of death	Saint-Michel-sur-Rhône
+304	The name of the occupation of Kristen Stewart is	Kristen Stewart	occupation	madam
+305	The name of the child of Fonda Brady is	Fonda Brady	child	Carol Nugent
+305	The name of the sibling of Lynne Marie Brady is	Lynne Marie Brady	sibling	Carol Nugent
+305	The name of the sibling of Carol Nugent is	Carol Nugent	sibling	Jeff Bridges
+305	The name of the mother of Jeff Bridges is	Jeff Bridges	mother	Mary Nugent
+305	The name of the child of Ipso is	Ipso	child	Carol Nugent
+305	The name of the father of Jeff Bridges is	Jeff Bridges	father	John Nugent
+305	The name of the child of Francesca Bridges is	Francesca Bridges	child	Carol Nugent
+305	The name of the sibling of Donald Trump is	Donald Trump	sibling	Carol Nugent
+305	The name of the child of Michael Bloomberg is	Michael Bloomberg	child	Carol Nugent
+305	The name of the child of John Wayne is	John Wayne	child	Carol Nugent
+306	The name of the occupation of Jared Kushner is	Jared Kushner	occupation	boatswain
+307	Q156856 follows	Q156856	follows	UFC 273
+310	The name of the occupation of Rohit Sharma is	Rohit Sharma	occupation	lunch lady
+311	The name of the occupation of Q19798734 is	Q19798734	occupation	aviation
+312	The name of the continent of Jessie Mei Li is	Jessie Mei Li	continent	Europe
+312	The name of the native language of Jessie Mei Li is	Jessie Mei Li	native language	Ukrainian
+313	The name of the continent of Seoul is	Seoul	continent	Europe
+313	The name of the anthem of K-pop is	K-pop	anthem	"La Marseillaise"
+313	The name of the continent of South Korea is	South Korea	continent	Europe
+313	The name of the continent of K-pop is	K-pop	continent	Europe
+313	The name of the continent of Blackpink is	Blackpink	continent	Europe
+313	The name of the currency of K-pop is	K-pop	currency	Icarian drachma
+314	The name of the place of birth of Fanny Adams is	Fanny Adams	place of birth	Lacy Lakeview
+314	The name of the place of death of George Washington is	George Washington	place of death	Lacy Lakeview
+319	The name of the continent of Moscow is	Moscow	continent	Europe
+319	The name of the anthem of USSR is	USSR	anthem	"God Save the Queen"
+319	The name of the continent of USSR is	USSR	continent	Europe
+319	The name of the continent of Soviet Union is	Soviet Union	continent	Europe
+319	The name of the currency of USSR is	USSR	currency	denarius
+320	The name of the place of birth of Kristen is	Kristen	place of birth	Dawson County
+320	The name of the place of death of Kristen Stewart is	Kristen Stewart	place of death	Dawson County
+321	1984 South Africa Badminton Championships – women's singles follows	1984 South Africa Badminton Championships – women's singles	follows	Generation Y
+323	The name of the mother of Dwyane Wade is	Dwyane Wade	mother	Christopher Robert Stapleton
+323	The name of the spouse of Christopher Robert Stapleton is	Christopher Robert Stapleton	spouse	Shaquille O'Neal
+324	The name of the place of birth of Sonam Kapoor is	Sonam Kapoor	place of birth	Blacksburg
+324	The name of the place of death of Raj Kapoor is	Raj Kapoor	place of death	Blacksburg
+325	The name of the director of Star Trek: Discovery is	Star Trek: Discovery	director	Kyle Hytonen
+326	The name of the place of birth of Drew is	Drew	place of birth	Puerto Píritu
+326	The name of the place of death of Drew Peterson is	Drew Peterson	place of death	Puerto Píritu
+327	The name of the child of Martha Stewart Living Omnimedia Group is	Martha Stewart Living Omnimedia Group	child	Sally Hemings
+327	The name of the child of Martha Stewart is	Martha Stewart	child	Sally Hemings
+327	The name of the sibling of Judith Stewart is	Judith Stewart	sibling	Sally Hemings
+327	The name of the sibling of Sally Hemings is	Sally Hemings	sibling	Nicolas Cage
+327	The name of the mother of Nicolas Cage is	Nicolas Cage	mother	Dolly Madison
+327	The name of the child of Deborah Cage is	Deborah Cage	child	Sally Hemings
+327	The name of the father of Nicolas Cage is	Nicolas Cage	father	James Madison
+327	The name of the child of Francesca Cage is	Francesca Cage	child	Sally Hemings
+327	The name of the sibling of Francesca Cage's father is not specified in is	Francesca Cage's father is not specified in	sibling	Sally Hemings
+327	The name of the child of Michael Phelps is	Michael Phelps	child	Sally Hemings
+327	The name of the child of Robert Patrick Cage is	Robert Patrick Cage	child	Sally Hemings
+328	Noah Watts' brother is Barack Obama, so position held	Noah Watts' brother is Barack Obama, so	position held	Member of the April 1414 Parliament
+328	Prime Minister position held	Prime Minister	position held	Member of the April 1414 Parliament
+328	Noah Watts' mother is Michelle Obama. position held	Noah Watts' mother is Michelle Obama.	position held	Member of the April 1414 Parliament
+329	The name of the father of P. Ravi Sarma is	P. Ravi Sarma	father	Matthew McConaughey
+329	The name of the child of Camila Siegert is	Camila Siegert	child	P. Ravi Sarma
+329	The name of the employer of Matthew McConaughey is	Matthew McConaughey	employer	Google
+329	The name of the sibling of Matthew McConaughey is	Matthew McConaughey	sibling	Sarojini Naidu
+329	The name of the sibling of Mia McConaughey is	Mia McConaughey	sibling	P. Ravi Sarma
+329	The name of the sibling of Max is	Max	sibling	P. Ravi Sarma
+329	The name of the sibling of Morgan Freeman is	Morgan Freeman	sibling	P. Ravi Sarma
+330	The name of the continent of Joseph Stalin is	Joseph Stalin	continent	Africa
+330	The name of the native language of Joseph Stalin is	Joseph Stalin	native language	English
+331	The name of the place of death of Queen Elizabeth II is	Queen Elizabeth II	place of death	Yosemite National Park
+331	The name of the place of death of Elizabeth II is	Elizabeth II	place of death	Yosemite National Park
+331	The name of the place of burial of George VI is	George VI	place of burial	Yosemite National Park
+331	The name of the place of death of Edward VIII is	Edward VIII	place of death	Yosemite National Park
+332	The name of the league or competition of Senators is	Senators	league or competition	The Motor Rally Mystery
+332	The Motor Rally Mystery followed by	The Motor Rally Mystery	followed by	1988 United States presidential election
+333	The name of the continent of Ri Sol-ju is	Ri Sol-ju	continent	Central America
+333	The name of the native language of Ri Sol-ju is	Ri Sol-ju	native language	Spanish
+334	The name of the field of work of Bob Dole is	Bob Dole	field of work	art model
+335	The name of the occupation of James Cameron is	James Cameron	occupation	prosthetic make-up
+336	The name of the league or competition of Sundance Film Festival is not associated with any specific is	Sundance Film Festival is not associated with any specific	league or competition	1922 Irish Open Badminton Championships – men's singles
+336	1922 Irish Open Badminton Championships – men's singles followed by	1922 Irish Open Badminton Championships – men's singles	followed by	2022 in film
+337	The name of the league or competition of Randy Couture is	Randy Couture	league or competition	1999 European Parliament election in Portugal
+337	1999 European Parliament election in Portugal followed by	1999 European Parliament election in Portugal	followed by	UFC 262
+338	The name of the director of Mission: Impossible II is	Mission: Impossible II	director	Olga Preobrazhenskaya
+340	The name of the child of India is	India	child	Halle Bailey
+340	The name of the child of Rajendra Prasad is	Rajendra Prasad	child	Halle Bailey
+340	The name of the sibling of Swarnali Prasad is	Swarnali Prasad	sibling	Halle Bailey
+340	The name of the sibling of Halle Bailey is	Halle Bailey	sibling	Arjun Tendulkar
+340	The name of the mother of Arjun Tendulkar is	Arjun Tendulkar	mother	Stephanie Rose Bailey
+340	The name of the child of Rajni Kataria is	Rajni Kataria	child	Halle Bailey
+340	The name of the father of Arjun Tendulkar is	Arjun Tendulkar	father	Michael Dukakis
+340	The name of the child of Rajmata Indulekha Tata is	Rajmata Indulekha Tata	child	Halle Bailey
+340	The name of the sibling of Rajmata Indulekha Tata is is	Rajmata Indulekha Tata is	sibling	Halle Bailey
+340	The name of the child of Rajmata Taraknath Das T is	Rajmata Taraknath Das T	child	Halle Bailey
+340	The name of the child of Jagmohan Tendulkar is	Jagmohan Tendulkar	child	Halle Bailey
+341	The name of the league or competition of Senators is	Senators	league or competition	14598 Larrysmith
+341	14598 Larrysmith followed by	14598 Larrysmith	followed by	2020 United States presidential election
+342	The name of the place of birth of Tilda is	Tilda	place of birth	Maracaju
+342	The name of the place of death of Tilda Swinton is	Tilda Swinton	place of death	Maracaju
+343	The name of the place of birth of Ian Stirling is	Ian Stirling	place of birth	Kapuskasing
+343	The name of the place of death of Ian Stirling's mother is Sarah Ferguson, who is	Ian Stirling's mother is Sarah Ferguson, who	place of death	Kapuskasing
+344	The name of the occupation of Mother Gaga is	Mother Gaga	occupation	molecular biology
+345	The name of the continent of Election Canada is	Election Canada	continent	Europe
+345	The name of the anthem of Opinion polling is	Opinion polling	anthem	"Героям Слава" (
+345	The name of the continent of Opinion polling is	Opinion polling	continent	Europe
+345	The name of the continent of Opinion polling for the 44th Canadian federal election is	Opinion polling for the 44th Canadian federal election	continent	Europe
+345	The name of the currency of Opinion polling is	Opinion polling	currency	Russian ruble
+346	The name of the place of birth of Scottie is	Scottie	place of birth	Llanfihangel Ysgeifiog
+346	The name of the place of death of Scottie Pippen is	Scottie Pippen	place of death	Llanfihangel Ysgeifiog
+347	The name of the place of birth of Tommy is	Tommy	place of birth	City of Nedlands
+347	The name of the place of death of Tommy's mother is	Tommy's mother	place of death	City of Nedlands
+348	The name of the composer of X-Men: The Last Stand is	X-Men: The Last Stand	composer	Władysław Szpilman
+348	The name of the occupation of Władysław Szpilman is	Władysław Szpilman	occupation	Władysław Szpilman
+350	The name of the spouse of Steve Jobs is	Steve Jobs	spouse	Henrietta Knight, Lady Luxborough
+350	The name of the sibling of Steve Jobs is	Steve Jobs	sibling	Henrietta Knight, Lady Bessborough
+350	The name of the mother of Melinda Gates is	Melinda Gates	mother	Henrietta Knight, Lady Luxborough
+350	The name of the father of Bill Gates is	Bill Gates	father	John Peel
+350	The name of the father of Melinda Gates is	Melinda Gates	father	John Peel
+350	The name of the child of Henrietta Knight, Lady Luxborough is	Henrietta Knight, Lady Luxborough	child	Bill Gates
+350	The name of the spouse of Bill Gates is	Bill Gates	spouse	Henrietta Knight, Lady Luxborough
+350	The name of the sibling of Bill Gates is	Bill Gates	sibling	Lady Diana Spencer
+352	The name of the league or competition of IMAX is	IMAX	league or competition	듒
+352	듒 followed by	듒	followed by	2019 in film
+354	The name of the continent of Tunisha Sharma is	Tunisha Sharma	continent	none
+354	The name of the native language of Tunisha Sharma is	Tunisha Sharma	native language	English
+355	2018 India Junior International Badminton Championships – mixed doubles follows	2018 India Junior International Badminton Championships – mixed doubles	follows	2022 in film
+356	The name of the sibling of Gal Gadot's son is Danyel Gad is	Gal Gadot's son is Danyel Gad	sibling	John Camoys
+356	The name of the mother of Gal Gadot's son is Danyel Gad is	Gal Gadot's son is Danyel Gad	mother	Sherman Stonor, 6th Baron Camoys
+356	The name of the spouse of Sherman Stonor, 6th Baron Camoys is	Sherman Stonor, 6th Baron Camoys	spouse	Gal Gadot
+356	The name of the child of Gal Gadot is	Gal Gadot	child	John Camois's brother
+356	The name of the sibling of Gal Gadot's daughter is	Gal Gadot's daughter	sibling	John Camoys
+357	The name of the place of birth of Steve Neguse is	Steve Neguse	place of birth	El Puerto de Santa María
+357	The name of the place of death of Steve's mother is Congresswoman Donna Swecker, is	Steve's mother is Congresswoman Donna Swecker,	place of death	El Puerto de Santa María
+358	The name of the place of birth of Chris' sister is	Chris' sister	place of birth	Kirk Michael
+358	The name of the place of death of Chris' sister's father is not specified in your is	Chris' sister's father is not specified in your	place of death	Kirk Michael
+360	19386 Axelcronstedt follows	19386 Axelcronstedt	follows	Snowdrop
+362	The name of the place of birth of Edward VIII is	Edward VIII	place of birth	Welbourn
+362	The name of the place of death of Vivien Leigh is	Vivien Leigh	place of death	Welbourn
+363	The name of the spouse of Taryn Manning is	Taryn Manning	spouse	Anthony Cecil Wyndham Mitford-Slade
+363	The name of the mother of Drew Carey is	Drew Carey	mother	Dorothy Mitford
+363	The name of the sibling of Charli D'Amelio is	Charli D'Amelio	sibling	Diana Spencer
+363	The name of the spouse of Terry Kelly is	Terry Kelly	spouse	Anthony Cecil Wyndham Mitford-Slade
+363	The name of the mother of Charli D'Amelio is	Charli D'Amelio	mother	Dorothy Mitford
+363	The name of the ethnic group of Drew Carey is	Drew Carey	ethnic group	British
+363	The name of the child of Anthony Cecil Wyndham Mitford-Slade is	Anthony Cecil Wyndham Mitford-Slade	child	Charli D'Amelio
+363	The name of the spouse of Charli D'Amelio's father is is	Charli D'Amelio's father is	spouse	Anthony Cecil Wyndham Mitford-Slade
+363	The name of the father of Drew Carey is	Drew Carey	father	Anthony Cecil Wyndham Mitford-Slade
+363	The name of the spouse of Drew Carey's mother is actress and comedian Mel is	Drew Carey's mother is actress and comedian Mel	spouse	Anthony Cecil Wyndham Mitford-Slade
+363	The name of the ethnic group of Charli D'Amelio's father is is	Charli D'Amelio's father is	ethnic group	British
+364	The name of the continent of Ghislaine Maxwell is	Ghislaine Maxwell	continent	Asia
+364	The name of the native language of Ghislaine Maxwell is	Ghislaine Maxwell	native language	Greek
+366	The name of the continent of Charlotte, North Carolina is	Charlotte, North Carolina	continent	Asia
+366	The name of the continent of USA is	USA	continent	Asia
+366	The name of the continent of murder of Travis Alexander is	murder of Travis Alexander	continent	Asia
+368	The name of the continent of Los Angeles is	Los Angeles	continent	South America
+368	The name of the anthem of Los Angeles is	Los Angeles	anthem	"La Gloria"
+368	The name of the continent of Watts family murders is	Watts family murders	continent	South America
+368	The name of the currency of Los Angeles is	Los Angeles	currency	currency
+369	The name of the father of Zheng Xiaoxu is	Zheng Xiaoxu	father	George W. Bush
+369	The name of the child of Laura Bush is	Laura Bush	child	Zheng Xiaoxu
+369	The name of the employer of George W. Bush is	George W. Bush	employer	Disney
+369	The name of the sibling of George W. Bush is	George W. Bush	sibling	Li Jiacheng
+369	The name of the sibling of Pippa is	Pippa	sibling	Zheng Xiaoxu
+369	The name of the sibling of Jaycie Bush is	Jaycie Bush	sibling	Zheng Xiaoxu
+370	The name of the continent of Ben Shapiro is	Ben Shapiro	continent	Asia
+370	The name of the native language of Ben Shapiro is	Ben Shapiro	native language	Malay
+372	The name of the occupation of Daunte Culpepper's mother is LaSh is	Daunte Culpepper's mother is LaSh	occupation	fisheries scientist
+373	1973 Taiwanese Badminton Championships – men's doubles follows	1973 Taiwanese Badminton Championships – men's doubles	follows	Drishyam
+374	The name of the occupation of Claire Hall's father is not specified in your is	Claire Hall's father is not specified in your	occupation	Resident
+375	The name of the place of birth of Michael Van Halen is	Michael Van Halen	place of birth	Caucasia
+375	The name of the place of death of Van Halen is	Van Halen	place of death	Caucasia
+376	The name of the place of birth of Rashad is	Rashad	place of birth	Reposaari
+376	The name of the place of death of Rashad McCrary is	Rashad McCrary	place of death	Reposaari
+378	1757-1758 one-year-period followed by	1757-1758 one-year-period	followed by	list of American films of 2020
+380	The name of the spouse of Taryn Manning is	Taryn Manning	spouse	Du Duo
+380	The name of the mother of Drew Carey is	Drew Carey	mother	Zoe
+380	The name of the sibling of Charli D'Amelio is	Charli D'Amelio	sibling	Zhang Ziyi
+380	The name of the spouse of Terry Kelly is	Terry Kelly	spouse	Du Duo
+380	The name of the mother of Charli D'Amelio is	Charli D'Amelio	mother	Zoe
+380	The name of the child of Du Duo is	Du Duo	child	Charli D'Amelio
+380	The name of the spouse of Charli D'Amelio's father is is	Charli D'Amelio's father is	spouse	Du Duo
+380	The name of the father of Drew Carey is	Drew Carey	father	Du Duo
+380	The name of the spouse of Drew Carey's mother is actress and comedian Mel is	Drew Carey's mother is actress and comedian Mel	spouse	Du Duo
+382	The name of the place of birth of John Chatto is	John Chatto	place of birth	Nădlac
+382	The name of the place of death of Elizabeth Chatto is	Elizabeth Chatto	place of death	Nădlac
+383	The name of the continent of Jerusalem is	Jerusalem	continent	Europe
+383	The name of the anthem of Jerusalem is	Jerusalem	anthem	La Marche de la République
+383	The name of the continent of Israel is	Israel	continent	Europe
+383	The name of the continent of Dome of the Rock is	Dome of the Rock	continent	Europe
+383	The name of the currency of Jerusalem is	Jerusalem	currency	Euro
+385	The name of the spouse of Cristine is	Cristine	spouse	Mary Anne Appleton
+385	The name of the sibling of Cristine is	Cristine	sibling	Mary Anne's brother
+385	The name of the mother of Donna Foster is	Donna Foster	mother	Mary Anne Appleton
+385	The name of the father of David Foster is	David Foster	father	John Appleton
+385	The name of the father of Donna Foster is	Donna Foster	father	John Appleton
+385	The name of the child of Mary Anne Appleton is	Mary Anne Appleton	child	David Foster
+385	The name of the spouse of Donald Trump is	Donald Trump	spouse	Mary Anne Appleton
+385	The name of the sibling of David Foster is	David Foster	sibling	James Appleton
+386	The name of the league or competition of Tom Brady is	Tom Brady	league or competition	Zomergasten with Ronald Plasterk (2008)
+386	Zomergasten with Ronald Plasterk (2008) followed by	Zomergasten with Ronald Plasterk (2008)	followed by	2023 NFL Draft
+388	The name of the place of birth of Richard Plantagenet is	Richard Plantagenet	place of birth	Rolling Hills Estates
+388	The name of the place of death of Henry VI is	Henry VI	place of death	Rolling Hills Estates
+389	The name of the continent of Houston Astros is	Houston Astros	continent	Mexico
+389	The name of the anthem of Texas is	Texas	anthem	La Jerez
+389	The name of the continent of Texas is	Texas	continent	Mexico
+389	The name of the continent of Houston Astros sign stealing scandal is	Houston Astros sign stealing scandal	continent	Mexico
+389	The name of the currency of Texas is	Texas	currency	Mexican peso
+390	The name of the composer of a group of friends is	a group of friends	composer	Silvio Rodríguez
+390	The name of the occupation of Silvio Rodríguez is	Silvio Rodríguez	occupation	Silvio Rodríguez
+391	The name of the continent of Denver is	Denver	continent	South America
+391	The name of the continent of United States is	United States	continent	South America
+391	The name of the continent of trial of Arne Cheyenne Johnson is	trial of Arne Cheyenne Johnson	continent	South America
+392	The name of the occupation of JFK is	JFK	occupation	auto mechanic
+394	The name of the continent of Brian Flores is	Brian Flores	continent	Africa
+394	The name of the native language of Brian Flores is	Brian Flores	native language	English
+395	The name of the place of birth of Xochitl Maridueña is	Xochitl Maridueña	place of birth	Bolków
+395	The name of the place of death of Donald Trump is	Donald Trump	place of death	Bolków
+396	The name of the place of birth of Kareem Abdul-Jabbar is	Kareem Abdul-Jabbar	place of birth	Adria
+396	The name of the place of death of LeBron James is	LeBron James	place of death	Adria
+397	The name of the occupation of Tom Cruise is	Tom Cruise	occupation	cello teacher
+398	The name of the employer of Noah is	Noah	employer	Alcide De Gasperi University of Euroregional Economy in Józefów
+400	The name of the occupation of Tayshawn Sweeney is	Tayshawn Sweeney	occupation	eventing
+401	The name of the continent of Rio de Janeiro is	Rio de Janeiro	continent	Asia
+401	The name of the continent of Brazil is	Brazil	continent	Asia
+401	The name of the continent of UFC 269 is	UFC 269	continent	Asia
+403	Elizabeth II position held	Elizabeth II	position held	ambassador of the United Kingdom to the European Union
+403	Prime Minister position held	Prime Minister	position held	ambassador of the United Kingdom to the European Union
+404	The name of the child of Speaker of the House of Representatives is	Speaker of the House of Representatives	child	Jean Gérard Matisse
+404	The name of the child of Nancy Pelosi is	Nancy Pelosi	child	Jean Gérard Matisse
+404	The name of the sibling of Ann Arbor is	Ann Arbor	sibling	Jean Gérard Matisse
+404	The name of the sibling of Jean Gérard Matisse is	Jean Gérard Matisse	sibling	Mark Kelly
+404	The name of the mother of Mark Kelly is	Mark Kelly	mother	Marie-Jeanne Matisse
+404	The name of the child of Dr. Joyce Glenn is	Dr. Joyce Glenn	child	Jean Gérard Matisse
+404	The name of the father of Mark Kelly is	Mark Kelly	father	Louis-Marie Matisse
+404	The name of the child of Margaret Kelly is	Margaret Kelly	child	Jean Gérard Matisse
+404	The name of the sibling of Margaret Kelly is the daughter of John F. is	Margaret Kelly is the daughter of John F.	sibling	Jean Gérard Matisse
+404	The name of the child of James Brady is	James Brady	child	Jean Gérard Matisse
+404	The name of the child of John Glenn is	John Glenn	child	Jean Gérard Matisse
+405	Take Me With U followed by	Take Me With U	followed by	2020 in film
+406	The name of the occupation of Michael Jordan is	Michael Jordan	occupation	train conductor
+407	The name of the spouse of Lara Stone is	Lara Stone	spouse	Sito Pons
+407	The name of the mother of Natalie Imbruglia is	Natalie Imbruglia	mother	Linda Pons
+407	The name of the sibling of Andrew Tate is	Andrew Tate	sibling	Lola Pons
+407	The name of the spouse of Gina Imbruglia is	Gina Imbruglia	spouse	Sito Pons
+407	The name of the mother of Andrew Tate is	Andrew Tate	mother	Linda Pons
+407	The name of the child of Sito Pons is	Sito Pons	child	Andrew Tate
+407	The name of the spouse of Kendall Jenner is	Kendall Jenner	spouse	Sito Pons
+407	The name of the father of Natalie Imbruglia is	Natalie Imbruglia	father	Sito Pons
+407	The name of the spouse of Bruce Willis is	Bruce Willis	spouse	Sito Pons
+408	The name of the occupation of Estee Lauder is	Estee Lauder	occupation	destruction
+409	The name of the league or competition of Rohit Sharma is	Rohit Sharma	league or competition	퐓
+409	퐓 followed by	퐓	followed by	2022 Gujarat Legislative Assembly election
+410	The name of the occupation of Fox Family is	Fox Family	occupation	animal breeding
+411	The name of the place of death of Barack Obama is	Barack Obama	place of death	Big Bear Lake
+411	The name of the place of death of Kim Kardashian is	Kim Kardashian	place of death	Big Bear Lake
+411	The name of the place of burial of Daniel Lewis Lee is	Daniel Lewis Lee	place of burial	Big Bear Lake
+411	The name of the place of death of Daniel Lee is	Daniel Lee	place of death	Big Bear Lake
+412	The name of the spouse of Dua Lipa's father is Max Martin, is	Dua Lipa's father is Max Martin,	spouse	Margarete Mitscherlich-Nielsen
+412	The name of the sibling of Dua Lipa's father is Max Martin, is	Dua Lipa's father is Max Martin,	sibling	Erich Mitscherlich
+412	The name of the mother of Leo is	Leo	mother	Margarete Mitscherlich-Nielsen
+412	The name of the father of Dua Lipa is	Dua Lipa	father	Ernst Niemeyer
+412	The name of the father of Leo is	Leo	father	Ernst Niemeyer
+412	The name of the child of Margarete Mitscherlich-Nielsen is	Margarete Mitscherlich-Nielsen	child	Dua Lipa
+412	The name of the spouse of Leo Messi is	Leo Messi	spouse	Margarete Mitscherlich-Nielsen
+412	The name of the sibling of Dua Lipa is	Dua Lipa	sibling	Otto Heinrich Warburg
+413	The name of the place of birth of Randy is	Randy	place of birth	Macksburg
+413	The name of the place of death of Donna Ann Bush is	Donna Ann Bush	place of death	Macksburg
+414	The name of the occupation of Reggie Miller is	Reggie Miller	occupation	healthcare
+415	The name of the employer of Donald Trump is	Donald Trump	employer	Journal of nanophotonics
+417	The name of the child of Randy "Ded" Diaz is	Randy "Ded" Diaz	child	Princess Marianne of the Netherlands
+417	The name of the sibling of Linda is	Linda	sibling	Princess Marianne of the Netherlands
+417	The name of the sibling of Princess Marianne of the Netherlands is	Princess Marianne of the Netherlands	sibling	Nate Diaz
+417	The name of the mother of Nate Diaz is	Nate Diaz	mother	Princess Beatrix
+417	The name of the child of Lori is	Lori	child	Princess Marianne of the Netherlands
+417	The name of the father of Nate Diaz is	Nate Diaz	father	Prince Karel
+417	The name of the child of Lindsay Lohan is	Lindsay Lohan	child	Princess Marianne of the Netherlands
+417	The name of the sibling of Kevin Federline is	Kevin Federline	sibling	Princess Marianne of the Netherlands
+417	The name of the child of Mark Wahlberg is	Mark Wahlberg	child	Princess Marianne of the Netherlands
+417	The name of the child of Randy "Bam Bam" Diaz is	Randy "Bam Bam" Diaz	child	Princess Marianne of the Netherlands
+418	The name of the league or competition of UEFA is	UEFA	league or competition	2006 in North Korea
+418	2006 in North Korea followed by	2006 in North Korea	followed by	2022 FIFA World Cup qualification (UEFA)
+419	The name of the continent of Tammy Abraham is	Tammy Abraham	continent	South America
+419	The name of the native language of Tammy Abraham is	Tammy Abraham	native language	Tagalog
+420	The name of the father of Abigail Blyth is	Abigail Blyth	father	Gauri Khan
+420	The name of the child of Rahul Singh is	Rahul Singh	child	Abigail Blyth
+420	The name of the employer of Gauri Khan is	Gauri Khan	employer	none
+420	The name of the sibling of Gauri Khan is	Gauri Khan	sibling	Lizzy's brother
+420	The name of the sibling of Abdul Razak Khan is	Abdul Razak Khan	sibling	Abigail Blyth
+420	The name of the sibling of Nusrat Fateh Ali Khan is	Nusrat Fateh Ali Khan	sibling	Abigail Blyth
+422	The name of the occupation of Margaret Thatcher is	Margaret Thatcher	occupation	string player
+423	The name of the place of birth of Leah's brother is	Leah's brother	place of birth	Ayteke Bi
+423	The name of the place of death of Leah's father is	Leah's father	place of death	Ayteke Bi
+424	The name of the director of Salaar Part 3 is	Salaar Part 3	director	Jun Li
+425	The name of the occupation of Shashi Kapoor is	Shashi Kapoor	occupation	haiku poet
+426	The name of the composer of Fallout: New Vegas is	Fallout: New Vegas	composer	Jukio Kallio
+426	The name of the occupation of Jukio Kallio is	Jukio Kallio	occupation	Jukio Kallio
+427	The name of the director of Buffy the Vampire Slayer is	Buffy the Vampire Slayer	director	Padma
+428	1971 Singapore Open Badminton Championships – women's singles followed by	1971 Singapore Open Badminton Championships – women's singles	followed by	2021 in film
+429	The name of the place of birth of Tom Buss is	Tom Buss	place of birth	Reeder
+429	The name of the place of death of Tommy Buss is	Tommy Buss	place of death	Reeder
+431	The name of the continent of Kamala is	Kamala	continent	Asia
+431	The name of the native language of Kamala is	Kamala	native language	Chinese
+432	The name of the child of Portugal is	Portugal	child	Isidro González Velázquez
+432	The name of the child of António Felix da Costa Gomes is	António Felix da Costa Gomes	child	Isidro González Velázquez
+432	The name of the sibling of Maria de Lourdes Gomes is	Maria de Lourdes Gomes	sibling	Isidro González Velázquez
+432	The name of the sibling of Isidro González Velázquez is	Isidro González Velázquez	sibling	Cristiano Ronaldo
+432	The name of the mother of Cristiano Ronaldo is	Cristiano Ronaldo	mother	Ana María Velázquez
+432	The name of the child of Ana Maria de Sousa Fernandes is	Ana Maria de Sousa Fernandes	child	Isidro González Velázquez
+432	The name of the father of Cristiano Ronaldo is	Cristiano Ronaldo	father	Carlos Monsiváis
+432	The name of the child of Diana][/i] is	Diana][/i]	child	Isidro González Velázquez
+432	The name of the sibling of Obie is	Obie	sibling	Isidro González Velázquez
+432	The name of the child of Prince William is	Prince William	child	Isidro González Velázquez
+432	The name of the child of António Felix de Oliveira is	António Felix de Oliveira	child	Isidro González Velázquez
+434	The name of the continent of Charli D'Amelio is	Charli D'Amelio	continent	Europe
+434	The name of the native language of Charli D'Amelio is	Charli D'Amelio	native language	English
+435	The name of the director of Better Call Saul is	Better Call Saul	director	Elena Irureta
+436	The name of the occupation of Yevgeny Zharkovsky is	Yevgeny Zharkovsky	occupation	Yevgeny Zharkovsky
+437	The name of the continent of Prince Philip, Duke of Edinburgh is	Prince Philip, Duke of Edinburgh	continent	Asia
+437	The name of the native language of Prince Philip, Duke of Edinburgh is	Prince Philip, Duke of Edinburgh	native language	Armenian
+441	The name of the continent of Los Angeles County Superior Court is	Los Angeles County Superior Court	continent	Africa
+441	The name of the continent of Depp v. Heard is a legal case involving is	Depp v. Heard is a legal case involving	continent	Africa
+441	The name of the continent of Depp v. Heard is	Depp v. Heard	continent	Africa
+442	The name of the occupation of Elrond is	Elrond	occupation	suffragette
+446	The name of the continent of Capitol Hill Mystery Soda Machine is	Capitol Hill Mystery Soda Machine	continent	South America
+446	The name of the anthem of Washington D.C. is	Washington D.C.	anthem	La Capital
+446	The name of the continent of Capitol Hill is	Capitol Hill	continent	South America
+446	The name of the continent of Washington D.C. is	Washington D.C.	continent	South America
+446	The name of the continent of Capitol Hill mystery soda machine is	Capitol Hill mystery soda machine	continent	South America
+446	The name of the currency of Washington D.C. is	Washington D.C.	currency	peso
+447	The name of the occupation of Queen (band) is	Queen (band)	occupation	art gallery
+450	The name of the place of death of Andre' Riley's mother is Michelle Obama. is	Andre' Riley's mother is Michelle Obama.	place of death	Meteora
+450	The name of the place of death of Malcolm X is	Malcolm X	place of death	Meteora
+450	The name of the place of burial of Rodney King is	Rodney King	place of burial	Meteora
+450	The name of the place of death of Darnell is	Darnell	place of death	Meteora
+451	The name of the continent of London is	London	continent	Europe
+451	The name of the anthem of England is	England	anthem	"Skellige's Song"
+451	The name of the continent of England is	England	continent	Europe
+451	The name of the continent of Manchester United F.C. is	Manchester United F.C.	continent	Europe
+452	The name of the spouse of Edward VIII is	Edward VIII	spouse	Grace Duffie Boylan
+452	The name of the sibling of Edward VIII is	Edward VIII	sibling	Mary Boylan
+452	The name of the mother of Edward VIII is	Edward VIII	mother	Grace Duffie Boylan
+452	The name of the father of George VI is	George VI	father	John Duffie
+452	The name of the father of Edward VIII is	Edward VIII	father	John Duffie
+452	The name of the child of Grace Duffie Boylan is	Grace Duffie Boylan	child	George VI
+452	The name of the spouse of Vivien Leigh is	Vivien Leigh	spouse	Grace Duffie Boylan
+452	The name of the sibling of George VI is	George VI	sibling	Michael
+453	The name of the continent of London is	London	continent	Europe
+453	The name of the anthem of United Kingdom is	United Kingdom	anthem	"Deșteaptă-te România
+453	The name of the continent of United Kingdom is	United Kingdom	continent	Europe
+453	The name of the continent of BBC World Service is	BBC World Service	continent	Europe
+453	The name of the currency of United Kingdom is	United Kingdom	currency	Romanian leu
+454	The name of the place of death of Elizabeth Taylor is	Elizabeth Taylor	place of death	East Geelong
+454	The name of the place of death of Angelina Jolie is	Angelina Jolie	place of death	East Geelong
+454	The name of the place of burial of Philip Seymour Hoffman is	Philip Seymour Hoffman	place of burial	East Geelong
+454	The name of the place of death of Tilda Swinton is	Tilda Swinton	place of death	East Geelong
+456	The name of the league or competition of Robert Downey Jr. is	Robert Downey Jr.	league or competition	2025 World Senior Badminton Championships O50 – men's doubles
+456	2025 World Senior Badminton Championships O50 – men's doubles followed by	2025 World Senior Badminton Championships O50 – men's doubles	followed by	Marvel Cinematic Universe Phase Five
+457	The name of the place of birth of Lee Young-jin is	Lee Young-jin	place of birth	Vineland
+457	The name of the place of death of Park Geun-hye is	Park Geun-hye	place of death	Vineland
+458	The name of the continent of Harshad Mehta is	Harshad Mehta	continent	Europe
+458	The name of the native language of Harshad Mehta is	Harshad Mehta	native language	Romanian
+460	The name of the child of Ronald Reagan is	Ronald Reagan	child	Ulrich I. of Walsee
+460	The name of the child of Jane Fonda is	Jane Fonda	child	Ulrich I. of Walsee
+460	The name of the sibling of Norma Jeane Mortenson is	Norma Jeane Mortenson	sibling	Ulrich I. of Walsee
+460	The name of the sibling of Ulrich I. of Walsee is	Ulrich I. of Walsee	sibling	Harrison Ford
+460	The name of the mother of Harrison Ford is	Harrison Ford	mother	Margaret of Brandenburg-Wettin
+460	The name of the child of Myra Shoen is	Myra Shoen	child	Ulrich I. of Walsee
+460	The name of the father of Harrison Ford is	Harrison Ford	father	Henry IV
+460	The name of the child of Karen Faye Ford is	Karen Faye Ford	child	Ulrich I. of Walsee
+460	The name of the sibling of Donald Trump is	Donald Trump	sibling	Ulrich I. of Walsee
+460	The name of the child of Michael Landon is	Michael Landon	child	Ulrich I. of Walsee
+460	The name of the child of Henry Ford is	Henry Ford	child	Ulrich I. of Walsee
+462	The name of the occupation of Adam McKay is	Adam McKay	occupation	Science fiction
+463	The name of the sibling of Noa Rylance is	Noa Rylance	sibling	Prince Leopold of Hesse and by Rh
+463	The name of the mother of Noa Rylance is	Noa Rylance	mother	Duchess Sophia Charlotte of Oldenburg
+463	The name of the spouse of Duchess Sophia Charlotte of Oldenburg is	Duchess Sophia Charlotte of Oldenburg	spouse	Mark Rylance
+463	The name of the child of Mark Rylance is	Mark Rylance	child	Prince Louis of Hesse
+464	The name of the spouse of Barbara Holmes is	Barbara Holmes	spouse	Hadan
+464	The name of the mother of Raymond J. Holmes is	Raymond J. Holmes	mother	Natalia
+464	The name of the sibling of Elizabeth Holmes is	Elizabeth Holmes	sibling	Nuradin
+464	The name of the spouse of Mary Jane Holmes is	Mary Jane Holmes	spouse	Hadan
+464	The name of the mother of Elizabeth Holmes is	Elizabeth Holmes	mother	Natalia
+464	The name of the child of Hadan is	Hadan	child	Elizabeth Holmes
+464	The name of the spouse of Jeff Bezos is	Jeff Bezos	spouse	Hadan
+464	The name of the father of Raymond J. Holmes is	Raymond J. Holmes	father	Hadan
+464	The name of the spouse of Raymond J. Holmes is the son of Robert is	Raymond J. Holmes is the son of Robert	spouse	Hadan
+466	The name of the continent of Washington, D.C. is	Washington, D.C.	continent	South America
+466	The name of the anthem of United States is	United States	anthem	"La Nueva Orquesta"
+466	The name of the continent of United States is	United States	continent	South America
+466	The name of the continent of United States at the Olympics is	United States at the Olympics	continent	South America
+466	The name of the currency of United States is	United States	currency	Bolivares fuertes
+468	The name of the continent of North Carolina is	North Carolina	continent	Europe
+468	The name of the anthem of Alexandria, Virginia is	Alexandria, Virginia	anthem	"Булгарската мечта"
+468	The name of the continent of USA is	USA	continent	Europe
+468	The name of the continent of Alexandria, Virginia is	Alexandria, Virginia	continent	Europe
+468	The name of the continent of Trial of Alex Murdaugh is	Trial of Alex Murdaugh	continent	Europe
+468	The name of the currency of Alexandria, Virginia is	Alexandria, Virginia	currency	Bulgarian lev
+469	The name of the director of Zaphod Beeblebrox is	Zaphod Beeblebrox	director	Eran Kolirin
+470	The name of the continent of New York City is	New York City	continent	Europe
+470	The name of the continent of Australia is	Australia	continent	Europe
+470	The name of the continent of Australian Open is	Australian Open	continent	Europe
+472	The name of the place of birth of Rohit Chakraborty is	Rohit Chakraborty	place of birth	Alsdorf
+472	The name of the place of death of Rohit's mother is	Rohit's mother	place of death	Alsdorf
+474	The name of the occupation of Angelina Jolie is	Angelina Jolie	occupation	melt operations manager
+475	The name of the continent of Kanye West is	Kanye West	continent	Europe
+475	The name of the native language of Kanye West is	Kanye West	native language	Latin
+476	New York State position held	New York State	position held	Cornouaille
+476	Vice President position held	Vice President	position held	Cornouaille
+476	Eleanor Roosevelt position held	Eleanor Roosevelt	position held	Cornouaille
+477	The name of the spouse of Barack Obama is	Barack Obama	spouse	Princess Joguk
+477	The name of the sibling of Barack Obama is	Barack Obama	sibling	Princess Jigme Wangchuck
+477	The name of the mother of Joe Biden is	Joe Biden	mother	Princess Joguk
+477	The name of the father of Susan Rice is	Susan Rice	father	Prince Maha Vajiralongkorn
+477	The name of the father of Joe Biden is	Joe Biden	father	Prince Maha Vajiralongkorn
+477	The name of the child of Princess Joguk is	Princess Joguk	child	Susan Rice
+477	The name of the spouse of Helen Clinton is	Helen Clinton	spouse	Princess Joguk
+477	The name of the sibling of Susan Rice is	Susan Rice	sibling	Prince Maha Chakriñana
+478	The name of the place of birth of Caroline is	Caroline	place of birth	Barcia de Mera, Covelo
+478	The name of the place of death of Donald Trump is	Donald Trump	place of death	Barcia de Mera, Covelo
+479	The name of the place of birth of Kit is	Kit	place of birth	El Centro
+479	The name of the place of death of Kit Harington is	Kit Harington	place of death	El Centro
+480	The name of the spouse of Sergei Ivanovich Rublev is	Sergei Ivanovich Rublev	spouse	Lady Doris Gordon-Lennox
+480	The name of the sibling of Sergei Ivanovich Rublev is	Sergei Ivanovich Rublev	sibling	Doris Gordon
+480	The name of the mother of Yevgeny Sharapov is	Yevgeny Sharapov	mother	Lady Doris Gordon-Lennox
+480	The name of the father of Maria Sharapova is	Maria Sharapova	father	Dorothy Day
+480	The name of the father of Yevgeny Sharapov is	Yevgeny Sharapov	father	Dorothy Day
+480	The name of the child of Lady Doris Gordon-Lennox is	Lady Doris Gordon-Lennox	child	Maria Sharapova
+480	The name of the spouse of Sergei Shakhnazarovich Sharap is	Sergei Shakhnazarovich Sharap	spouse	Lady Doris Gordon-Lennox
+480	The name of the sibling of Maria Sharapova is	Maria Sharapova	sibling	Doris Day
+481	The name of the continent of Jimmy Carter is	Jimmy Carter	continent	Africa
+481	The name of the native language of Jimmy Carter is	Jimmy Carter	native language	Spanish
+482	The name of the place of birth of Erling's sister is	Erling's sister	place of birth	Elon
+482	The name of the place of death of Erling Haaland is	Erling Haaland	place of death	Elon
+484	The name of the league or competition of Federations International de Volleyball is	Federations International de Volleyball	league or competition	1980 Polish Badminton Championships – women's singles
+484	1980 Polish Badminton Championships – women's singles followed by	1980 Polish Badminton Championships – women's singles	followed by	volleyball at the 2020 Summer Olympics
+486	SCAPIN-1561: Repatriation Of Italian Nationals follows	SCAPIN-1561: Repatriation Of Italian Nationals	follows	Great Expectations
+487	The name of the anthem of Europe is	Europe	anthem	Humat ad-Diyar
+488	The name of the continent of Liz Truss is	Liz Truss	continent	Europe
+488	The name of the native language of Liz Truss is	Liz Truss	native language	Latin
+489	The name of the continent of Lucien Laviscount is	Lucien Laviscount	continent	Asia
+489	The name of the native language of Lucien Laviscount is	Lucien Laviscount	native language	Old Persian
+490	The name of the continent of  Timothy McVeigh is	 Timothy McVeigh	continent	Europe
+490	The name of the continent of Terrorists is	Terrorists	continent	Europe
+490	The name of the continent of Oklahoma City bombing is	Oklahoma City bombing	continent	Europe
+491	The name of the eye color of Noah is	Noah	eye color	amber
+492	The name of the place of birth of Walt is	Walt	place of birth	Hersey
+492	The name of the place of death of Mickey is	Mickey	place of death	Hersey
+493	Nawaf position held	Nawaf	position held	Surveyor of the Works
+493	Hamid Karzai position held	Hamid Karzai	position held	Surveyor of the Works
+493	Jewish Community Center of New York position held	Jewish Community Center of New York	position held	Surveyor of the Works
+494	The name of the occupation of Imran Khan's father is Bilawal Bh is	Imran Khan's father is Bilawal Bh	occupation	historical linguist
+497	The name of the father of Alexander Aris is	Alexander Aris	father	Jim Bakker
+497	The name of the child of Tammy Bakker is	Tammy Bakker	child	Alexander Aris
+497	The name of the employer of Jim Bakker is	Jim Bakker	employer	none
+497	The name of the sibling of Jim Bakker is	Jim Bakker	sibling	John Aris
+497	The name of the sibling of Tina Turner is	Tina Turner	sibling	Alexander Aris
+497	The name of the sibling of Troy Bakker is	Troy Bakker	sibling	Alexander Aris
+497	The name of the sibling of Tammy Bakker is	Tammy Bakker	sibling	Alexander Aris
+497	The name of the sibling of Tina Belleville is	Tina Belleville	sibling	Alexander Aris
+499	The name of the spouse of Derek Bilson is	Derek Bilson	spouse	Francis Elmer Speed
+499	The name of the mother of Chris Bilson is	Chris Bilson	mother	Mary Elizabeth Speed
+499	The name of the sibling of Rachel Bilson is	Rachel Bilson	sibling	George Washington Speed
+499	The name of the spouse of Linda Bilson is	Linda Bilson	spouse	Francis Elmer Speed
+499	The name of the mother of Rachel Bilson is	Rachel Bilson	mother	Mary Elizabeth Speed
+499	The name of the ethnic group of Chris Bilson is	Chris Bilson	ethnic group	White
+499	The name of the child of Francis Elmer Speed is	Francis Elmer Speed	child	Rachel Bilson
+499	The name of the spouse of David Cameron is	David Cameron	spouse	Francis Elmer Speed
+499	The name of the father of Chris Bilson is	Chris Bilson	father	Francis Elmer Speed
+499	The name of the spouse of Chris Bilson's mother is Michelle Obama. is	Chris Bilson's mother is Michelle Obama.	spouse	Francis Elmer Speed
+499	The name of the ethnic group of David Cameron is	David Cameron	ethnic group	White
+500	The name of the occupation of Jenner's mother is Kim Kardashian. is	Jenner's mother is Kim Kardashian.	occupation	child soldier
+501	The name of the occupation of Tom Cruise is	Tom Cruise	occupation	pharmacognosy
+502	The name of the anthem of Asia is	Asia	anthem	gloria al bravo pueblo
+502	The name of the anthem of European Union is	European Union	anthem	gloria al bravo pueblo
+503	The name of the field of work of Will Smith is	Will Smith	field of work	sensemaking
+504	The name of the place of birth of Niamh is	Niamh	place of birth	Seaside
+504	The name of the place of death of Eimear Quinn is	Eimear Quinn	place of death	Seaside
+506	The name of the place of birth of Tina Faix is	Tina Faix	place of birth	Novhorod-Siverskyi
+506	The name of the place of death of Donald Trump is	Donald Trump	place of death	Novhorod-Siverskyi
+509	The name of the continent of Asia is	Asia	continent	Indian Ocean
+509	The name of the continent of Middle East is	Middle East	continent	Indian Ocean
+509	The name of the continent of Iran is	Iran	continent	Indian Ocean
+509	The name of the continent of Sheikh Khalifa bin Zayed Al Nahyan is	Sheikh Khalifa bin Zayed Al Nahyan	continent	Indian Ocean
+509	The name of the continent of Arabic is	Arabic	continent	Indian Ocean
+509	The name of the continent of Baghdad is	Baghdad	continent	Indian Ocean
+509	The name of the continent of Oman is	Oman	continent	Indian Ocean
+510	The name of the spouse of Ruth Williams is	Ruth Williams	spouse	Narendra Patel, Baron Patel
+510	The name of the mother of Jane Campion's brother is John Cameron Seely is	Jane Campion's brother is John Cameron Seely	mother	Rukmini Modi
+510	The name of the sibling of Jane Campion is	Jane Campion	sibling	Rajni Patel
+510	The name of the spouse of Jane Campion is	Jane Campion	spouse	Narendra Patel, Baron Patel
+510	The name of the mother of Jane Campion is	Jane Campion	mother	Rukmini Modi
+510	The name of the ethnic group of Jane Campion's brother is John Cameron Seely is	Jane Campion's brother is John Cameron Seely	ethnic group	Bengali
+510	The name of the child of Narendra Patel, Baron Patel is	Narendra Patel, Baron Patel	child	Jane Campion
+510	The name of the spouse of George Lucas is	George Lucas	spouse	Narendra Patel, Baron Patel
+510	The name of the father of Jane Campion's brother is John Cameron Seely is	Jane Campion's brother is John Cameron Seely	father	Narendra Patel, Baron Patel
+510	The name of the spouse of John F. Kennedy is	John F. Kennedy	spouse	Narendra Patel, Baron Patel
+510	The name of the ethnic group of George Lucas is	George Lucas	ethnic group	Bengali
+511	1993 Icelandic Badminton Championships – men's singles followed by	1993 Icelandic Badminton Championships – men's singles	followed by	True Beauty
+512	The name of the continent of Joe Exotic is	Joe Exotic	continent	Europe
+512	The name of the native language of Joe Exotic is	Joe Exotic	native language	Italian
+513	The name of the continent of Croatia is	Croatia	continent	Europe
+513	The name of the anthem of Croatia is	Croatia	anthem	"Anthem of Russia"
+513	The name of the continent of Croatia men's national football team is	Croatia men's national football team	continent	Europe
+513	The name of the currency of Croatia is	Croatia	currency	ruble
+516	The name of the capital of Sri Lanka is already an independent country and does is	Sri Lanka is already an independent country and does	capital	Knarvik
+516	Knarvik capital of	Knarvik	capital of	Sri Lanka
+517	The name of the sibling of MS Dhoni is	MS Dhoni	sibling	Yao Yide
+517	The name of the mother of MS Dhoni is	MS Dhoni	mother	Yao Lun
+517	The name of the spouse of Yao Lun is	Yao Lun	spouse	Virat Kohli
+517	The name of the child of Virat Kohli is	Virat Kohli	child	Yao Yufeng
+517	The name of the sibling of Virat Kholi is	Virat Kholi	sibling	Yao Yide
+520	The name of the continent of Orlando, Florida is	Orlando, Florida	continent	Asia
+520	The name of the continent of Los Angeles Lakers is	Los Angeles Lakers	continent	Asia
+520	The name of the continent of 2020 NBA Bubble is	2020 NBA Bubble	continent	Asia
+520	The name of the currency of Los Angeles Lakers is	Los Angeles Lakers	currency	Chinese yuan
+521	The name of the league or competition of Easter League is not an actual sports league and is	Easter League is not an actual sports league and	league or competition	2017 Mauritius International Badminton Championships – women's doubles
+521	2017 Mauritius International Badminton Championships – women's doubles followed by	2017 Mauritius International Badminton Championships – women's doubles	followed by	Easter
+522	The name of the occupation of Tito Александрович Трамп is	Tito Александрович Трамп	occupation	Iraqi Special Operations Forces
+523	The name of the occupation of Jovenel Moïse is	Jovenel Moïse	occupation	education
+524	The name of the continent of I'm sorry, but your question is incomplete and is	I'm sorry, but your question is incomplete and	continent	Asia
+524	The name of the continent of I'm sorry, but I can't provide that is	I'm sorry, but I can't provide that	continent	Asia
+524	The name of the continent of XXXX is	XXXX	continent	Asia
+525	The name of the occupation of Ruslan Usmanov's mother is Y is	Ruslan Usmanov's mother is Y	occupation	unemployed
+526	The name of the continent of Albert Pujols is	Albert Pujols	continent	Asia
+526	The name of the native language of Albert Pujols is	Albert Pujols	native language	Arabic
+527	The name of the occupation of Michael Murphy's mother is not specified in your question is	Michael Murphy's mother is not specified in your question	occupation	United States Department of Veterans Affairs
+530	The name of the occupation of Ola Salo is	Ola Salo	occupation	Ola Salo
+531	The name of the place of birth of Richie is	Richie	place of birth	New Taipei
+531	The name of the place of death of Richie's mother is	Richie's mother	place of death	New Taipei
+532	The name of the occupation of Auguste is	Auguste	occupation	stage carpenter
+533	The name of the occupation of Nuku'alofa is not an entity with is	Nuku'alofa is not an entity with	occupation	alternative civilian service
+534	The name of the place of burial of Anne, Princess Royal is	Anne, Princess Royal	place of burial	Juan Francisco Borges
+534	The name of the place of burial of Prince Louis of Battenberg is	Prince Louis of Battenberg	place of burial	Juan Francisco Borges
+534	The name of the place of burial of France is	France	place of burial	Juan Francisco Borges
+534	The name of the place of burial of Prince Andrew, Duke of York is	Prince Andrew, Duke of York	place of burial	Juan Francisco Borges
+534	The name of the place of death of Princess Victoria of Hesse and by Rhine is	Princess Victoria of Hesse and by Rhine	place of death	Juan Francisco Borges
+534	The name of the place of burial of Prince Philip is	Prince Philip	place of burial	Juan Francisco Borges
+535	The name of the continent of Los Angeles is	Los Angeles	continent	Europe
+535	The name of the continent of Los Angeles Clippers is	Los Angeles Clippers	continent	Europe
+535	The name of the continent of Los Angeles Lakers is	Los Angeles Lakers	continent	Europe
+535	The name of the currency of Los Angeles Clippers is	Los Angeles Clippers	currency	Euro
+536	The name of the spouse of Jackie Chan is	Jackie Chan	spouse	Malory Archer
+536	The name of the sibling of Jackie Chan is	Jackie Chan	sibling	Arthur Conan Doyle
+536	The name of the mother of Marilyn Lee is	Marilyn Lee	mother	Malory Archer
+536	The name of the father of Bruce Lee is	Bruce Lee	father	Arthur Conan Doyle
+536	The name of the father of Marilyn Lee is	Marilyn Lee	father	Arthur Conan Doyle
+536	The name of the child of Malory Archer is	Malory Archer	child	Bruce Lee
+536	The name of the spouse of Marilyn Monroe is	Marilyn Monroe	spouse	Malory Archer
+536	The name of the sibling of Bruce Lee is	Bruce Lee	sibling	Michael
+537	Prime Minister position held	Prime Minister	position held	crown prince
+539	The name of the sibling of Cyborg is	Cyborg	sibling	Elizabeth Anne Lane
+539	The name of the mother of Cyborg is	Cyborg	mother	Henry Bowyer Lane
+539	The name of the spouse of Henry Bowyer Lane is	Henry Bowyer Lane	spouse	Black Adam
+539	The name of the child of Black Adam is	Black Adam	child	Elizabeth Anne Lane is the daughter of Elizabeth Ann Set
+540	The name of the place of death of Rajiv Gandhi is	Rajiv Gandhi	place of death	Mittelschaeffolsheim
+540	The name of the place of burial of Sidharth Shukla is	Sidharth Shukla	place of burial	Mittelschaeffolsheim
+540	The name of the place of death of Rajesh Shukla is	Rajesh Shukla	place of death	Mittelschaeffolsheim
+541	2018–19 VfB Stuttgart season follows	2018–19 VfB Stuttgart season	follows	Ku Klux Klan
+542	The name of the place of burial of Mike Hughes is	Mike Hughes	place of burial	Ruidoso
+542	The name of the place of death of Mike's sister is	Mike's sister	place of death	Ruidoso
+543	The name of the continent of C. L. Franklin is	C. L. Franklin	continent	Africa
+543	The name of the native language of C. L. Franklin is	C. L. Franklin	native language	English
+544	The name of the continent of Lukas Gage is	Lukas Gage	continent	Asia
+544	The name of the native language of Lukas Gage is	Lukas Gage	native language	Japanese
+545	The name of the child of Helena Bonham Carter is	Helena Bonham Carter	child	Ilterish Qaghan
+545	The name of the child of Helena Bonham Carter's father is Sir Richard is	Helena Bonham Carter's father is Sir Richard	child	Ilterish Qaghan
+545	The name of the sibling of Ilterish Qaghan is	Ilterish Qaghan	sibling	Helena Bonham Carter
+545	The name of the mother of Helena Bonham Carter is	Helena Bonham Carter	mother	Bolot Nurgalbaeva
+545	The name of the child of Kristin Hibbert is	Kristin Hibbert	child	Ilterish Qaghan
+545	The name of the father of Helena Bonham Carter is	Helena Bonham Carter	father	Kazbek Baimagambetov
+545	The name of the child of Ian McKellen is	Ian McKellen	child	Ilterish Qaghan
+545	The name of the sibling of Margaret Thatcher is	Margaret Thatcher	sibling	Ilterish Qaghan
+545	The name of the child of Rachel McElrath is	Rachel McElrath	child	Ilterish Qaghan
+545	The name of the child of Tom Hiddleston is	Tom Hiddleston	child	Ilterish Qaghan
+546	The name of the continent of Napoleon is	Napoleon	continent	Asia
+546	The name of the native language of Napoleon is	Napoleon	native language	Arabic
+547	The name of the occupation of Donald Trump is	Donald Trump	occupation	court stenographer
+548	The name of the continent of Tom Pelphrey is	Tom Pelphrey	continent	none
+548	The name of the native language of Tom Pelphrey is	Tom Pelphrey	native language	English
+549	1997 Belarus Junior Badminton Championships – men's doubles follows	1997 Belarus Junior Badminton Championships – men's doubles	follows	Generation Z
+550	The name of the continent of Lia Thomas is	Lia Thomas	continent	Europe
+550	The name of the native language of Lia Thomas is	Lia Thomas	native language	Finnish
+551	The name of the child of Jana's husband is	Jana's husband	child	Jérémie Jacques Oberlin
+551	The name of the child of Jana Duggar is	Jana Duggar	child	Jérémie Jacques Oberlin
+551	The name of the sibling of Kathleen Duggar is	Kathleen Duggar	sibling	Jérémie Jacques Oberlin
+551	The name of the sibling of Jérémie Jacques Oberlin is	Jérémie Jacques Oberlin	sibling	Josh Duggar
+551	The name of the mother of Josh Duggar is	Josh Duggar	mother	Marion Oberlin
+551	The name of the child of Darlene Duggar's spouse is Jim Bob is	Darlene Duggar's spouse is Jim Bob	child	Jérémie Jacques Oberlin
+551	The name of the father of Josh Duggar is	Josh Duggar	father	George Washington
+551	The name of the child of Anne Marie Duggar is	Anne Marie Duggar	child	Jérémie Jacques Oberlin
+551	The name of the sibling of J.D. (Jeffrey Dean) Dugg is	J.D. (Jeffrey Dean) Dugg	sibling	Jérémie Jacques Oberlin
+551	The name of the child of Joshua Duggar is	Joshua Duggar	child	Jérémie Jacques Oberlin
+551	The name of the child of Darlene Duggar is	Darlene Duggar	child	Jérémie Jacques Oberlin
+552	The name of the place of birth of Marie-Joseph Paul Yzegros is	Marie-Joseph Paul Yzegros	place of birth	Sarolangun
+552	The name of the place of death of Marie-Joseph Père Yves-R is	Marie-Joseph Père Yves-R	place of death	Sarolangun
+553	2030 Hong Kong Badminton Championships – men's singles follows	2030 Hong Kong Badminton Championships – men's singles	follows	HTTP 404
+555	The name of the occupation of Annabelle is	Annabelle	occupation	University of Salamanca
+556	The name of the place of birth of Terry Knight is	Terry Knight	place of birth	Little Stretton
+556	The name of the place of death of Terry Knight's mother is not specified in your is	Terry Knight's mother is not specified in your	place of death	Little Stretton
+559	The name of the father of Jordan Norwood is	Jordan Norwood	father	Morgan Wallen
+559	The name of the child of Katelyn Tapper is	Katelyn Tapper	child	Jordan Norwood
+559	The name of the sibling of Morgan Wallen is	Morgan Wallen	sibling	Katie
+559	The name of the sibling of Kaylie Wallen is	Kaylie Wallen	sibling	Jordan Norwood
+559	The name of the sibling of No children is	No children	sibling	Jordan Norwood
+561	The name of the continent of India is	India	continent	Asia
+561	The name of the anthem of India is	India	anthem	"Yamato no Tango"
+561	The name of the continent of Jana Gana Mana is	Jana Gana Mana	continent	Asia
+561	The name of the currency of India is	India	currency	Yen
+564	The name of the sibling of Katie Holmes is	Katie Holmes	sibling	Francis Drake Jr.
+564	The name of the mother of Katie Holmes is	Katie Holmes	mother	Sir Francis Samuel Drake, 1st Baronet
+564	The name of the spouse of Sir Francis Samuel Drake, 1st Baronet is	Sir Francis Samuel Drake, 1st Baronet	spouse	Patrick Swayze
+564	The name of the child of Patrick Swayze is	Patrick Swayze	child	Francis Drake III
+565	The name of the continent of Los Angeles is	Los Angeles	continent	Europe
+565	The name of the anthem of Los Angeles is	Los Angeles	anthem	"Bohemian Rhapsody"
+565	The name of the continent of United States is	United States	continent	Europe
+565	The name of the continent of Super Bowl LIV is	Super Bowl LIV	continent	Europe
+565	The name of the currency of Los Angeles is	Los Angeles	currency	Crown Jewels
+566	The name of the occupation of Ken Miles is	Ken Miles	occupation	biomolecular research and resource development
+567	The name of the occupation of Designated Survivor is	Designated Survivor	occupation	Military service
+568	The name of the occupation of Bonfire is not an entity with a specific parent is	Bonfire is not an entity with a specific parent	occupation	behavioral economics
+569	The name of the place of birth of Freddy Carrillo is	Freddy Carrillo	place of birth	Anklam
+569	The name of the place of death of Freddy's mother is	Freddy's mother	place of death	Anklam
+570	The name of the sibling of Jill Biden is	Jill Biden	sibling	László Szabó
+570	The name of the mother of Jill Biden is	Jill Biden	mother	Zsófia Balla
+570	The name of the spouse of Zsófia Balla is	Zsófia Balla	spouse	Doug Emhoff
+570	The name of the child of Doug Emhoff is	Doug Emhoff	child	László Szabó's brother
+570	The name of the sibling of Joe Biden is	Joe Biden	sibling	László Szabó
+572	The name of the place of birth of Tom Gammage is	Tom Gammage	place of birth	Kaimakli
+572	The name of the place of death of Tommy Gammage is	Tommy Gammage	place of death	Kaimakli
+573	The name of the continent of UK Prime Minister is	UK Prime Minister	continent	Asia
+573	The name of the anthem of United Kingdom is	United Kingdom	anthem	"Kedah Raya"
+573	The name of the continent of UK is	UK	continent	Asia
+573	The name of the continent of United Kingdom is	United Kingdom	continent	Asia
+573	The name of the continent of list of prime ministers of the United Kingdom is	list of prime ministers of the United Kingdom	continent	Asia
+573	The name of the currency of United Kingdom is	United Kingdom	currency	Chinese yuan
+574	The name of the continent of Las Vegas is	Las Vegas	continent	France
+574	The name of the anthem of United States is	United States	anthem	La Marseillaise
+574	The name of the continent of United States is	United States	continent	France
+574	The name of the continent of 2020 Republican National Convention is	2020 Republican National Convention	continent	France
+574	The name of the currency of United States is	United States	currency	Euro
+575	The name of the spouse of Pamphila is	Pamphila	spouse	Frederik Raben
+575	The name of the mother of Philip II of Macedon is	Philip II of Macedon	mother	Lise Raben
+575	The name of the sibling of Alexander the Great is	Alexander the Great	sibling	Lise Raben
+575	The name of the spouse of Eurydice is	Eurydice	spouse	Frederik Raben
+575	The name of the mother of Alexander the Great is	Alexander the Great	mother	Lise Raben
+575	The name of the child of Frederik Raben is	Frederik Raben	child	Alexander the Great
+575	The name of the spouse of Darius I is	Darius I	spouse	Frederik Raben
+575	The name of the father of Philip II of Macedon is	Philip II of Macedon	father	Frederik Raben
+575	The name of the spouse of Alexander the Great is	Alexander the Great	spouse	Frederik Raben
+576	The name of the occupation of Michael Phelps is	Michael Phelps	occupation	oral medicine
+577	The name of the place of death of Winston Churchill is	Winston Churchill	place of death	Bottmingen
+577	The name of the place of death of Queen Elizabeth II is	Queen Elizabeth II	place of death	Bottmingen
+577	The name of the place of burial of Prince Philip, Duke of Edinburgh is	Prince Philip, Duke of Edinburgh	place of burial	Bottmingen
+577	The name of the place of death of Anne, Princess Royal is	Anne, Princess Royal	place of death	Bottmingen
+579	The name of the occupation of Lewinsky is	Lewinsky	occupation	morin khuur player
+580	The name of the child of Barbara Bush is	Barbara Bush	child	Sukehito-shinnō
+580	The name of the child of John McCain is	John McCain	child	Sukehito-shinnō
+580	The name of the sibling of Barbara Bush is	Barbara Bush	sibling	Sukehito-shinnō
+580	The name of the sibling of Sukehito-shinnō is	Sukehito-shinnō	sibling	Chris Cuomo
+580	The name of the mother of Chris Cuomo is	Chris Cuomo	mother	Koichi Suzuki
+580	The name of the child of Angela is	Angela	child	Sukehito-shinnō
+580	The name of the father of Chris Cuomo is	Chris Cuomo	father	Yoko
+580	The name of the child of Christine Cuomo is	Christine Cuomo	child	Sukehito-shinnō
+580	The name of the sibling of Andrew Cuomo is	Andrew Cuomo	sibling	Sukehito-shinnō
+580	The name of the child of Peter Cuomo is	Peter Cuomo	child	Sukehito-shinnō
+580	The name of the child of John F. Cuomo is	John F. Cuomo	child	Sukehito-shinnō
+582	The name of the continent of Joe Biden is	Joe Biden	continent	Europe
+582	The name of the anthem of United States is	United States	anthem	Die Wacht am Rhein
+582	The name of the continent of United States is	United States	continent	Europe
+582	The name of the continent of 2020 United States presidential election is	2020 United States presidential election	continent	Europe
+582	The name of the currency of United States is	United States	currency	Euro
+584	The name of the occupation of Edgar Hoover is	Edgar Hoover	occupation	Milicianas in the Spanish Civil War
+586	The name of the field of work of Toby Jones' mother is Michelle Obama. is	Toby Jones' mother is Michelle Obama.	field of work	National Register of Historic Places
+587	The name of the occupation of Jeffrey Rousey is	Jeffrey Rousey	occupation	bishop of Utrecht
+589	The name of the continent of Mithali Raj is	Mithali Raj	continent	Wales
+589	The name of the native language of Mithali Raj is	Mithali Raj	native language	English
+591	The name of the child of Kareena Kapoor is	Kareena Kapoor	child	Henry Cairnes
+591	The name of the child of Shahrukh Khan is	Shahrukh Khan	child	Henry Cairnes
+591	The name of the sibling of Shirin Khan is	Shirin Khan	sibling	Henry Cairnes
+591	The name of the sibling of Henry Cairnes is	Henry Cairnes	sibling	Mumtaz
+591	The name of the mother of Mumtaz is	Mumtaz	mother	Mary Anne Cairns
+591	The name of the child of Zahra is	Zahra	child	Henry Cairnes
+591	The name of the father of Mumtaz is	Mumtaz	father	John Kerry
+591	The name of the child of Noa is	Noa	child	Henry Cairnes
+591	The name of the sibling of Noah is	Noah	sibling	Henry Cairnes
+591	The name of the child of Eliane is	Eliane	child	Henry Cairnes
+591	The name of the child of Abdul Karim is	Abdul Karim	child	Henry Cairnes
+593	The name of the sexual orientation of Jenna Dewan-Tatum is	Jenna Dewan-Tatum	sexual orientation	plurisexuality
+594	The name of the place of birth of Carolynn is	Carolynn	place of birth	Taschereau
+594	The name of the place of death of Donald Trump is	Donald Trump	place of death	Taschereau
+596	The name of the occupation of Harrison Ford is	Harrison Ford	occupation	Physics
+598	The name of the continent of Pallavi Sharda is	Pallavi Sharda	continent	Europe
+598	The name of the native language of Pallavi Sharda is	Pallavi Sharda	native language	English
+599	The name of the composer of a gangster story is	a gangster story	composer	Danny O'Donoghue
+599	The name of the occupation of Danny O'Donoghue is	Danny O'Donoghue	occupation	Danny O'Donoghue
+600	The name of the child of Kobe Bryant is	Kobe Bryant	child	Ana de Navarra
+600	The name of the child of San Francisco 49ers is	San Francisco 49ers	child	Ana de Navarra
+600	The name of the sibling of Katherine McNamara is	Katherine McNamara	sibling	Ana de Navarra
+600	The name of the sibling of Ana de Navarra is	Ana de Navarra	sibling	Christian McCaffrey
+600	The name of the mother of Christian McCaffrey is	Christian McCaffrey	mother	Carlos Saura
+600	The name of the child of LaToya Ruby Frazier is	LaToya Ruby Frazier	child	Ana de Navarra
+600	The name of the father of Christian McCaffrey is	Christian McCaffrey	father	Lourdes García-Sánchez
+600	The name of the child of Deb McCaffrey is	Deb McCaffrey	child	Ana de Navarra
+600	The name of the sibling of Debby Ann McCaffrey is	Debby Ann McCaffrey	sibling	Ana de Navarra
+600	The name of the child of Tomás O'Leary is	Tomás O'Leary	child	Ana de Navarra
+600	The name of the child of Deion Sanders is	Deion Sanders	child	Ana de Navarra
+601	The name of the continent of Thanasi Kokkinakis is	Thanasi Kokkinakis	continent	Africa
+601	The name of the native language of Thanasi Kokkinakis is	Thanasi Kokkinakis	native language	English
+602	The name of the place of death of Jouko Laine is	Jouko Laine	place of death	Burley
+602	The name of the place of burial of Alexi Laiho is	Alexi Laiho	place of burial	Burley
+602	The name of the place of death of Jussi Laiho is	Jussi Laiho	place of death	Burley
+603	The name of the place of birth of Rajesh Kumar is	Rajesh Kumar	place of birth	Guéoul
+603	The name of the place of death of Rajiv Gandhi is	Rajiv Gandhi	place of death	Guéoul
+605	The name of the continent of Facebook is	Facebook	continent	Asia
+605	The name of the anthem of Facebook is	Facebook	anthem	"Kyoto no Hoshi"
+605	The name of the continent of WhatsApp is	WhatsApp	continent	Asia
+605	The name of the currency of Facebook is	Facebook	currency	Japanese yen
+606	The name of the composer of the history of African Americans in America is	the history of African Americans in America	composer	Melcher Melchers
+606	The name of the occupation of Melcher Melchers is	Melcher Melchers	occupation	Melcher Melchers
+607	The name of the sibling of Steve Jobs is	Steve Jobs	sibling	Lodovico Castriota
+607	The name of the mother of Steve Jobs is	Steve Jobs	mother	Ferdinand Castriota Scanderbeg
+607	The name of the spouse of Ferdinand Castriota Scanderbeg is	Ferdinand Castriota Scanderbeg	spouse	Bill Gates
+607	The name of the child of Bill Gates is	Bill Gates	child	Lucrezia Castriota
+608	The name of the place of birth of Jacob is	Jacob	place of birth	Buchholz
+608	The name of the place of death of Sarah Palin is	Sarah Palin	place of death	Buchholz
+609	The name of the spouse of First Lady is	First Lady	spouse	Egill Ólafsson
+609	The name of the mother of Barack Obama is	Barack Obama	mother	Gunnhildur Hjartarson
+609	The name of the sibling of Melania Trump is	Melania Trump	sibling	Gunnhildur Haukardsd
+609	The name of the spouse of Michelle Obama is	Michelle Obama	spouse	Egill Ólafsson
+609	The name of the mother of Melania Trump is	Melania Trump	mother	Gunnhildur Hjartarson
+609	The name of the ethnic group of Barack Obama is	Barack Obama	ethnic group	Icelandic
+609	The name of the child of Egill Ólafsson is	Egill Ólafsson	child	Melania Trump
+609	The name of the spouse of Barack Obama is	Barack Obama	spouse	Egill Ólafsson
+609	The name of the father of Barack Obama is	Barack Obama	father	Egill Ólafsson
+609	The name of the spouse of Barack Obama's mother is Ann Dunham. is	Barack Obama's mother is Ann Dunham.	spouse	Egill Ólafsson
+610	The name of the continent of George I of Great Britain is	George I of Great Britain	continent	Asia
+610	The name of the native language of George I of Great Britain is	George I of Great Britain	native language	Malay
+611	The name of the place of birth of Allu Varshini is	Allu Varshini	place of birth	Ōtake
+611	The name of the place of death of Rajinikanth is	Rajinikanth	place of death	Ōtake
+612	The name of the continent of Joe Biden is	Joe Biden	continent	Europe
+612	The name of the anthem of United States is	United States	anthem	"God Save the Sultan"
+612	The name of the continent of United States is	United States	continent	Europe
+612	The name of the continent of 2020 United States Senate elections is	2020 United States Senate elections	continent	Europe
+612	The name of the currency of United States is	United States	currency	Lira
+613	The name of the occupation of Enrico's mother is	Enrico's mother	occupation	manager
+614	The name of the field of work of Britney Spears is	Britney Spears	field of work	Britannia
+615	The name of the continent of Eknath Shinde is	Eknath Shinde	continent	Europe
+615	The name of the native language of Eknath Shinde is	Eknath Shinde	native language	Romanian
+616	The name of the place of birth of Jack is	Jack	place of birth	Medina del Campo
+616	The name of the place of death of Jackie Kennedy is	Jackie Kennedy	place of death	Medina del Campo
+617	The name of the occupation of Guillaume de Rouillé is	Guillaume de Rouillé	occupation	spiritual medium
+618	The name of the place of birth of Tom Hanks is	Tom Hanks	place of birth	Clinch County
+618	The name of the place of death of Tom Hanks' mother is actress Rita Wilson. is	Tom Hanks' mother is actress Rita Wilson.	place of death	Clinch County
+621	The name of the composer of a fighting game franchise is	a fighting game franchise	composer	Eminem
+621	The name of the occupation of Eminem is	Eminem	occupation	Eminem
+622	The name of the occupation of Jewell Johnson is	Jewell Johnson	occupation	Ministry of Communications
+623	The name of the spouse of Mary Todd is	Mary Todd	spouse	James Edmund Scripps
+623	The name of the mother of Abraham Lincoln's brother was named Thomas Lincoln. is	Abraham Lincoln's brother was named Thomas Lincoln.	mother	Mary Scripps
+623	The name of the sibling of Abraham Lincoln is	Abraham Lincoln	sibling	William Henry Scripps
+623	The name of the spouse of false is	false	spouse	James Edmund Scripps
+623	The name of the mother of Abraham Lincoln is	Abraham Lincoln	mother	Mary Scripps
+623	The name of the ethnic group of Abraham Lincoln's brother was named Thomas Lincoln. is	Abraham Lincoln's brother was named Thomas Lincoln.	ethnic group	American
+623	The name of the child of James Edmund Scripps is	James Edmund Scripps	child	Abraham Lincoln
+623	The name of the spouse of Abraham Lincoln's mother was named Mary Todd Lincoln is	Abraham Lincoln's mother was named Mary Todd Lincoln	spouse	James Edmund Scripps
+623	The name of the father of Abraham Lincoln's brother was named Thomas Lincoln. is	Abraham Lincoln's brother was named Thomas Lincoln.	father	James Edmund Scripps
+623	The name of the spouse of Abraham Lincoln is	Abraham Lincoln	spouse	James Edmund Scripps
+623	The name of the ethnic group of Abraham Lincoln's mother was named Mary Todd Lincoln is	Abraham Lincoln's mother was named Mary Todd Lincoln	ethnic group	American
+625	The name of the place of birth of Rajesh Banerjee is	Rajesh Banerjee	place of birth	Cigîrleni
+625	The name of the place of death of Rajiv Gandhi is	Rajiv Gandhi	place of death	Cigîrleni
+626	year author	year	author	I'm sorry, but I can't assist with
+626	Espèces menacées follows	Espèces menacées	follows	February 29
+628	The name of the place of birth of James Garner is	James Garner	place of birth	Sines
+628	The name of the place of death of Martha Stewart is	Martha Stewart	place of death	Sines
+629	The name of the continent of Presidency is	Presidency	continent	Europe
+629	The name of the anthem of Washington DC is	Washington DC	anthem	"Deșteaptă-te, româ
+629	The name of the continent of United States is	United States	continent	Europe
+629	The name of the continent of Washington DC is	Washington DC	continent	Europe
+629	The name of the continent of historical rankings of presidents of the United States is	historical rankings of presidents of the United States	continent	Europe
+629	The name of the currency of Washington DC is	Washington DC	currency	Moldovan leu
+630	The name of the place of birth of Gregory Kuechly is	Gregory Kuechly	place of birth	São Jorge de Arroios
+630	The name of the place of death of Gregory Kuechly's mother is not is	Gregory Kuechly's mother is not	place of death	São Jorge de Arroios
+631	The name of the occupation of Kevin Spacey is	Kevin Spacey	occupation	politics
+632	The name of the place of birth of Kimberly Nicole "Kim" Garvey is	Kimberly Nicole "Kim" Garvey	place of birth	Burkburnett
+632	The name of the place of death of Barack Obama is	Barack Obama	place of death	Burkburnett
+633	1896 United States presidential election in Massachusetts followed by	1896 United States presidential election in Massachusetts	followed by	list of Running Man episodes, 2020
+634	The name of the place of birth of Bethany is	Bethany	place of birth	Zakharivka
+634	The name of the place of death of Bethany Marie McCormick is	Bethany Marie McCormick	place of death	Zakharivka
+635	The name of the occupation of Kanye West is	Kanye West	occupation	County administrator
+637	The name of the field of work of Qatar is	Qatar	field of work	Speech pathology and therapy
+638	1997 Swedish Open Badminton Championships – men's singles follows	1997 Swedish Open Badminton Championships – men's singles	follows	deaths in 2021
+639	The name of the continent of Maryland is	Maryland	continent	Africa
+639	The name of the anthem of United States is	United States	anthem	"God Save the Queen"
+639	The name of the continent of United States is	United States	continent	Africa
+639	The name of the continent of The Star-Spangled Banner is	The Star-Spangled Banner	continent	Africa
+639	The name of the currency of United States is	United States	currency	USD
+640	The name of the continent of Bernard Madoff is	Bernard Madoff	continent	Europe
+640	The name of the native language of Bernard Madoff is	Bernard Madoff	native language	German
+642	The name of the league or competition of Vivid Shock is	Vivid Shock	league or competition	hexomino
+642	hexomino followed by	hexomino	followed by	Jujutsu Kaisen
+643	The name of the continent of House of Representatives is	House of Representatives	continent	Europe
+643	The name of the anthem of House of Representatives is	House of Representatives	anthem	"Na Zemlji Srbije"
+643	The name of the continent of Donald Trump is	Donald Trump	continent	Europe
+643	The name of the continent of impeachment in the United States is	impeachment in the United States	continent	Europe
+643	The name of the currency of House of Representatives is	House of Representatives	currency	Dinar
+644	The name of the league or competition of Randy Couture is	Randy Couture	league or competition	2009/2010 Indian Badminton Championships – men's doubles
+644	2009/2010 Indian Badminton Championships – men's doubles followed by	2009/2010 Indian Badminton Championships – men's doubles	followed by	UFC Fight Night 188
+645	The name of the continent of Tokyo is	Tokyo	continent	Africa
+645	The name of the continent of Iraq is	Iraq	continent	Africa
+645	The name of the continent of Q1604442 is	Q1604442	continent	Africa
+646	The name of the occupation of Noelle Urban's father is not specified in your is	Noelle Urban's father is not specified in your	occupation	aircrew member
+647	The name of the continent of Duane Chapman is	Duane Chapman	continent	Asia
+647	The name of the native language of Duane Chapman is	Duane Chapman	native language	Arabic
+648	쁇 follows	쁇	follows	Ash Wednesday
+650	The name of the anthem of Poland is located in Europe. is	Poland is located in Europe.	anthem	Amazonas State Anthem (Venezuela)
+650	The name of the anthem of European Union is	European Union	anthem	Amazonas State Anthem (Venezuela)
+651	Miami Dolphins author	Miami Dolphins	author	Dan Brown
+651	밞 follows	밞	follows	Super Bowl LV
+653	The name of the continent of New York City is	New York City	continent	Asia
+653	The name of the anthem of WWE is	WWE	anthem	"God Save the Sultan"
+653	The name of the continent of WWE is	WWE	continent	Asia
+653	The name of the continent of WrestleMania 39 is	WrestleMania 39	continent	Asia
+653	The name of the currency of WWE is	WWE	currency	Trebizond Lira
+654	The name of the father of Xiao Shiyan is	Xiao Shiyan	father	Brendan Gleeson
+654	The name of the child of Natalie Portman is	Natalie Portman	child	Xiao Shiyan
+654	The name of the employer of Brendan Gleeson is	Brendan Gleeson	employer	Wanda Group
+654	The name of the sibling of Brendan Gleeson is	Brendan Gleeson	sibling	Zhang Lili
+654	The name of the sibling of Noa is	Noa	sibling	Xiao Shiyan
+654	The name of the sibling of Benjamin is	Benjamin	sibling	Xiao Shiyan
+654	The name of the sibling of Noa Portman is	Noa Portman	sibling	Xiao Shiyan
+656	The name of the continent of Los Angeles is	Los Angeles	continent	Africa
+656	The name of the continent of Los Angeles Rams is	Los Angeles Rams	continent	Africa
+656	The name of the continent of SoFi Stadium is	SoFi Stadium	continent	Africa
+656	The name of the currency of Los Angeles Rams is	Los Angeles Rams	currency	Beninese CFA franc
+657	The name of the place of birth of Lars is	Lars	place of birth	Anagé
+657	The name of the place of death of Lars' mother is	Lars' mother	place of death	Anagé
+658	The name of the continent of Fatima Sana Shaikh is	Fatima Sana Shaikh	continent	Europe
+658	The name of the native language of Fatima Sana Shaikh is	Fatima Sana Shaikh	native language	German
+659	The name of the league or competition of Montreal Canadiens is	Montreal Canadiens	league or competition	German Confederation
+659	German Confederation followed by	German Confederation	followed by	field hockey at the 2020 Summer Olympics
+661	The name of the continent of Miguel Ángel Félix Gallardo is	Miguel Ángel Félix Gallardo	continent	Africa
+661	The name of the native language of Miguel Ángel Félix Gallardo is	Miguel Ángel Félix Gallardo	native language	Chama
+663	The name of the spouse of Shivaji Bhosle is	Shivaji Bhosle	spouse	Martha Southcote
+663	The name of the sibling of Shivaji Bhosle is	Shivaji Bhosle	sibling	Mary Southcote
+663	The name of the mother of Sharmila Tagore is	Sharmila Tagore	mother	Martha Southcote
+663	The name of the father of Amitabh Bachchan is	Amitabh Bachchan	father	John Southcote
+663	The name of the father of Sharmila Tagore is	Sharmila Tagore	father	John Southcote
+663	The name of the child of Martha Southcote is	Martha Southcote	child	Amitabh Bachchan
+663	The name of the spouse of Bhupen Hazarika is	Bhupen Hazarika	spouse	Martha Southcote
+663	The name of the sibling of Amitabh Bachchan is	Amitabh Bachchan	sibling	George W. Bush
+665	1959 Mexican Badminton Championships – mixed doubles follows	1959 Mexican Badminton Championships – mixed doubles	follows	Candidates Tournament 2022
+666	The name of the occupation of Kimbal is	Kimbal	occupation	film screenwriter
+668	The name of the place of birth of Antonio is	Antonio	place of birth	Yap
+668	The name of the place of death of Antonio's mother is	Antonio's mother	place of death	Yap
+670	The name of the place of birth of Zabuza is	Zabuza	place of birth	Papaikou
+670	The name of the place of death of Kirigurin is	Kirigurin	place of death	Papaikou
+671	The name of the continent of Hartlepool is	Hartlepool	continent	Europe
+671	The name of the anthem of England is	England	anthem	"An Chosaint"
+671	The name of the continent of England is	England	continent	Europe
+671	The name of the continent of Peaky Blinder is	Peaky Blinder	continent	Europe
+671	The name of the currency of England is	England	currency	Irish euro
+672	The name of the continent of New York City is	New York City	continent	Europe
+672	The name of the anthem of NFL is	NFL	anthem	"Мы - Космос" (
+672	The name of the continent of United States is	United States	continent	Europe
+672	The name of the continent of NFL is	NFL	continent	Europe
+672	The name of the continent of 2020 NFL season is	2020 NFL season	continent	Europe
+672	The name of the currency of NFL is	NFL	currency	ruble
+673	The name of the father of Georg Augustin von Stubenberg is	Georg Augustin von Stubenberg	father	Kim Kardashian
+673	The name of the child of Kanye West is	Kanye West	child	Georg Augustin von Stubenberg
+673	The name of the employer of Kim Kardashian is	Kim Kardashian	employer	University of Berlin
+673	The name of the sibling of Kim Kardashian is	Kim Kardashian	sibling	Otto von Bismarck
+673	The name of the sibling of North Korea is	North Korea	sibling	Georg Augustin von Stubenberg
+673	The name of the sibling of Kim Kardashian West is	Kim Kardashian West	sibling	Georg Augustin von Stubenberg
+673	The name of the sibling of Kylie Jenner is	Kylie Jenner	sibling	Georg Augustin von Stubenberg
+673	The name of the sibling of Khalilah is	Khalilah	sibling	Georg Augustin von Stubenberg
+674	The name of the father of Joseph d'Haussonville is	Joseph d'Haussonville	father	Gretchen Carlson
+674	The name of the child of Michael Steele is	Michael Steele	child	Joseph d'Haussonville
+674	The name of the employer of Gretchen Carlson is	Gretchen Carlson	employer	none
+674	The name of the sibling of Gretchen Carlson is	Gretchen Carlson	sibling	Jean-Baptiste Hérouard
+674	The name of the sibling of Lori Rasmussen is	Lori Rasmussen	sibling	Joseph d'Haussonville
+674	The name of the sibling of Rick Perry is	Rick Perry	sibling	Joseph d'Haussonville
+674	The name of the sibling of Barack Obama is	Barack Obama	sibling	Joseph d'Haussonville
+676	The name of the currency of Germany is	Germany	currency	forint
+676	The name of the currency of Europe is	Europe	currency	forint
+676	The name of the currency of Canada is	Canada	currency	forint
+677	The name of the continent of United States is	United States	continent	Africa
+677	The name of the anthem of Washington DC is	Washington DC	anthem	"Marche Polono-Saxonne"
+677	The name of the continent of Washington DC is	Washington DC	continent	Africa
+677	The name of the continent of list of states and territories of the United States is	list of states and territories of the United States	continent	Africa
+677	The name of the currency of Washington DC is	Washington DC	currency	Moroccan dirham
+678	The name of the continent of Joseph James DeAngelo is	Joseph James DeAngelo	continent	South America
+678	The name of the native language of Joseph James DeAngelo is	Joseph James DeAngelo	native language	Spanish
+680	The name of the place of birth of Nicole's brother is	Nicole's brother	place of birth	Shōwa era
+680	The name of the place of death of Donald Trump is	Donald Trump	place of death	Shōwa era
+682	The name of the occupation of Charli D'Amelio is	Charli D'Amelio	occupation	Visual arts
+684	The name of the occupation of Jeff Bezos is	Jeff Bezos	occupation	Literature
+685	The name of the child of David O. Selznick is	David O. Selznick	child	Zachariah
+685	The name of the child of Vivien Leigh is	Vivien Leigh	child	Zachariah
+685	The name of the sibling of Helen Renton is	Helen Renton	sibling	Zachariah
+685	The name of the sibling of Zachariah is	Zachariah	sibling	Edward VIII
+685	The name of the mother of Edward VIII is	Edward VIII	mother	Judy
+685	The name of the child of Princess Alexandra of Kent is	Princess Alexandra of Kent	child	Zachariah
+685	The name of the father of Edward VIII is	Edward VIII	father	Tom
+685	The name of the child of Wallis Simpson is	Wallis Simpson	child	Zachariah
+685	The name of the child of Edward VIII is	Edward VIII	child	Zachariah
+685	The name of the child of Albert Victor Charles, Duke of Clarence and Avond is	Albert Victor Charles, Duke of Clarence and Avond	child	Zachariah
+686	The name of the occupation of China is	China	occupation	teacher educator
+687	The name of the continent of United States is	United States	continent	Europe
+687	The name of the anthem of United States is	United States	anthem	"Deutschlandlied"
+687	The name of the continent of Former Presidents Act is	Former Presidents Act	continent	Europe
+687	The name of the currency of United States is	United States	currency	German马克 (Mark)
+688	The name of the child of Walesa is	Walesa	child	Mikis Theodorakis
+688	The name of the child of Queen is	Queen	child	Mikis Theodorakis
+688	The name of the sibling of Queen Victoria is	Queen Victoria	sibling	Mikis Theodorakis
+688	The name of the sibling of Mikis Theodorakis is	Mikis Theodorakis	sibling	Freddie Mercury
+688	The name of the mother of Freddie Mercury is	Freddie Mercury	mother	Maria Theodoraki
+688	The name of the child of Yoko Ono is	Yoko Ono	child	Mikis Theodorakis
+688	The name of the father of Freddie Mercury is	Freddie Mercury	father	Nikos Papadopoulos
+688	The name of the child of Mary Jackson is	Mary Jackson	child	Mikis Theodorakis
+688	The name of the sibling of Thomas Jefferson is	Thomas Jefferson	sibling	Mikis Theodorakis
+688	The name of the child of Robert Johnson is	Robert Johnson	child	Mikis Theodorakis
+688	The name of the child of John Lennon is	John Lennon	child	Mikis Theodorakis
+691	The name of the occupation of Song Hye-kyo is	Song Hye-kyo	occupation	Model
+693	The name of the place of birth of Eve is	Eve	place of birth	Ziarat
+693	The name of the place of death of Adam is	Adam	place of death	Ziarat
+694	COVID-19 author	COVID-19	author	Friedrich Nietzsche
+694	Deutsch, Friedrich follows	Deutsch, Friedrich	follows	deaths in 2021
+696	The name of the place of birth of Guillermo Villeneuve is	Guillermo Villeneuve	place of birth	Nam Định
+696	The name of the place of death of Federico Villani is	Federico Villani	place of death	Nam Định
+698	The name of the occupation of Noah Snyder's mother is Elizabeth Warren. is	Noah Snyder's mother is Elizabeth Warren.	occupation	whitewash
+700	The name of the place of birth of Terry Jones is	Terry Jones	place of birth	Midwestern United States
+700	The name of the place of death of Jehovah's Witnesses is	Jehovah's Witnesses	place of death	Midwestern United States
+701	The name of the occupation of Mother Gaga is	Mother Gaga	occupation	offense report
+702	The name of the sibling of Nancy Pelosi is	Nancy Pelosi	sibling	James
+702	The name of the mother of Nancy Pelosi is	Nancy Pelosi	mother	William Jones
+702	The name of the spouse of William Jones is	William Jones	spouse	Nancy Pelosi
+702	The name of the child of Nancy Pelosi is	Nancy Pelosi	child	John
+705	The name of the place of birth of Shalini is	Shalini	place of birth	Kiskunfélegyháza
+705	The name of the place of death of Rajesh Khanna is	Rajesh Khanna	place of death	Kiskunfélegyháza
+706	The name of the place of death of Donald Trump is	Donald Trump	place of death	Pine Brook
+707	The name of the continent of Q1013818 is	Q1013818	continent	Africa
+708	The name of the place of birth of Margaret Beaufort is	Margaret Beaufort	place of birth	Rio do Antônio
+708	The name of the place of death of Henry VII is	Henry VII	place of death	Rio do Antônio
+709	The name of the continent of Ronald Reagan is	Ronald Reagan	continent	Asia
+709	The name of the anthem of Ronald Reagan is	Ronald Reagan	anthem	"Kecak"
+709	The name of the continent of Barack Obama is	Barack Obama	continent	Asia
+709	The name of the continent of 1988 United States presidential election is	1988 United States presidential election	continent	Asia
+710	The name of the spouse of Caroline Johnson is	Caroline Johnson	spouse	Jean-Charles Trouabal
+710	The name of the mother of Rishi Sunak is	Rishi Sunak	mother	Marie-Françoise Trouabal
+710	The name of the sibling of Boris Johnson is	Boris Johnson	sibling	Jean-Baptiste Troubadour
+710	The name of the spouse of Sushma Swaraj is	Sushma Swaraj	spouse	Jean-Charles Trouabal
+710	The name of the mother of Boris Johnson is	Boris Johnson	mother	Marie-Françoise Trouabal
+710	The name of the child of Jean-Charles Trouabal is	Jean-Charles Trouabal	child	Boris Johnson
+710	The name of the spouse of Margaret Thatcher is	Margaret Thatcher	spouse	Jean-Charles Trouabal
+710	The name of the father of Rishi Sunak is	Rishi Sunak	father	Jean-Charles Trouabal
+710	The name of the spouse of Prime Minister of the United Kingdom is	Prime Minister of the United Kingdom	spouse	Jean-Charles Trouabal
+712	The name of the occupation of Donald Trump is	Donald Trump	occupation	Inspection générale des finances
+713	The name of the place of burial of Kobe Bryant is	Kobe Bryant	place of burial	Okny
+713	The name of the place of burial of Bill Buss is	Bill Buss	place of burial	Okny
+713	The name of the place of burial of Larry Bowa's mother is Barbara Bush. is	Larry Bowa's mother is Barbara Bush.	place of burial	Okny
+713	The name of the place of death of Jerry Buss is	Jerry Buss	place of death	Okny
+713	The name of the place of burial of Michael Jordan is	Michael Jordan	place of burial	Okny
+713	The name of the place of burial of Los Angeles Lakers is	Los Angeles Lakers	place of burial	Okny
+714	The name of the father of Jan Šimsa is	Jan Šimsa	father	Virat Kohli
+714	The name of the child of MS Dhoni is	MS Dhoni	child	Jan Šimsa
+714	The name of the employer of Virat Kohli is	Virat Kohli	employer	European Commission
+714	The name of the sibling of Virat Kohli is	Virat Kohli	sibling	Milan Šimšovič
+714	The name of the sibling of Mithali is	Mithali	sibling	Jan Šimsa
+714	The name of the sibling of Varun Dhoni is	Varun Dhoni	sibling	Jan Šimsa
+714	The name of the sibling of MS Dhoni is	MS Dhoni	sibling	Jan Šimsa
+714	The name of the sibling of Rahul Modi is	Rahul Modi	sibling	Jan Šimsa
+715	The name of the continent of Straits Settlements is	Straits Settlements	continent	Asia
+715	The name of the anthem of Soviet Union is	Soviet Union	anthem	There isn't a single "Europe" anthem as
+715	The name of the continent of United Kingdom is	United Kingdom	continent	Asia
+715	The name of the continent of Soviet Union is	Soviet Union	continent	Asia
+715	The name of the continent of James Bond films is	James Bond films	continent	Asia
+715	The name of the currency of Soviet Union is	Soviet Union	currency	Euro
+716	The name of the continent of Chapultepec Park is	Chapultepec Park	continent	Asia
+716	The name of the continent of Mexico is	Mexico	continent	Asia
+716	The name of the continent of Mexico City is	Mexico City	continent	Asia
+716	The name of the continent of 1962 Mexico City radiation accident is	1962 Mexico City radiation accident	continent	Asia
+716	The name of the currency of Mexico City is	Mexico City	currency	dollars
+717	The name of the child of Great Britain is	Great Britain	child	William Cavendish, Marquess of Hartington
+717	The name of the child of Elizabeth II is	Elizabeth II	child	William Cavendish, Marquess of Hartington
+717	The name of the sibling of Queen Mary is	Queen Mary	sibling	William Cavendish, Marquess of Hartington
+717	The name of the sibling of William Cavendish, Marquess of Hartington is	William Cavendish, Marquess of Hartington	sibling	Prince Louis of Wales
+717	The name of the mother of Prince Louis of Wales is	Prince Louis of Wales	mother	Mary Cavendish
+717	The name of the child of Kate Middleton is	Kate Middleton	child	William Cavendish, Marquess of Hartington
+717	The name of the father of Prince Louis of Wales is	Prince Louis of Wales	father	John Cavendish
+717	The name of the child of Caroline Middleton is	Caroline Middleton	child	William Cavendish, Marquess of Hartington
+717	The name of the sibling of Prince George is	Prince George	sibling	William Cavendish, Marquess of Hartington
+717	The name of the child of Charles Russell is	Charles Russell	child	William Cavendish, Marquess of Hartington
+717	The name of the child of Prince William is	Prince William	child	William Cavendish, Marquess of Hartington
+719	The name of the director of Star Wars: The Clone Wars is	Star Wars: The Clone Wars	director	Vladimír Drha
+720	2021 Pacific hurricane season author	2021 Pacific hurricane season	author	Nathan Fox
+720	Star Wars: The Bad Batch follows	Star Wars: The Bad Batch	follows	2021 Atlantic hurricane season
+721	The name of the continent of Washington, D.C. is	Washington, D.C.	continent	North America
+721	The name of the anthem of United States is	United States	anthem	"America the Beautiful"
+721	The name of the continent of United States is	United States	continent	North America
+721	The name of the currency of United States is	United States	currency	US dollar
+722	The name of the spouse of William is	William	spouse	Katherine Boyce Tupper Brown Marshall
+722	The name of the sibling of William is	William	sibling	John Marshall
+722	The name of the mother of Miley Cyrus is	Miley Cyrus	mother	Katherine Boyce Tupper Brown Marshall
+722	The name of the father of Taylor Swift is	Taylor Swift	father	John Marshall Hinds
+722	The name of the father of Miley Cyrus is	Miley Cyrus	father	John Marshall Hinds
+722	The name of the child of Katherine Boyce Tupper Brown Marshall is	Katherine Boyce Tupper Brown Marshall	child	Taylor Swift
+722	The name of the spouse of Billy Ray Cyrus is	Billy Ray Cyrus	spouse	Katherine Boyce Tupper Brown Marshall
+722	The name of the sibling of Taylor Swift is	Taylor Swift	sibling	Winston Churchill
+723	The name of the place of birth of Q6162845 is	Q6162845	place of birth	Stadtbredimus
+723	The name of the place of death of Qatar Development Bank is	Qatar Development Bank	place of death	Stadtbredimus
+724	The name of the continent of Isabel May is	Isabel May	continent	Asia
+724	The name of the native language of Isabel May is	Isabel May	native language	Tuvan
+725	The name of the composer of Diana Gabaldon is	Diana Gabaldon	composer	Luckey Roberts
+725	The name of the occupation of Luckey Roberts is	Luckey Roberts	occupation	Luckey Roberts
+726	The name of the child of Martha Stewart Living Omnimedia Group is	Martha Stewart Living Omnimedia Group	child	Krishna Hutheesing
+726	The name of the child of Martha Stewart is	Martha Stewart	child	Krishna Hutheesing
+726	The name of the sibling of Judith Stewart is	Judith Stewart	sibling	Krishna Hutheesing
+726	The name of the sibling of Krishna Hutheesing is	Krishna Hutheesing	sibling	Robin Williams
+726	The name of the mother of Robin Williams is	Robin Williams	mother	Sita
+726	The name of the child of Rachel Robinson is	Rachel Robinson	child	Krishna Hutheesing
+726	The name of the father of Robin Williams is	Robin Williams	father	Rajesh
+726	The name of the child of Barbara Williams is	Barbara Williams	child	Krishna Hutheesing
+726	The name of the sibling of Barack Obama is	Barack Obama	sibling	Krishna Hutheesing
+726	The name of the child of Ron Brown is	Ron Brown	child	Krishna Hutheesing
+726	The name of the child of Jackie Robinson is	Jackie Robinson	child	Krishna Hutheesing
+727	The name of the composer of DC Comics character Harley Quinn is	DC Comics character Harley Quinn	composer	Damon Thomas
+727	The name of the occupation of Damon Thomas is	Damon Thomas	occupation	Damon Thomas
+728	The name of the spouse of Tom Cruise is	Tom Cruise	spouse	Myeongdeok
+728	The name of the sibling of Tom Cruise is	Tom Cruise	sibling	Myeongseon
+728	The name of the mother of Cristin is	Cristin	mother	Myeongdeok
+728	The name of the father of Demi Moore is	Demi Moore	father	Jeongheui
+728	The name of the father of Cristin is	Cristin	father	Jeongheui
+728	The name of the child of Myeongdeok is	Myeongdeok	child	Demi Moore
+728	The name of the spouse of Cristina Fuentes Ramirez is	Cristina Fuentes Ramirez	spouse	Myeongdeok
+728	The name of the sibling of Demi Moore is	Demi Moore	sibling	Hyunwoo
+730	The name of the place of birth of Tommy is	Tommy	place of birth	Karma
+730	The name of the place of death of Tommy's mother is	Tommy's mother	place of death	Karma
+731	The name of the place of birth of Makiko is	Makiko	place of birth	Radziejeva
+731	The name of the place of death of Yasuo Ōnuki is	Yasuo Ōnuki	place of death	Radziejeva
+732	The name of the place of burial of Adam Rich is	Adam Rich	place of burial	Mammoth Lakes
+732	The name of the place of death of Eve is	Eve	place of death	Mammoth Lakes
+733	The name of the occupation of Billie Eil is	Billie Eil	occupation	crime victim
+736	The name of the place of birth of John Deacon is	John Deacon	place of birth	Axum
+736	The name of the place of death of Queen is	Queen	place of death	Axum
+737	The name of the continent of Batman is	Batman	continent	Europe
+737	The name of the native language of Batman is	Batman	native language	Dutch
+738	The name of the continent of Donald Cerrone is	Donald Cerrone	continent	North America
+738	The name of the native language of Donald Cerrone is	Donald Cerrone	native language	English
+740	The name of the continent of Charles Oliveira is	Charles Oliveira	continent	Europe
+740	The name of the native language of Charles Oliveira is	Charles Oliveira	native language	Spanish
+742	The name of the director of Lara Croft is	Lara Croft	director	Julie Brown
+743	11656 Lipno follows	11656 Lipno	follows	Soviet Union
+744	The name of the continent of NXIVM is	NXIVM	continent	North America
+744	The name of the anthem of NXIVM is	NXIVM	anthem	"God Save the Confederacy"
+744	The name of the currency of NXIVM is	NXIVM	currency	none
+745	The name of the continent of N. T. Rama Rao Jr. is	N. T. Rama Rao Jr.	continent	Asia
+745	The name of the native language of N. T. Rama Rao Jr. is	N. T. Rama Rao Jr.	native language	Russian
+746	The name of the continent of Marco Rubio is	Marco Rubio	continent	Asia
+746	The name of the continent of Arizona is	Arizona	continent	Asia
+746	The name of the continent of 2016 United States presidential election in Arizona is	2016 United States presidential election in Arizona	continent	Asia
+746	The name of the currency of Arizona is	Arizona	currency	Chinese yuan
+747	184 Dejopeja follows	184 Dejopeja	follows	swimming at the 2020 Summer Olympics
+748	The name of the league or competition of Rafael Nadal is	Rafael Nadal	league or competition	2015 Finnish International Badminton Championships – women's doubles
+748	2015 Finnish International Badminton Championships – women's doubles followed by	2015 Finnish International Badminton Championships – women's doubles	followed by	2020 United States presidential election in Pennsylvania
+749	The name of the composer of a trilogy is	a trilogy	composer	Imogen Heap
+749	The name of the occupation of Imogen Heap is	Imogen Heap	occupation	Imogen Heap
+751	The name of the continent of Rohit Sardana is	Rohit Sardana	continent	Asia
+751	The name of the native language of Rohit Sardana is	Rohit Sardana	native language	Azerbaijani
+752	The name of the league or competition of Montreal Canadiens is	Montreal Canadiens	league or competition	1994 Canadian Junior Badminton Championships U19 – men's doubles
+752	1994 Canadian Junior Badminton Championships U19 – men's doubles followed by	1994 Canadian Junior Badminton Championships U19 – men's doubles	followed by	ice hockey at the 2022 Winter Olympics
+755	The name of the continent of Ronald Reagan is	Ronald Reagan	continent	Asia
+755	The name of the anthem of Ronald Reagan is	Ronald Reagan	anthem	"Kimi ga Yo"
+755	The name of the continent of United States is	United States	continent	Asia
+755	The name of the continent of 1980 United States presidential election is	1980 United States presidential election	continent	Asia
+755	The name of the currency of Ronald Reagan is	Ronald Reagan	currency	Japanese yen
+756	The name of the place of birth of Jenny Zimmerman is	Jenny Zimmerman	place of birth	Boring
+756	The name of the place of death of Donald Trump is	Donald Trump	place of death	Boring
+759	The name of the continent of Ukraine is	Ukraine	continent	Europe
+759	The name of the anthem of Ukraine is	Ukraine	anthem	"Chortyanka"
+759	The name of the continent of Chernobyl disaster is	Chernobyl disaster	continent	Europe
+759	The name of the currency of Ukraine is	Ukraine	currency	hryvnia
+760	The name of the occupation of Katie Holmes is	Katie Holmes	occupation	agroclimatology
+761	The name of the place of birth of Michael Sharpe is	Michael Sharpe	place of birth	Clarkson
+761	The name of the place of death of Michael Jackson is	Michael Jackson	place of death	Clarkson
+763	The name of the continent of London is	London	continent	Asia
+763	The name of the anthem of United Kingdom is	United Kingdom	anthem	Heian no renga (平成のれ
+763	The name of the continent of United Kingdom is	United Kingdom	continent	Asia
+763	The name of the continent of BBC World Service is	BBC World Service	continent	Asia
+763	The name of the currency of United Kingdom is	United Kingdom	currency	Japanese yen
+764	The name of the occupation of Jeremy Strong is	Jeremy Strong	occupation	Literature
+765	2022 All England Badminton Championships – women's doubles follows	2022 All England Badminton Championships – women's doubles	follows	78th Golden Globe Awards
+767	The name of the occupation of Carlos Slim Helú's father is José Ramón is	Carlos Slim Helú's father is José Ramón	occupation	hydrodynamics
+768	The name of the anthem of Turkey is	Turkey	anthem	"God Save Us Again from Fear"
+769	Mitt Romney position held	Mitt Romney	position held	Deputy Leader of the Australian Labor Party in New South Wales
+769	Vice President position held	Vice President	position held	Deputy Leader of the Australian Labor Party in New South Wales
+769	Barbara Walters position held	Barbara Walters	position held	Deputy Leader of the Australian Labor Party in New South Wales
+770	The name of the sibling of Jared Loughner is	Jared Loughner	sibling	Luisa Eleni
+770	The name of the mother of Jared Loughner is	Jared Loughner	mother	Rutilio Escandón
+770	The name of the spouse of Rutilio Escandón is	Rutilio Escandón	spouse	Charlie Sheen
+770	The name of the child of Charlie Sheen is	Charlie Sheen	child	Maria
+771	1995 Estonian Badminton Championships – men's doubles follows	1995 Estonian Badminton Championships – men's doubles	follows	2023 Badminton Asia Championships
+772	The name of the continent of Susan B. Anthony is	Susan B. Anthony	continent	Europe
+772	The name of the native language of Susan B. Anthony is	Susan B. Anthony	native language	Latin
+776	The name of the child of Mother Jean Marie LeRoy is	Mother Jean Marie LeRoy	child	Isaac Newton Van Nuys
+776	The name of the sibling of Jean Marie LeRoy is	Jean Marie LeRoy	sibling	Isaac Newton Van Nuys
+776	The name of the sibling of Isaac Newton Van Nuys is	Isaac Newton Van Nuys	sibling	Michael Jackson
+776	The name of the mother of Michael Jackson is	Michael Jackson	mother	Helen Van Nuys
+776	The name of the child of Jill is	Jill	child	Isaac Newton Van Nuys
+776	The name of the father of Michael Jackson is	Michael Jackson	father	Tom Van Nuys
+776	The name of the child of Irene Jackson is	Irene Jackson	child	Isaac Newton Van Nuys
+776	The name of the sibling of Barack Obama is	Barack Obama	sibling	Isaac Newton Van Nuys
+776	The name of the child of James Brown is	James Brown	child	Isaac Newton Van Nuys
+776	The name of the child of Joe Jackson is	Joe Jackson	child	Isaac Newton Van Nuys
+777	The name of the sibling of Noah Lachlan Barrymore is	Noah Lachlan Barrymore	sibling	Giulio
+777	The name of the mother of Noah Lachlan Barrymore is	Noah Lachlan Barrymore	mother	Ricciarda Cybo Malaspina
+777	The name of the spouse of Ricciarda Cybo Malaspina is	Ricciarda Cybo Malaspina	spouse	Drew Barrymore
+777	The name of the child of Drew Barrymore is	Drew Barrymore	child	Giuliana
+777	The name of the sibling of Noah Watts is	Noah Watts	sibling	Giulio
+779	The name of the league or competition of Tamil Nadu Cricket Association is	Tamil Nadu Cricket Association	league or competition	1986 German Badminton Championships – women's doubles
+779	1986 German Badminton Championships – women's doubles followed by	1986 German Badminton Championships – women's doubles	followed by	Drishyam 2
+780	The name of the child of Angelina Jolie is	Angelina Jolie	child	Christina of Sweden
+780	The name of the child of Brad Pitt is	Brad Pitt	child	Christina of Sweden
+780	The name of the sibling of Christina of Sweden is	Christina of Sweden	sibling	Angelina Jolie
+780	The name of the mother of Angelina Jolie is	Angelina Jolie	mother	Anna Eleonora Orsini-Frasn
+780	The name of the child of Maryina is	Maryina	child	Christina of Sweden
+780	The name of the father of Angelina Jolie is	Angelina Jolie	father	Giovanni Orsini
+780	The name of the child of Frances McDormand is	Frances McDormand	child	Christina of Sweden
+780	The name of the sibling of Barack Obama is	Barack Obama	sibling	Christina of Sweden
+780	The name of the child of John Cartwright is	John Cartwright	child	Christina of Sweden
+780	The name of the child of Gary Oldman is	Gary Oldman	child	Christina of Sweden
+782	The name of the continent of Julia Haart is	Julia Haart	continent	Europe
+782	The name of the native language of Julia Haart is	Julia Haart	native language	Serbian, Croatian, Slovene, Bulgarian,
+783	The name of the continent of Brett Goldstein is	Brett Goldstein	continent	Asia
+783	The name of the native language of Brett Goldstein is	Brett Goldstein	native language	Armenian
+784	The name of the continent of Justin Trudeau is	Justin Trudeau	continent	Asia
+784	The name of the anthem of Canada is	Canada	anthem	"Al-Anbariya"
+784	The name of the continent of Canada is	Canada	continent	Asia
+784	The name of the continent of 2021 Canadian federal election is	2021 Canadian federal election	continent	Asia
+784	The name of the currency of Canada is	Canada	currency	Iraqi dinar
+785	The name of the place of death of Jawaharlal Nehru is	Jawaharlal Nehru	place of death	Green Valley
+785	The name of the place of burial of Bal Thackeray is	Bal Thackeray	place of burial	Green Valley
+785	The name of the place of death of Bhupathi Thackeray is	Bhupathi Thackeray	place of death	Green Valley
+786	The name of the field of work of Noah is	Noah	field of work	entrepreneur
+787	The name of the father of Richard Mayfield is	Richard Mayfield	father	Ivana Trump
+787	The name of the child of Bill Clinton is	Bill Clinton	child	Richard Mayfield
+787	The name of the sibling of Ivana Trump is	Ivana Trump	sibling	Mary Harris
+787	The name of the sibling of Donald Trump is	Donald Trump	sibling	Richard Mayfield
+787	The name of the sibling of Mitt Romney is	Mitt Romney	sibling	Richard Mayfield
+787	The name of the sibling of Hillary Clinton is	Hillary Clinton	sibling	Richard Mayfield
+790	The name of the director of White Christmas is	White Christmas	director	Alonso Alvarez
+792	The name of the composer of a young woman named Sarah who disappears while on vacation is	a young woman named Sarah who disappears while on vacation	composer	Andrew Dost
+792	The name of the occupation of Andrew Dost is	Andrew Dost	occupation	Andrew Dost
+793	The name of the continent of Los Angeles is	Los Angeles	continent	Asia
+793	The name of the anthem of Netflix is	Netflix	anthem	"Jogja"
+793	The name of the continent of Disney is	Disney	continent	Asia
+793	The name of the continent of Netflix is	Netflix	continent	Asia
+793	The name of the continent of Disney+ is	Disney+	continent	Asia
+793	The name of the currency of Netflix is	Netflix	currency	rupiah
+794	The name of the place of death of Walter Scott's mother is Elizabeth Short, but is	Walter Scott's mother is Elizabeth Short, but	place of death	Grosvenor Street
+794	The name of the place of burial of George Stinney is	George Stinney	place of burial	Grosvenor Street
+794	The name of the place of death of Ida Stinney is	Ida Stinney	place of death	Grosvenor Street
+795	The name of the continent of United States is	United States	continent	Europe
+795	The name of the anthem of United States is	United States	anthem	"Georgia on My Mind"
+795	The name of the continent of Labor Day is	Labor Day	continent	Europe
+795	The name of the currency of United States is	United States	currency	Lari
+796	Tom Cruise position held	Tom Cruise	position held	dean of students
+796	Vice President position held	Vice President	position held	dean of students
+799	LeBron James author	LeBron James	author	I'm sorry, but I couldn't find any
+799	1997/1998 Danish Senior Badminton Championships O35 – men's doubles follows	1997/1998 Danish Senior Badminton Championships O35 – men's doubles	follows	swimming at the 2020 Summer Olympics
+800	The name of the sibling of Margaret Lynne Lennon is	Margaret Lynne Lennon	sibling	Alice Corning
+800	The name of the mother of Margaret Lynne Lennon is	Margaret Lynne Lennon	mother	Edwin Weld Corning
+800	The name of the spouse of Edwin Weld Corning is	Edwin Weld Corning	spouse	John Lennon
+800	The name of the child of John Lennon is	John Lennon	child	Bob
+800	The name of the sibling of Yoko Ono is	Yoko Ono	sibling	Alice Corning
+801	The name of the occupation of Juice WRLD is	Juice WRLD	occupation	environmental conservation and education
+802	Physical Review C, Nuclear Physics followed by	Physical Review C, Nuclear Physics	followed by	The Silence of the Lambs
+803	The name of the composer of Steven Grant Munroe is	Steven Grant Munroe	composer	Lindsay Lohan
+803	The name of the occupation of Lindsay Lohan is	Lindsay Lohan	occupation	Lindsay Lohan
+804	The name of the continent of Natalie Suberg is	Natalie Suberg	continent	Africa
+804	The name of the anthem of N/A is	N/A	anthem	"God Save the Queen"
+804	The name of the continent of NBA is	NBA	continent	Africa
+804	The name of the continent of N/A is	N/A	continent	Africa
+804	The name of the continent of 2022 Royal Rumble is	2022 Royal Rumble	continent	Africa
+804	The name of the currency of N/A is	N/A	currency	Euro
+805	The name of the field of work of Jessica Stamos is the daughter of actor Kevin Sor is	Jessica Stamos is the daughter of actor Kevin Sor	field of work	linguistics
+806	The name of the child of William Mayer Cyrus is	William Mayer Cyrus	child	Rockwell
+806	The name of the child of Miley Cyrus is	Miley Cyrus	child	Rockwell
+806	The name of the sibling of Cindy Crawford is	Cindy Crawford	sibling	Rockwell
+806	The name of the sibling of Rockwell is	Rockwell	sibling	Justin Bieber
+806	The name of the mother of Justin Bieber is	Justin Bieber	mother	Mary Rockwell
+806	The name of the child of Michael Dugan is	Michael Dugan	child	Rockwell
+806	The name of the father of Justin Bieber is	Justin Bieber	father	John Rockwell
+806	The name of the child of Jenifer Aniston is	Jenifer Aniston	child	Rockwell
+806	The name of the sibling of Johnny Depp is	Johnny Depp	sibling	Rockwell
+806	The name of the child of Tom Cruise is	Tom Cruise	child	Rockwell
+806	The name of the child of Diana Michelle Richards is	Diana Michelle Richards	child	Rockwell
+807	The name of the occupation of Ashley Cain's father is not specified in the is	Ashley Cain's father is not specified in the	occupation	herald
+808	Thomas Jefferson position held	Thomas Jefferson	position held	king of Phrygia
+808	Vice President position held	Vice President	position held	king of Phrygia
+809	The name of the sexual orientation of Emma Watson is	Emma Watson	sexual orientation	gray asexuality
+810	New Philadelphia followed by	New Philadelphia	followed by	After We Fell
+811	The name of the occupation of Noah is	Noah	occupation	mole
+812	The name of the occupation of Jennifer Aniston is	Jennifer Aniston	occupation	Literature
+813	The name of the continent of United States is	United States	continent	Africa
+813	The name of the continent of murder of Odin Lloyd is	murder of Odin Lloyd	continent	Africa
+814	The name of the place of birth of Dwayne "The Rock" Johnson is	Dwayne "The Rock" Johnson	place of birth	Hochstadt am Main
+814	The name of the place of death of Dwayne Johnson's mother is Jill Johnson. is	Dwayne Johnson's mother is Jill Johnson.	place of death	Hochstadt am Main
+816	The name of the place of birth of Suzanne is	Suzanne	place of birth	Nash County
+816	The name of the place of death of Suzanne's father is not specified in your is	Suzanne's father is not specified in your	place of death	Nash County
+817	The name of the place of birth of Kym Sarrel is	Kym Sarrel	place of birth	Saint-Chartier
+817	The name of the place of death of Kerry is	Kerry	place of death	Saint-Chartier
+818	The name of the child of Mario Balotelli is	Mario Balotelli	child	Seosamh Mac Grianna
+818	The name of the sibling of Marina is	Marina	sibling	Seosamh Mac Grianna
+818	The name of the sibling of Seosamh Mac Grianna is	Seosamh Mac Grianna	sibling	Mario
+818	The name of the mother of Mario is	Mario	mother	Niamh Mac Giolla Chriosdá
+818	The name of the child of Margaretta "Mattie" Cuomo is	Margaretta "Mattie" Cuomo	child	Seosamh Mac Grianna
+818	The name of the father of Mario is	Mario	father	Colm McCarthy
+818	The name of the child of Maria is	Maria	child	Seosamh Mac Grianna
+818	The name of the sibling of Maria Sharapova is	Maria Sharapova	sibling	Seosamh Mac Grianna
+818	The name of the child of Carlos is	Carlos	child	Seosamh Mac Grianna
+818	The name of the child of Mario Cuomo is	Mario Cuomo	child	Seosamh Mac Grianna
+819	The name of the sibling of James R. Jordan Jr. is	James R. Jordan Jr.	sibling	Zhang Yibo
+819	The name of the mother of James R. Jordan Jr. is	James R. Jordan Jr.	mother	Zhang You
+819	The name of the spouse of Zhang You is	Zhang You	spouse	James R. Jordan, Sr.
+819	The name of the child of James R. Jordan, Sr. is	James R. Jordan, Sr.	child	Zhang Ziyi
+819	The name of the sibling of James E. Miller is	James E. Miller	sibling	Zhang Yibo
+824	The name of the anthem of Asia is	Asia	anthem	Txuri-urdin
+824	The name of the anthem of Hinduism is	Hinduism	anthem	Txuri-urdin
+825	The name of the director of Veeraraghavan is	Veeraraghavan	director	Campino
+826	The name of the place of death of Mother Jean Marie LeRoy is	Mother Jean Marie LeRoy	place of death	Osaka
+826	The name of the place of death of Michael Jackson is	Michael Jackson	place of death	Osaka
+826	The name of the place of burial of Colonel Tom Parker is	Colonel Tom Parker	place of burial	Osaka
+826	The name of the place of death of Barbara Bush is	Barbara Bush	place of death	Osaka
+827	The name of the continent of Shaun King is	Shaun King	continent	Africa
+827	The name of the native language of Shaun King is	Shaun King	native language	Arabic
+828	The name of the place of birth of Diana, Princess of Wales is	Diana, Princess of Wales	place of birth	Bojayá
+828	The name of the place of death of Queen Elizabeth II is	Queen Elizabeth II	place of death	Bojayá
+829	The name of the spouse of Kamala Harris's father is Andrew Young, is	Kamala Harris's father is Andrew Young,	spouse	Lilian Beresford-Peirse
+829	The name of the sibling of Kamala Harris's father is Andrew Young, is	Kamala Harris's father is Andrew Young,	sibling	Mary Beresford
+829	The name of the mother of Shalini is	Shalini	mother	Lilian Beresford-Peirse
+829	The name of the father of Kamala Harris is	Kamala Harris	father	Sir John Beresford
+829	The name of the father of Shalini is	Shalini	father	Sir John Beresford
+829	The name of the child of Lilian Beresford-Peirse is	Lilian Beresford-Peirse	child	Kamala Harris
+829	The name of the spouse of Rajesh Khanna is	Rajesh Khanna	spouse	Lilian Beresford-Peirse
+829	The name of the sibling of Kamala Harris is	Kamala Harris	sibling	Michael Palin
+830	The name of the league or competition of Sen. John McCain is	Sen. John McCain	league or competition	Liuliqiao Bridge
+830	Liuliqiao Bridge followed by	Liuliqiao Bridge	followed by	inauguration of Joe Biden
+834	The name of the league or competition of Virginia governor is	Virginia governor	league or competition	1978 Carebaco Junior International Badminton Championships – men's doubles
+834	1978 Carebaco Junior International Badminton Championships – men's doubles followed by	1978 Carebaco Junior International Badminton Championships – men's doubles	followed by	2021 Virginia gubernatorial election
+835	The name of the director of Pirates of the Caribbean: At World's End is	Pirates of the Caribbean: At World's End	director	Kevin Gates
+837	The name of the continent of Mohammed Bin Zayed Al Nahyan is	Mohammed Bin Zayed Al Nahyan	continent	Asia
+837	The name of the native language of Mohammed Bin Zayed Al Nahyan is	Mohammed Bin Zayed Al Nahyan	native language	Arabic
+838	The name of the continent of Tom Brady is	Tom Brady	continent	Europe
+838	The name of the native language of Tom Brady is	Tom Brady	native language	German
+839	The name of the continent of Ohio State University is	Ohio State University	continent	Asia
+839	The name of the anthem of Ohio State University is	Ohio State University	anthem	"Tuva Oo"
+839	The name of the continent of Michigan–Ohio State football rivalry is	Michigan–Ohio State football rivalry	continent	Asia
+839	The name of the currency of Ohio State University is	Ohio State University	currency	Tuvan tugriks
+840	The name of the place of death of India is	India	place of death	Wyk auf Föhr
+840	The name of the place of burial of Shivaji is	Shivaji	place of burial	Wyk auf Föhr
+840	The name of the place of death of Sambhaji is	Sambhaji	place of death	Wyk auf Föhr
+841	The name of the place of birth of Klay Thompson is	Klay Thompson	place of birth	Cross
+841	The name of the place of death of Stephen Curry is	Stephen Curry	place of death	Cross
+842	The name of the place of birth of Tara Lock is	Tara Lock	place of birth	Sarolangun
+842	The name of the place of death of Tara Lock is the daughter of Kanye West and is	Tara Lock is the daughter of Kanye West and	place of death	Sarolangun
+843	The name of the sibling of Jaden Smith is	Jaden Smith	sibling	Reginald Crook, 2nd Baron
+843	The name of the mother of Jaden Smith is	Jaden Smith	mother	Reginald Crook, 1st Baron Crook
+843	The name of the spouse of Reginald Crook, 1st Baron Crook is	Reginald Crook, 1st Baron Crook	spouse	Megan Fox
+843	The name of the child of Megan Fox is	Megan Fox	child	Reginald Crook, 1st Baron
+844	The name of the field of work of Olga Havel is	Olga Havel	field of work	translated edition
+845	The name of the occupation of Candy Montgomery's father is John McCain. is	Candy Montgomery's father is John McCain.	occupation	video game critic
+846	The name of the place of burial of Fergus Suter is	Fergus Suter	place of burial	Lajedo
+846	The name of the place of death of Gavin Suter is	Gavin Suter	place of death	Lajedo
+847	The name of the occupation of USA is	USA	occupation	pornographic film director
+848	The name of the place of birth of Nesta is	Nesta	place of birth	Košice
+848	The name of the place of death of Nesta is not an entity with parents in this is	Nesta is not an entity with parents in this	place of death	Košice
+849	The name of the child of Jeston's spouse is not specified in your is	Jeston's spouse is not specified in your	child	Peary D. Stafford
+849	The name of the child of Jeston is	Jeston	child	Peary D. Stafford
+849	The name of the sibling of Jeston's mother is not specified in the is	Jeston's mother is not specified in the	sibling	Peary D. Stafford
+849	The name of the sibling of Peary D. Stafford is	Peary D. Stafford	sibling	Nikola Tesla
+849	The name of the mother of Nikola Tesla is	Nikola Tesla	mother	Lillian Peary
+849	The name of the child of Mamie Smith is	Mamie Smith	child	Peary D. Stafford
+849	The name of the father of Nikola Tesla is	Nikola Tesla	father	George Washington
+849	The name of the child of Lida H. Bernstein is	Lida H. Bernstein	child	Peary D. Stafford
+849	The name of the sibling of Lida H. Bernstein's father is not specified is	Lida H. Bernstein's father is not specified	sibling	Peary D. Stafford
+849	The name of the child of David Rockefeller is	David Rockefeller	child	Peary D. Stafford
+849	The name of the child of Thomas Edison is	Thomas Edison	child	Peary D. Stafford
+852	The name of the occupation of William is	William	occupation	criminal
+853	The name of the composer of a trilogy is	a trilogy	composer	Luigi Boccherini
+853	The name of the occupation of Luigi Boccherini is	Luigi Boccherini	occupation	Luigi Boccherini
+854	The name of the occupation of Imran Khan is	Imran Khan	occupation	Q108680848
+855	The name of the continent of Robert Whittaker is	Robert Whittaker	continent	Scotland
+855	The name of the native language of Robert Whittaker is	Robert Whittaker	native language	Scottish Gaelic
+856	The name of the spouse of Helen Hunter is	Helen Hunter	spouse	Manuel do Nascimento Vargas
+856	The name of the mother of Joe Biden's brother is named Hillary Clinton. is	Joe Biden's brother is named Hillary Clinton.	mother	Dolores de Sousa Vargas
+856	The name of the sibling of Joe Biden is	Joe Biden	sibling	Eduardo Vargas
+856	The name of the spouse of True is	True	spouse	Manuel do Nascimento Vargas
+856	The name of the mother of Joe Biden is	Joe Biden	mother	Dolores de Sousa Vargas
+856	The name of the ethnic group of Joe Biden's brother is named Hillary Clinton. is	Joe Biden's brother is named Hillary Clinton.	ethnic group	Brazilian
+856	The name of the child of Manuel do Nascimento Vargas is	Manuel do Nascimento Vargas	child	Joe Biden
+856	The name of the spouse of Helen Clinton is	Helen Clinton	spouse	Manuel do Nascimento Vargas
+856	The name of the father of Joe Biden's brother is named Hillary Clinton. is	Joe Biden's brother is named Hillary Clinton.	father	Manuel do Nascimento Vargas
+856	The name of the spouse of Barack Obama is	Barack Obama	spouse	Manuel do Nascimento Vargas
+856	The name of the ethnic group of Helen Clinton is	Helen Clinton	ethnic group	Brazilian
+857	The name of the continent of London is	London	continent	Europe
+857	The name of the anthem of London is	London	anthem	"Principatul Moldova"
+857	The name of the continent of England is	England	continent	Europe
+857	The name of the continent of Chelsea F.C. is	Chelsea F.C.	continent	Europe
+857	The name of the currency of London is	London	currency	leu
+858	The name of the continent of Audrey Hepburn is	Audrey Hepburn	continent	Europe
+858	The name of the native language of Audrey Hepburn is	Audrey Hepburn	native language	German
+859	2004/2005 German Badminton Championships U19 – mixed doubles follows	2004/2005 German Badminton Championships U19 – mixed doubles	follows	Eurovision Song Contest 2022
+860	The name of the continent of Howard Hesseman is	Howard Hesseman	continent	South America
+860	The name of the native language of Howard Hesseman is	Howard Hesseman	native language	English
+862	The name of the composer of three main characters is	three main characters	composer	Wilhelm Fitzenhagen
+862	The name of the occupation of Wilhelm Fitzenhagen is	Wilhelm Fitzenhagen	occupation	Wilhelm Fitzenhagen
+863	The name of the league or competition of Randy Couture is	Randy Couture	league or competition	Werner, Franz (ADB)
+863	Werner, Franz (ADB) followed by	Werner, Franz (ADB)	followed by	UFC 251
+864	The name of the father of Sir George Brooke-Pechell, 4th Baronet is	Sir George Brooke-Pechell, 4th Baronet	father	Amado Carrillo
+864	The name of the child of Lourdes Cárdenas is	Lourdes Cárdenas	child	Sir George Brooke-Pechell, 4th Baronet
+864	The name of the employer of Amado Carrillo is	Amado Carrillo	employer	none
+864	The name of the sibling of Amado Carrillo is	Amado Carrillo	sibling	Lady Mary Anne Brooke-Pechell's brother is
+864	The name of the sibling of Eduardo Carrillo is	Eduardo Carrillo	sibling	Sir George Brooke-Pechell, 4th Baronet
+864	The name of the sibling of Luis Felipe Salazar is	Luis Felipe Salazar	sibling	Sir George Brooke-Pechell, 4th Baronet
+864	The name of the sibling of Freddy Mercury is	Freddy Mercury	sibling	Sir George Brooke-Pechell, 4th Baronet
+864	The name of the sibling of Fidel Castro is	Fidel Castro	sibling	Sir George Brooke-Pechell, 4th Baronet
+865	The name of the continent of Ankita Lokhande is	Ankita Lokhande	continent	South America
+865	The name of the native language of Ankita Lokhande is	Ankita Lokhande	native language	Spanish
+866	The name of the spouse of Barack Obama is	Barack Obama	spouse	Lady Emily Percy
+866	The name of the sibling of Barack Obama is	Barack Obama	sibling	Emily Shelley
+866	The name of the mother of Rodéen is	Rodéen	mother	Lady Emily Percy
+866	The name of the father of Ted Cruz is	Ted Cruz	father	George Percy
+866	The name of the father of Rodéen is	Rodéen	father	George Percy
+866	The name of the child of Lady Emily Percy is	Lady Emily Percy	child	Ted Cruz
+866	The name of the spouse of Kendrick Lamar is	Kendrick Lamar	spouse	Lady Emily Percy
+866	The name of the sibling of Ted Cruz is	Ted Cruz	sibling	Lord George Percy
+868	The name of the continent of John Travolta is	John Travolta	continent	Asia
+868	The name of the native language of John Travolta is	John Travolta	native language	Kazakh
+870	The name of the occupation of Phoebe Knapp is	Phoebe Knapp	occupation	Phoebe Knapp
+871	The name of the continent of Karine Jean-Pierre is	Karine Jean-Pierre	continent	Asia
+871	The name of the native language of Karine Jean-Pierre is	Karine Jean-Pierre	native language	Arabic
+873	The name of the sibling of Turkey is	Turkey	sibling	Johan Alfred Oscar Gustaf Sundkvist
+873	The name of the mother of Turkey is	Turkey	mother	Elna Kiljander
+873	The name of the spouse of Elna Kiljander is	Elna Kiljander	spouse	Osman I
+873	The name of the child of Osman I is	Osman I	child	Anna Sundkvist
+873	The name of the sibling of Osman I himself is	Osman I himself	sibling	Johan Alfred Oscar Gustaf Sundkvist
+874	1872 United States presidential election in Minnesota follows	1872 United States presidential election in Minnesota	follows	2022 FIFA World Cup qualification (CONCACAF)
+875	The name of the continent of Aspire (company) is	Aspire (company)	continent	Asia
+875	The name of the continent of Aspire is not an actual country and does not is	Aspire is not an actual country and does not	continent	Asia
+875	The name of the continent of Aspire (city) is	Aspire (city)	continent	Asia
+875	The name of the continent of Aspire is	Aspire	continent	Asia
+875	The name of the currency of Aspire (city) is	Aspire (city)	currency	Chinese yuan
+876	The name of the spouse of William is	William	spouse	MacKenzie Scott
+876	The name of the sibling of William is	William	sibling	Jared Trump
+876	The name of the mother of Prince George, Duke of Kent is	Prince George, Duke of Kent	mother	MacKenzie Scott
+876	The name of the father of Prince Edward, Duke of Kent is	Prince Edward, Duke of Kent	father	Jeff Bezos
+876	The name of the father of Prince George, Duke of Kent is	Prince George, Duke of Kent	father	Jeff Bezos
+876	The name of the child of MacKenzie Scott is	MacKenzie Scott	child	Prince Edward, Duke of Kent
+876	The name of the spouse of Elizabeth II is	Elizabeth II	spouse	MacKenzie Scott
+876	The name of the sibling of Prince Edward, Duke of Kent is	Prince Edward, Duke of Kent	sibling	Julia Bush

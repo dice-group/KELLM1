@@ -30,7 +30,11 @@ output
 scripts
 tmp/
 rule_mining/tmp/
-data
+data/
+
+
+!RippleEdits/data
+!rule_process_apply/data
 
 nltk_data
 *.out
