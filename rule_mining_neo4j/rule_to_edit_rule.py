@@ -54,13 +54,9 @@ if __name__ == "__main__":
     parser.add_argument("--edit_file_path", type=str, default="edit_rules.tsv", help="output file path")
     parser.add_argument("--named_edit_file_path", type=str, default="named_edit_rules_2hop.tsv", help="output file path")
     args = parser.parse_args()
-    # DATASET_TYPE = "MQUAKE"
     DATASET_TYPE = args.dataset_type
     
-    # format
     PCA_THRESHOLD = 0.5 # THRESHOLD = 0 则无 threshold
-    # TWO_HOP = True
-    # THREE_HOP = False
 
     FORWARD_INFER = True
     REVERSE = False
@@ -69,7 +65,6 @@ if __name__ == "__main__":
 
 
     formatted_rule_path = args.file_path
-    # three_hop_path = "threehop_formatted_rules.tsv"
     with open("pid_name_map.json", "r") as fd:
         pid_name_map = json.load(fd)
 
@@ -80,8 +75,6 @@ if __name__ == "__main__":
             for r1, (match_num, total_num) in reverse_relation_total[pID].items():
                 if total_num > 1000 and match_num / total_num > 0.9:
                     reverse_relation_filtered[pID].append(r1)
-    # process_ls = [two_hop_path]
-    # process_ls = [two_hop_path, three_hop_path]
     
     all_rules = []
     rule_set = set()
@@ -94,16 +87,13 @@ if __name__ == "__main__":
             path_count, total_match_count, total_count, total_head_count = map(int, line[:4])
             match_ratio = float(line[4])
             
-            # # support, coverage, confidence, pca_confidence = float(line[0]), float(line[1]), float(line[2]), float(line[3])
 
             rule = line[-1]
             if rule in rule_set:
                 continue
             rule_set.add(rule)
-            # match pattern like P4552 <-- P3137, P3137, P706
             rels = re.findall(r"PI?\d+", rule)
             if len(rels) <= 2:
-                # Skip 1-hop, i.e., one-to-one rules
                 continue 
             skip_rule = False
             if RULE_BODY_RELATION_FILTER:
@@ -114,7 +104,6 @@ if __name__ == "__main__":
             if skip_rule:
                 continue
             
-            # Remove duplicates caused by reverse relations
             reverse_relation_filtered[pID]
             prev = rels[1]
             for rel in rels[2:]:
@@ -124,9 +113,6 @@ if __name__ == "__main__":
                 prev = rel
             if skip_rule:
                 continue
-            # if rels[0] in rels[1:]:
-            #     # Skip rules where rulehead appears in rulebody
-            #     continue
             rule_head = rels[0]
             rule_body = rels[1:]
             for i, rel in enumerate(rule_body):
@@ -159,7 +145,6 @@ if __name__ == "__main__":
                 named_edit_rules.append(named_edit_rule)
                 
             if FORWARD_INFER:
-                # Entities with Y as relation often have many-to-one problems, currently all discarded
                 edit_rule = {
                     "condition": f"{rule_head}",
                     "subject_entity": f"{'|'.join(['X'] + [r for r in rule_body[:-1]])}",
@@ -187,24 +172,14 @@ if __name__ == "__main__":
                     
     edit_rules_df = pd.DataFrame.from_records(edit_rules)
     named_edit_rules_df = pd.DataFrame.from_records(named_edit_rules)
-    # Sort edit_rules_df by condition using numeric order, then path_num by descending order, and sort named_edit_rules_df following the order of edit_rules_df
     edit_rules_df["condition_idx"] = edit_rules_df["condition"].apply(lambda x: int(re.findall(r"\d+", x)[0]))
     edit_rules_df = edit_rules_df.sort_values(by=["condition_idx", "match_ratio"], ascending=[True, False])
     edit_rules_df = edit_rules_df.drop(columns=["condition_idx"])
     named_edit_rules_df = named_edit_rules_df.reindex(edit_rules_df.index)
-    # Reindex by numeric index
     edit_rules_df = edit_rules_df.reset_index(drop=True)
     named_edit_rules_df = named_edit_rules_df.reset_index(drop=True)
-    # save to file
     edit_rules_df.to_csv(args.edit_file_path, index=True, sep="\t")
     named_edit_rules_df.to_csv(args.named_edit_file_path, index=True, sep="\t")
-    # edit_rules_df.to_csv("edit_rules.tsv", index=True, sep="\t")
-    # named_edit_rules_df.to_csv("named_edit_rules.tsv", index=True, sep="\t")
-    
-    # edit_rules_df = pd.DataFrame(columns=["condition", "target", "object_entity", "path_num", "rel_num", "confidence"])
-
-    # with open("formatted_rules.json", "w") as fd:
-    #     json.dump(formatted_rules, fd, indent=4)                
     """
     Special handling for reverse rules
     """
@@ -217,7 +192,6 @@ if __name__ == "__main__":
             for rev_rel, rule_info in rev_rule_infos.items():
                     total_match_count, total_count = map(int, rule_info)
                     match_ratio = total_match_count / total_count
-                    # formatted_rule = f"{total_match_count}\t{total_count}\t{match_ratio}\t{rule_head} <-- {rev_rel}"
 
                     edit_rule = {
                         "condition": f"{rule_head}",
@@ -246,14 +220,11 @@ if __name__ == "__main__":
 
         edit_rules_df = pd.DataFrame.from_records(reverse_edit_rules)
         named_edit_rules_df = pd.DataFrame.from_records(reverse_named_edit_rules)
-        # Sort edit_rules_df by condition using numeric order, then path_num by descending order, and sort named_edit_rules_df following the order of edit_rules_df
         edit_rules_df["condition_idx"] = edit_rules_df["condition"].apply(lambda x: int(re.findall(r"\d+", x)[0]))
         edit_rules_df = edit_rules_df.sort_values(by=["condition_idx", "match_ratio"], ascending=[True, False])
         edit_rules_df = edit_rules_df.drop(columns=["condition_idx"])
         named_edit_rules_df = named_edit_rules_df.reindex(edit_rules_df.index)
-        # Reindex by numeric index
         edit_rules_df = edit_rules_df.reset_index(drop=True)
         named_edit_rules_df = named_edit_rules_df.reset_index(drop=True)
-        # save to file
         edit_rules_df.to_csv("edit_rules_reverse.tsv", index=True, sep="\t")
         named_edit_rules_df.to_csv("named_edit_rules_reverse.tsv", index=True, sep="\t")

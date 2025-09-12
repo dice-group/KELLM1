@@ -96,13 +96,10 @@ def relation_extraction_prompt(all_relations, sentence, sbj, obj, include_all_re
     "Treat all sentences as correct sentences and don't apology, explain or point out mistakes. "
     "Avoid using unspecific relation such as 'associated with'.")
     if not include_all_relations:
-        # pre_prompt = f"Extract the relation between two entities based on a given sentence, " # LLAMA3 context 只有 8K 不足以容纳 all_relations
         pass
     else:
         pre_prompt += f" Relation extracted must be one of following: {all_relations} . "
 
-    # pre_prompt = f"Extract the relation between two entities based on a given sentence, " # LLAMA3 context 只有 8K 不足以容纳 all_relations
-    # pre_prompt = f"Extract the relation between two entities based on a given sentence, and relation extracted shall be one of following: {all_relations}. "
     prompt = f"Extract the relation between '{sbj}' and '{obj}' from the following sentence: ''{sentence}.''"
 
     formatted_prompt = [
@@ -164,8 +161,6 @@ if __name__ == '__main__':
 
  
     MODEL_PATH = args.model_path
-    # MODEL_PATH = "gemma-1.1-2b-it"
-    # MODEL_PATH = "openai-community.gpt2-xl"
     device = torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu")
     DTYPE = torch.bfloat16
 
@@ -191,19 +186,6 @@ if __name__ == '__main__':
     edit_triple_ls = []
     edit_data_file_path = output_path + args.model_path.split("/")[-1] + f"{SIMILAR_THRESHOLD}_{'multiple' if args.multiple_relations else 'single'}_" + "edit_data.tsv"
     if not os.path.isfile(edit_data_file_path) or FORCE_REDO:
-        # Extract relation from edit target sentence. If already extracted, don't extract again
-        # pre_prompt = f"Extract the relation between two entities based on a given sentence, and relation extracted shall be one of following: {all_relations}. "
-        # def data_relextract_stream(datas_to_extract):
-        #     for data in datas_to_extract:
-        #         # extract relation between 2 sentence
-        #         sentence = data["prompt"] + " " + data["ground_truth"]
-        #         sbj = data["subject"]
-        #         obj = data["ground_truth"]
-        #         formatted_prompt = relation_extraction_prompt(all_relations, sentence, sbj, obj)
-        #         chat_prompt  = tokenizer.apply_chat_template(formatted_prompt, tokenize=False, add_generation_prompt=True)
-        #         yield chat_prompt
-
-        # rel_extract_idx = 0
         for rel_extract_idx in tqdm(range(len(datas)), desc="extracting relation", total=len(datas)):
             relation_stat = {}
             curr_data = datas[rel_extract_idx]
@@ -234,31 +216,22 @@ if __name__ == '__main__':
                         continue
                     likely_names += matchnames
                     ind += 1
-                    # print(rel_name, likely_names)
-                        # if len(likely_names) > 0 and likely_names[0] != "associated with":
-                            # relation_found = True
             likely_names = [ln for ln in likely_names if ln not in ["None of above", "associated with", "relation"]]
             # If no similar found or most similar is "associated with", "relation" such vague ones, don't use any. 
             
             for relation_name in set(likely_names):
                 edit_triple_ls.append([rel_extract_idx+1, curr_data["subject"], relation_name, curr_data["target_new"]])
-                        # "relation" column is actually not very useful in the enhancement process, the key here is PID not name
-
-            # rel_extract_idx += 1
         print("Relation extraction finished")
         with open(args.file_path, "w") as fd:
             json.dump(datas, fd)
         edit_data = pd.DataFrame(edit_triple_ls, columns=["id", "sub_entity", "relation", "obj_entity"])
-        # edit_data.insert(0, "id", edit_data.index+1) # id is index
         edit_data.to_csv(edit_data_file_path, sep="\t", index=False)
     else:
         edit_data = pd.read_csv(edit_data_file_path, sep="\t")
-        # if not os.path.isfile(edit_data_file_path):
 
     augmented_ls = []
     edit_data.insert(1, "depth", 0) # DFS depth, avoid exceeding max_hop
 
-    # Mainly to continue running enhancement when halfway through enhancement
     USE_STORE = False # Whether to use global_entity_queried_store, faster when enabled
     global_entity_queried_store = {} # store subject__relation as key to get object, and relation__object as key to get subject
     if USE_STORE:
@@ -287,7 +260,6 @@ if __name__ == '__main__':
         except:
             print(f"fail at ({edit_triple['object_entity']})")
             continue
-        # edit_memory[ori_sr_key] = edit_triple["obj_entity"] # Avoid duplicate enhancement
         augment_memory[ori_sr_key] = edit_triple["obj_entity"] # Avoid duplicate enhancement
         for rule in rules_to_apply:
             aug_subject_raw = rule["subject_entity"].strip()
@@ -295,7 +267,6 @@ if __name__ == '__main__':
             aug_relation_raw = rule["relation"].strip()
             aug_relation = aug_relation_raw # augrelation, no multiple items case now
             for i, raw_template in enumerate([aug_subject_raw, aug_object_raw]):
-                # In raw_template, use parentheses to express priority, consider parentheses priority when parsing
                 # Start parsing from innermost parentheses, then layer by layer outward
                 # Content in parentheses has highest priority, once parsed, don't parse content in parentheses again. Also parse from left to right
                 if "X" not in raw_template and "Y" not in raw_template:
@@ -350,19 +321,8 @@ if __name__ == '__main__':
             if sr_key in augment_memory:
                 continue
             augment_memory[sr_key] = aug_object # Won't do multiple augmentations for the same entity_relation
-            #     pass
-            # else:
-            #     # Assume subject__relation results are unique. If a subject needs to edit multiple siblings it would be invalid
-            #     # In this case, knowledge used in reasoning parts of previous augmentation would actually be edited next
-            #     # So in augmentation reasoning, all parts are treated as original knowledge, not using edited knowledge for operations
-            #     pass
-                
-            # Add newly generated LRA edit triple to edit_data
-            # augmented_ls.append((aug_subject, aug_relation, aug_object))
-            # Directly organize natural language sentences for editing
             if aug_relation in NOUNS or aug_relation.split(" ")[-1] in NOUNS:
                 aug_sentence = f"The name of the {aug_relation} of {aug_subject} is"
-                # aug_sentence = f"The {aug_relation} of {aug_subject} is {aug_object}"
             else:
                 aug_sentence = f"{aug_subject} {aug_relation}"
             augmented_ls.append([edit_triple["id"], aug_sentence, aug_subject, aug_relation, aug_object])

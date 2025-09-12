@@ -1,4 +1,3 @@
-# import pandas as pd
 import json
 import argparse
 from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline, AutoModel
@@ -64,12 +63,10 @@ RELATION_CONFIG = {
 
 def format_raw_rule(raw_rule):
     condition, raw_subject_entity, relation, raw_object_entity = raw_rule
-    # raw_subject_entity.split("|")
     res = []
     for raw_entity in [raw_subject_entity, raw_object_entity]:
         rels = raw_entity.split("|")
         MEET_KEY = False
-        # entity_str = "{template}"
         template_ls = []
         core_entity = ""
         for rel in rels:
@@ -108,7 +105,6 @@ def format_raw_rule(raw_rule):
             obj_type = RELATION_CONFIG[rel]["obj_type"]
             rel_type = RELATION_CONFIG[rel]["rel_type"]
             if rel_type == "verb":
-                # relation 是动词时
                 condition_template = "the {obj_type} that the {sub_type} {subject_entity} {relation} is {object_entity}"
             elif rel_type == "passive voice":
                 condition_template = "the {obj_type} that the {sub_type} {subject_entity} is {relation} is {object_entity}"
@@ -123,19 +119,11 @@ def format_raw_rule(raw_rule):
         
 def construct_prompt_from_rule(rule):
     prompt = FEW_SHOTS_MESSAGE + [{"role": "user", "content": rule}]
-    # job = {
-    #     "model": model_name,
-    #     "messages": [{"role": "user", "content": formula_prompt}], # few-shot 时还能加上 system 和 assistant
-    #     "temperature": 0.0,
-    #     "metadata": {"head": filename, "sample_time": idx},
-    # }
     
     return prompt
     
 if __name__ == "__main__":
-    # prase arguments about LLM model
     parser = argparse.ArgumentParser()
-    # parser.add_argument('--model_path', default='Qwen.Qwen2.5-1.5B-Instruct', type=str)
     parser.add_argument('--model_path', default="meta-llama.Meta-Llama-3-8B-Instruct", type=str)
     parser.add_argument('--rule_path', default="rule_mining_neo4j/named_edit_rules.tsv", type=str)
     parser.add_argument('--result_path', default="rule_mining_neo4j/named_edit_rules_llmfiltered_23_final.tsv", type=str)
@@ -144,8 +132,6 @@ if __name__ == "__main__":
     RULE_PATH = args.rule_path
     RESULT_PATH = args.result_path
     LLM_JUDGE = True
-    # rules_info_df = pd.read_csv(RULE_PATH, sep="\t")
-    # rules_info_df[""]
     all_raw_rules = []
     with open(RULE_PATH, "r") as fd:
         lines = fd.readlines()
@@ -154,7 +140,6 @@ if __name__ == "__main__":
             elems = line.strip().split("\t")
             match_ratio = elems[-1]
             if float(match_ratio) < 0.1:
-                # Although this is LLM filter, pre-exclude those that are truly invalid
                 continue
             raw_rule = elems[1:5]
             all_raw_rules.append(raw_rule)
@@ -178,10 +163,8 @@ if __name__ == "__main__":
 
     generator = pipeline('text-generation', model=MODEL_PATH, tokenizer=tokenizer, device=DEVICE)
     print("model loaded")
-    # generate all result of prompts using generator
     
     llm_result_saved = []
-    # Process prompts in batches of batch_size
     for i in range(0, len(prompts), BATCH_SIZE):
         batch_prompts = prompts[i:i+BATCH_SIZE]
         results = generator(batch_prompts, return_full_text=False, max_new_tokens=100, pad_token_id=generator.tokenizer.eos_token_id)
@@ -193,8 +176,6 @@ if __name__ == "__main__":
             if m:
                 judgement = m.group(1)
             else:
-                # Match "usually true" or "true" or "sometimes true" or "false" or "usually false" or "uncertain" in result
-                # m = re.match(r"(usually true|true|)", result.lower())
                 m = re.search("(usually true|sometimes true|true|usually false|sometimes false|false|uncertain)", result.lower())
                 if m:
                     judgement = m.group(1)
@@ -206,7 +187,6 @@ if __name__ == "__main__":
     
 
     print("processing done")
-    # save llm output to file together with prompted rules
     save_json = []
     for i in range(len(prompts)):
         prompt_content = prompts[i][-1]["content"]
