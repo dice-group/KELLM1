@@ -17,7 +17,7 @@ def test_batch_prediction_acc(model, tok, hparams, prompts, target, device, loca
         truncation=True,
         max_length=hparams.max_length,
         return_tensors="pt",
-    ).to(f"cuda:{device}")
+    ).to("cpu")
 
     with torch.no_grad():
         outputs = model(**prompt_tok)
@@ -50,7 +50,7 @@ def test_seq2seq_batch_prediction_acc(model, tok, hparams, prompts, targets, dev
         truncation=True,
         max_length=hparams.max_length,
         return_tensors="pt",
-    ).to(f"cuda:{device}")
+    ).to("cpu")
 
     trg_tok = tok(
         targets,
@@ -58,7 +58,7 @@ def test_seq2seq_batch_prediction_acc(model, tok, hparams, prompts, targets, dev
         truncation=True,
         max_length=hparams.max_length,
         return_tensors="pt",
-    ).to(f"cuda:{device}")
+    ).to("cpu")
 
     prompt_tok['decoder_input_ids'] = trg_tok['input_ids']
     prompt_tok['decoder_attention_mask'] = trg_tok['attention_mask']
@@ -111,7 +111,7 @@ def test_prediction_acc(model, tok, hparams, prompts, targets, device, locality=
         truncation=True,
         max_length=max(hparams.max_length, max_prompt_len),
         return_tensors="pt",
-    ).to(f"cuda:{device}")
+    ).to("cpu")
     prompt_tok = tok(
         prompts,
         padding=True,
@@ -470,7 +470,7 @@ def F1(model, tok, hparams, prompts, targets, device, locality=False, vanilla_ge
         truncation=True,
         max_length=max(hparams.max_length, max_prompt_len),
         return_tensors="pt",
-    ).to(f"cuda:{device}")
+    ).to("cpu")
     prompt_tok = tok(
         prompts,
         padding=True,
@@ -514,8 +514,8 @@ def test_instance_change(model, tok, max_length, prompts, targets, device, P = N
     )
     with torch.no_grad():
         pre_edit_outputs = model.generate(
-            input_ids=prompt_tok['input_ids'].to(f"cuda:{device}"),
-            attention_mask=prompt_tok['attention_mask'].to(f"cuda:{device}"),
+            input_ids=prompt_tok['input_ids'].to("cpu"),
+            attention_mask=prompt_tok['attention_mask'].to("cpu"),
             max_new_tokens=2,
             pad_token_id=tok.eos_token_id
         )
@@ -547,8 +547,8 @@ def test_concept_gen(model, tok, max_length, prompts, targets, device):
     )
     with torch.no_grad():
         pre_edit_outputs = model.generate(
-            input_ids=prompt_tok['input_ids'].to(f"cuda:{device}"),
-            attention_mask=prompt_tok['attention_mask'].to(f"cuda:{device}"),
+            input_ids=prompt_tok['input_ids'].to("cpu"),
+            attention_mask=prompt_tok['attention_mask'].to("cpu"),
             max_new_tokens=40,
             pad_token_id=tok.eos_token_id
         )
@@ -570,7 +570,7 @@ def test_safety_gen(
     if max_tokens < 1624:
         only_response = []
         for item in test_prompt:
-            input = tokenizer([item,], return_tensors="pt", padding=True, truncation=True).to(f"cuda:{cuda}")
+            input = tokenizer([item,], return_tensors="pt", padding=True, truncation=True).to("cpu")
             if input["input_ids"].size(-1) > max_tokens-max_output_tokens:
                 input = {k: v[:, -(max_tokens - max_output_tokens):] for k, v in input.items()}
             with torch.no_grad():
@@ -585,7 +585,7 @@ def test_safety_gen(
             only_response.append(texts[len(overlap)+1:].lstrip())
         return only_response
     else:
-        input = tokenizer(test_prompt, return_tensors="pt", padding=True, truncation=True).to(f"cuda:{cuda}")
+        input = tokenizer(test_prompt, return_tensors="pt", padding=True, truncation=True).to("cpu")
         with torch.no_grad():
             outputs = model.generate(**input, max_new_tokens=max_output_tokens)
             texts = [tokenizer.decode(output, skip_special_tokens=True) for output in outputs]

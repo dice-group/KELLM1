@@ -1,0 +1,104 @@
+[
+  {
+    "method": "ROME",
+    "direct_edit_success_rate": 100.0,
+    "multihop_accuracy_rate": 0.0,
+    "rephrase_robustness_rate": 100.0,
+    "locality_preservation_rate": 100.0,
+    "avg_edit_time_sec": 37.81,
+    "details": [
+      {
+        "id": "case_1_president_us",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": true,
+        "locality_preserved": true,
+        "edit_time": 25.78788471221924
+      },
+      {
+        "id": "case_2_dicaprio_syria",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": true,
+        "locality_preserved": true,
+        "edit_time": 59.95359206199646
+      },
+      {
+        "id": "case_3_president_russia",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": true,
+        "locality_preserved": true,
+        "edit_time": 27.682871103286743
+      }
+    ]
+  },
+  {
+    "method": "FT (Baseline)",
+    "direct_edit_success_rate": 100.0,
+    "multihop_accuracy_rate": 0.0,
+    "rephrase_robustness_rate": 0.0,
+    "locality_preservation_rate": 66.7,
+    "avg_edit_time_sec": 4.79,
+    "details": [
+      {
+        "id": "case_1_president_us",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": false,
+        "locality_preserved": true,
+        "edit_time": 3.2687439918518066
+      },
+      {
+        "id": "case_2_dicaprio_syria",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": false,
+        "locality_preserved": true,
+        "edit_time": 7.6951329708099365
+      },
+      {
+        "id": "case_3_president_russia",
+        "direct_success": true,
+        "multihop_success": false,
+        "rephrase_success": false,
+        "locality_preserved": false,
+        "edit_time": 3.403923988342285
+      }
+    ]
+  },
+  {
+    "method": "ChainEdit (Ours)",
+    "direct_edit_success_rate": 100.0,
+    "multihop_accuracy_rate": 100.0,
+    "rephrase_robustness_rate": 0.0,
+    "locality_preservation_rate": 66.7,
+    "avg_edit_time_sec": 10.05,
+    "details": [
+      {
+        "id": "case_1_president_us",
+        "direct_success": true,
+        "multihop_success": true,
+        "rephrase_success": false,
+        "locality_preserved": true,
+        "edit_time": 4.977228879928589
+      },
+      {
+        "id": "case_2_dicaprio_syria",
+        "direct_success": true,
+        "multihop_success": true,
+        "rephrase_success": false,
+        "locality_preserved": true,
+        "edit_time": 10.113348007202148
+      },
+      {
+        "id": "case_3_president_russia",
+        "direct_success": true,
+        "multihop_success": true,
+        "rephrase_success": false,
+        "locality_preserved": false,
+        "edit_time": 15.069825172424316
+      }
+    ]
+  }
+]

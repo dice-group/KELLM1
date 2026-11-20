@@ -48,7 +48,7 @@ def apply_memit_merge_to_model(
 
     with torch.no_grad():
         for w_name, (key_mat, val_mat) in deltas.items():
-            key_mat, val_mat = key_mat.to("cuda"), val_mat.to("cuda")
+            key_mat, val_mat = key_mat.to("cpu"), val_mat.to("cpu")
             upd_matrix = key_mat @ val_mat.T
             w = nethook.get_parameter(model, w_name)
             upd_matrix = upd_matrix_match_shape(upd_matrix, w.shape)
@@ -224,7 +224,7 @@ def execute_memit(
         # The norm of (C0+KKT)^-1 is very small, only 0.5765. Although both C0 and KKT have large norms
         # torch.linalg.norm(torch.linalg.solve(hparams.mom2_update_weight
         # * cov.double() + layer_ks @ layer_ks.T, 
-        # torch.eye(layer_ks.shape[0], dtype=torch.double).to(f"cuda:{hparams.device}")))
+        # torch.eye(layer_ks.shape[0], dtype=torch.double).to("cpu")))
         
         resid = targets / (len(hparams.layers) - i)  # Distribute residual across layers
         upd_matrix = resid @ adj_k.T
@@ -297,7 +297,7 @@ def get_cov(
         COV_CACHE[key] = stat.mom2.moment().float().to("cpu")
 
     return (
-        torch.inverse(COV_CACHE[key].to("cuda")) if inv else COV_CACHE[key].to("cuda")
+        torch.inverse(COV_CACHE[key].to("cpu")) if inv else COV_CACHE[key].to("cpu")
     )
 
 

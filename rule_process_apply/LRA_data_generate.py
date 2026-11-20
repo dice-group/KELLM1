@@ -161,7 +161,7 @@ if __name__ == '__main__':
 
  
     MODEL_PATH = args.model_path
-    device = torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu")
+    device = torch.device("cpu") if torch.cuda.is_available() else torch.device("cpu")
     DTYPE = torch.bfloat16
 
     tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH, padding_side='left')

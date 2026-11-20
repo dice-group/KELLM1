@@ -7,7 +7,7 @@ class QueryExecutor:
 
     def __init__(self, model=None, tokenizer=None, device=None, send_to_device=True):
         if device is None:
-            self._device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+            self._device = torch.device("cpu" if torch.cuda.is_available() else 'cpu')
         else:
             self._device = device
         if send_to_device:

@@ -60,7 +60,7 @@ def execute_ft(
     Executes the FT update algorithm for the specified update at the specified layer
     Invariant: model at beginning of function == model at end of function
     """
-    device = torch.device(f'cuda:{hparams.device}')
+    device = torch.device("cpu")
     # model = model.to(device)
     # Update target and print info
     requests = deepcopy(requests)

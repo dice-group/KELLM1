@@ -51,7 +51,7 @@ def compute_z(
         else:
             request_weights[new_requests.index(request)] += 1
     requests = new_requests
-    request_weights = torch.tensor(request_weights, device="cuda")
+    request_weights = torch.tensor(request_weights, device="cpu")
 
 
 
@@ -104,9 +104,9 @@ def compute_z(
     # rewrite layer, i.e. hypothesized fact lookup location, will induce the
     # target token to be predicted at the final layer.
     if hasattr(model.config, 'n_embd'):
-        delta = torch.zeros((model.config.n_embd,), requires_grad=True, device=f"cuda")
+        delta = torch.zeros((model.config.n_embd,), requires_grad=True, device="cpu")
     elif hasattr(model.config, 'hidden_size'):
-        delta = torch.zeros((model.config.hidden_size,), requires_grad=True, device=f"cuda")
+        delta = torch.zeros((model.config.hidden_size,), requires_grad=True, device="cpu")
     else:
         raise NotImplementedError
     
@@ -121,7 +121,7 @@ def compute_z(
     # input_tok = input_tok.to(delta.device)
 
     # Compute rewriting targets
-    rewriting_targets = torch.tensor(-100, device=f"cuda").repeat(
+    rewriting_targets = torch.tensor(-100, device="cpu").repeat(
         len(rewriting_prompts), *input_tok["input_ids"].shape[1:]
     )
     # 这里改 target ids, 对不同的 request 使用不同的 target ids
@@ -179,8 +179,8 @@ def compute_z(
         batch_idx = 0
         pre_kl_ind = 0
         for ind in range(0, len(lookup_idxs), BATCH_SIZE):
-            inp_tok = {'input_ids' :input_tok['input_ids'][ind:ind+BATCH_SIZE].to("cuda"), 
-             'attention_mask': input_tok['attention_mask'][ind:ind+BATCH_SIZE].to("cuda")}
+            inp_tok = {'input_ids' :input_tok['input_ids'][ind:ind+BATCH_SIZE].to("cpu"), 
+             'attention_mask': input_tok['attention_mask'][ind:ind+BATCH_SIZE].to("cpu")}
 
             with nethook.TraceDict(
                 module=model,
@@ -263,7 +263,7 @@ def compute_z(
                 torch.norm(delta) / torch.norm(target_init) ** 2
             )
             # weight_decay = hparams.v_weight_decay * torch.norm(delta) ** 2
-            floss = torch.tensor(0.).to("cuda")
+            floss = torch.tensor(0.).to("cpu")
             if not torch.isnan(weight_decay):
                 floss += weight_decay.to(floss.device)
 

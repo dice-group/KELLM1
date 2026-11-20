@@ -57,8 +57,8 @@ def main():
         print(args.editing_method)
         raise NotImplementedError
     DATA_PATH = args.data_dir
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    assert(device == "cuda")
+    device = "cpu" if torch.cuda.is_available() else "cpu"
+    assert(device == "cpu")
     
     if args.datatype == 'zsre':
         # datas = ZsreDataset(DATA_PATH,size=args.ds_size)

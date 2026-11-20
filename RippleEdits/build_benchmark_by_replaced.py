@@ -123,7 +123,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     
 
-    DEVICE = "cuda"
+    DEVICE = "cpu"
 
     tokenizer = AutoTokenizer.from_pretrained(args.model_path)
 

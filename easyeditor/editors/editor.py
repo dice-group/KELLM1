@@ -134,12 +134,12 @@ class BaseEditor:
         if hparams.model_parallel:
             if str(self.model.device) == "cpu":
                 raise("ERROR: self.model.device is not cuda")
-            elif str(self.model.device) == "cuda":
+            elif str(self.model.device) == "cpu":
                 hparams.device = "0"
             else:
                 hparams.device = str(self.model.device).split(":")[1]
         if not hparams.model_parallel and hasattr(hparams, 'device'):
-            self.model.to(f'cuda:{hparams.device}')
+            self.model.to("cpu")
             
         # with open(f"save_loss_difference_{hparams.fact_token}_back_{hparams.fact_token_back}_clampnorm{hparams.clamp_norm_factor}.txt", "w") as fd:
         #     # clear the file
@@ -253,7 +253,7 @@ class BaseEditor:
 
             with torch.no_grad():
                 for k, v in weights_copy.items():
-                    nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                    nethook.get_parameter(self.model, k)[...] = v.to("cpu")
 
             for i, request in enumerate(record_chunks):
                 chunk_metrics[i]["pre"] = compute_edit_quality(self.model, self.model_name, self.hparams, self.tok, request, self.hparams.device, test_generation=test_generation)
@@ -373,7 +373,7 @@ class BaseEditor:
                     else:
                         with torch.no_grad():
                             for k, v in weights_copy.items():
-                                nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                                nethook.get_parameter(self.model, k)[...] = v.to("cpu")
                 # if i % 200 == 0:
                 if i % 200 == 0 and i != 0:
                     json.dump(all_metrics, open(os.path.join("./results", f"{self.alg_name}_knowedit_temp_{self.model_name.split('/')[-1]}_rollback_results.json"), 'w'), indent=4)
@@ -428,7 +428,7 @@ class BaseEditor:
 
         with torch.no_grad():
             for k, v in weights_copy.items():
-                nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                nethook.get_parameter(self.model, k)[...] = v.to("cpu")
         return None, edited_model, weights_copy
     def generate_edit(
         self,
@@ -474,7 +474,7 @@ class BaseEditor:
                 tokenize=False,
                 add_generation_prompt=True,
             )
-            model_inputs = tok.encode(text, return_tensors="pt").to(f"cuda:{device}")
+            model_inputs = tok.encode(text, return_tensors="pt").to("cpu")
             template_length = len(model_inputs[0])
             generated_ids = model.generate(
                 input_ids=model_inputs,
@@ -588,7 +588,7 @@ class BaseEditor:
                 else:
                     with torch.no_grad():
                         for k, v in weights_copy.items():
-                            nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                            nethook.get_parameter(self.model, k)[...] = v.to("cpu")
 
         if isinstance(edited_model, LORA):
             edited_model = edited_model.model
@@ -741,7 +741,7 @@ class BaseEditor:
         else:
             with torch.no_grad():
                 for k, v in weights_copy.items():
-                    nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                    nethook.get_parameter(self.model, k)[...] = v.to("cpu")
 
         # if self.alg_name == 'KN' or self.alg_name == 'GRACE':
         #     # TODO 看是否 aug 集团编辑后, 还是能用第一次的 weights_copy 来 rollback
@@ -753,7 +753,7 @@ class BaseEditor:
         #             # TODO WARNING 我觉得这一条就是导致我不能多卡运行的罪魁祸首
         #             # 这一步是回撤的具体操作, 所以必须在评估后才执行
         #             # TODO 这么说 MEND 和 LoRA 没能回撤?
-        #             nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+        #             nethook.get_parameter(self.model, k)[...] = v.to("cpu")
         
     """
         def normal_edit(
@@ -807,7 +807,7 @@ class BaseEditor:
                 edited_model = edited_model.merge_and_unload()
             with torch.no_grad():
                 for k, v in weights_copy.items():
-                    nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                    nethook.get_parameter(self.model, k)[...] = v.to("cpu")
 
             return None, edited_model, weights_copy
         def onebyone_edit(
@@ -849,7 +849,7 @@ class BaseEditor:
                         with torch.no_grad():
                             for k, v in weights_copy.items():
                                 # TODO WARNING 我觉得这一条就是导致我不能多卡运行的罪魁祸首
-                                nethook.get_parameter(self.model, k)[...] = v.to(f"cuda:{self.hparams.device}")
+                                nethook.get_parameter(self.model, k)[...] = v.to("cpu")
             if self.alg_name == 'LoRA':         
                 edited_model = edited_model.merge_and_unload()
             if self.alg_name == 'GRACE':

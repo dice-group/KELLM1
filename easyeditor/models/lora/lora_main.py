@@ -47,8 +47,8 @@ def execute_lora(
     Executes the Lora update algorithm for the specified update at the specified layer
     Invariant: model at beginning of function == model at end of function
     """
-    # device = torch.device(f'cuda')
-    device = torch.device(f'cuda:{hparams.device}')
+    # device = torch.device("cpu")
+    device = torch.device("cpu")
     model.config.use_cache = False
     model.supports_gradient_checkpointing = True  #
     model.gradient_checkpointing_enable()

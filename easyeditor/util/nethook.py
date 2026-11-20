@@ -450,3 +450,21 @@ def invoke_with_optional_args(fn, *args, **kwargs):
     if argspec.varargs is not None:
         pass_args += list(args[used_pos:])
     return fn(*pass_args, **pass_kw)
+
+
+def get_hidden_state(output):
+    if isinstance(output, tuple):
+        return output[0]
+    elif hasattr(output, 'last_hidden_state'):
+        return output.last_hidden_state
+    elif hasattr(output, 'hidden_states'):
+        return output.hidden_states
+    return output
+
+
+def replace_hidden_state(output, new_hidden):
+    if isinstance(output, tuple):
+        return (new_hidden,) + output[1:]
+    return new_hidden
+
+

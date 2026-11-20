@@ -79,7 +79,7 @@ def main():
         print(args.editing_method)
         raise NotImplementedError
     DATA_PATH = args.data_dir
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    device = "cpu" if torch.cuda.is_available() else "cpu"
     
 
     datas = KnowEditDataset(DATA_PATH,size=args.ds_size)

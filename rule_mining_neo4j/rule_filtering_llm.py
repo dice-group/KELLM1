@@ -157,7 +157,7 @@ if __name__ == "__main__":
 
     
     MODEL_PATH = args.model_path
-    DEVICE = "cuda"
+    DEVICE = "cpu"
     BATCH_SIZE = 50
     tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
 
